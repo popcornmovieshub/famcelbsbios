@@ -4,10 +4,12 @@ const cards = [...document.querySelectorAll('.person-card')];
 const chips = [...document.querySelectorAll('[data-filter]')];
 const count = document.querySelector('#result-count');
 const empty = document.querySelector('#empty');
+const adultNotice = document.querySelector('#adult-notice');
 let category = 'All people';
 const params = new URLSearchParams(location.search);
 if (input) input.value = params.get('q') || '';
 function applyFilters() {
+  if (adultNotice) adultNotice.hidden = category !== 'Adult';
   const query = (input?.value || '').trim().toLocaleLowerCase();
   let visible = 0;
   for (const card of cards) {

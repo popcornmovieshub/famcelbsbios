@@ -2,6 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const categoryName = category => category === 'Adult' ? 'Adult industry · 18+' : category;
 const short = (s, n = 180) => {
   const line = s.replace(/\s+/g, ' ').trim();
   if (line.length <= n) return line;
@@ -56,15 +57,16 @@ function card(p, base = '') {
   return `<article class="person-card" data-category="${esc(p.category)}" data-name="${esc((p.title + ' ' + p.role).toLowerCase())}">
     <a class="card-link" href="${base}people/${esc(p.id)}.html">
       <div class="card-image">${portrait(p, base)}<span class="card-arrow">${icon('diagonal', 17)}</span></div>
-      <div class="card-body"><span class="category-label cat-${p.category.toLowerCase()}">${esc(p.category)}</span>
+      <div class="card-body"><span class="category-label cat-${p.category.toLowerCase()}">${esc(categoryName(p.category))}</span>
       <h3>${esc(p.title)}</h3><p>${esc(p.role)}</p></div>
     </a></article>`;
 }
 export async function renderSite(root, data, initial = false) {
   const { profiles, updated } = data;
   const day = Math.floor(Date.parse(updated + 'T00:00:00Z') / 86400000);
-  const featured = initial ? profiles.find(p => p.title === 'Taylor Swift') || profiles[0] : profiles[day % profiles.length];
-  const categories = ['All people', 'Film', 'Music', 'Sports', 'Pioneers'];
+  const generalProfiles = profiles.filter(p => p.category !== 'Adult');
+  const featured = initial ? profiles.find(p => p.title === 'Taylor Swift') || profiles[0] : generalProfiles[day % generalProfiles.length] || profiles[0];
+  const categories = ['All people', 'Film', 'Music', 'Sports', 'Pioneers', 'Adult'];
   const featureImage = featured.image ? `<img class="hero-photo" src="${esc(featured.image)}" alt="Portrait of ${esc(featured.title)}" fetchpriority="high">` : '';
   const content = `<main class="wrap">
     <section class="hero" aria-labelledby="hero-title">
@@ -82,8 +84,9 @@ export async function renderSite(root, data, initial = false) {
       <div class="section-heading"><div><div class="eyebrow"><span></span> THE DIRECTORY</div><h2>Explore biographies</h2></div>
         <div class="updated">${icon('globe', 16)} Updated ${esc(updated)}</div></div>
       <div class="category-bar" id="categories" aria-label="Filter by category">
-        ${categories.map((c, i) => `<button type="button" class="chip${i === 0 ? ' active' : ''}" data-filter="${esc(c)}" aria-pressed="${i === 0}">${esc(c)}</button>`).join('')}
+        ${categories.map((c, i) => `<button type="button" class="chip${i === 0 ? ' active' : ''}" data-filter="${esc(c)}" aria-pressed="${i === 0}">${esc(categoryName(c))}</button>`).join('')}
       </div>
+      <p class="adult-notice" id="adult-notice" hidden>Biographies about the adult entertainment industry. Profiles contain career information and public portraits.</p>
       <p class="result-count" id="result-count" aria-live="polite">${profiles.length} profiles</p>
       <div class="card-grid" id="card-grid">${profiles.map(p => card(p)).join('\n')}</div>
       <div class="empty" id="empty" hidden><h3>No profiles found</h3><p>Try another name or choose a different category.</p></div>
@@ -97,8 +100,9 @@ export async function renderSite(root, data, initial = false) {
       <a class="back-link" href="../index.html#explore">← All biographies</a>
       <article class="profile-layout"><div class="profile-image">${portrait(p, '../')}
         ${p.imageSource ? `<a class="image-credit" href="${esc(p.imageSource)}">Photo credit & license ↗</a>` : ''}</div>
-        <div class="profile-text"><span class="category-label cat-${p.category.toLowerCase()}">${esc(p.category)}</span>
+        <div class="profile-text"><span class="category-label cat-${p.category.toLowerCase()}">${esc(categoryName(p.category))}</span>
           <h1>${esc(p.title)}</h1><p class="profile-role">${esc(p.role)}</p>
+          ${p.category === 'Adult' ? '<p class="adult-notice">18+ · Adult entertainment industry biography.</p>' : ''}
           <div class="bio-copy"><h2>Biography</h2>${paragraphs.map(t => `<p>${esc(t)}</p>`).join('')}</div>
           <p class="source-note">Source: <a href="${esc(p.source)}">Wikipedia contributors ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Text excerpted from the source.</p>
         </div></article></main>`;

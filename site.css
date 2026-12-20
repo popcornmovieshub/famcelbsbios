@@ -65,6 +65,8 @@ kbd{border:1px solid #d9d3cb;border-radius:5px;padding:1px 6px;background:#fffdf
 .cat-music{background:#ebdff1;color:#714886}
 .cat-sports{background:#dbe9dc;color:#416848}
 .cat-pioneers{background:#dce7f1;color:#385a78}
+.cat-adult{background:#f4dbe5;color:#843e60}
+.adult-notice{font-size:13px;color:#75405a;background:#f8e8ef;border-radius:10px;padding:10px 14px;line-height:1.5}
 .card-body h3{font-size:21px;letter-spacing:-.7px;line-height:1.2;margin:10px 0 4px;font-weight:740}
 .card-body p{font-size:14px;color:var(--muted);margin:0;line-height:1.4}
 .initials{height:100%;display:grid;place-items:center;color:#594057;font:500 60px Georgia,serif;background:linear-gradient(135deg,#f2dbca,#c6a5a2)}
