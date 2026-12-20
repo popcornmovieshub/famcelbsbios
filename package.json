@@ -1,0 +1,9 @@
+{
+  "name": "famefolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}
