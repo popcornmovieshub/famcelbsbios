@@ -15,20 +15,50 @@
         "birthDate": "1989-12-13",
         "deathDate": "",
         "age": 37,
-        "careerStart": "2003-00-00",
+        "careerStart": "2003",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "West Reading",
         "nationality": [
           "United States"
         ],
         "occupations": [
+          "singer-songwriter",
           "singer",
+          "lyricist",
           "musician",
           "composer"
         ],
-        "education": [],
-        "awards": [],
-        "family": []
+        "education": [
+          "Hendersonville High School",
+          "Wyomissing Area Junior/Senior High School"
+        ],
+        "awards": [
+          "Dick Clark Award for Excellence",
+          "MTV Video Music Award for Best Female Video",
+          "American Music Award for Favorite Country Female Artist",
+          "American Music Award for Artist of the Year",
+          "American Music Award for Favorite Pop/Rock Female Artist"
+        ],
+        "family": [
+          {
+            "id": "Q17319204",
+            "name": "Scott Swift",
+            "relation": "Father"
+          },
+          {
+            "id": "Q17319206",
+            "name": "Andrea Finlay",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q7836292",
+            "name": "Travis Kelce",
+            "relation": "Spouse",
+            "file": "Travis Kelce (48086567678).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Kelce%20(48086567678).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Travis_Kelce_(48086567678).jpg"
+          }
+        ]
       }
     },
     {
@@ -45,21 +75,75 @@
         "birthDate": "1965-11-02",
         "deathDate": "",
         "age": 61,
-        "careerStart": "1988-00-00",
+        "careerStart": "1988",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
+        "birthPlace": "New Delhi",
+        "nationality": [
+          "India"
+        ],
         "occupations": [
+          "television presenter",
           "actor",
           "screenwriter",
           "film producer",
           "dancer"
         ],
-        "education": [],
-        "awards": [
-          "Crystal Award"
+        "education": [
+          "National School of Drama",
+          "Jamia Millia Islamia",
+          "University of Delhi"
         ],
-        "family": []
+        "awards": [
+          "Officer of Arts and Letters",
+          "Padma Shri in Art",
+          "Crystal Award",
+          "Filmfare Award for Best Actor",
+          "Filmfare Award for Best Actor"
+        ],
+        "family": [
+          {
+            "id": "Q106485535",
+            "name": "Taj Mohammed Khan",
+            "relation": "Father"
+          },
+          {
+            "id": "Q106485536",
+            "name": "Lateef Fatima",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q45870",
+            "name": "Gauri Khan",
+            "relation": "Spouse",
+            "file": "Gauri Khan.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauri%20Khan.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Gauri_Khan.jpg"
+          },
+          {
+            "id": "Q21122374",
+            "name": "Aryan Khan",
+            "relation": "Child",
+            "file": "Aryan Khan at the launch of Netflix Slate 2025 (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryan%20Khan%20at%20the%20launch%20of%20Netflix%20Slate%202025%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Aryan_Khan_at_the_launch_of_Netflix_Slate_2025_(cropped).jpg"
+          },
+          {
+            "id": "Q21122386",
+            "name": "Suhana Khan",
+            "relation": "Child",
+            "file": "Suhana Khan at the premiere of her film The Archies (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suhana%20Khan%20at%20the%20premiere%20of%20her%20film%20The%20Archies%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Suhana_Khan_at_the_premiere_of_her_film_The_Archies_(cropped).jpg"
+          },
+          {
+            "id": "Q21122397",
+            "name": "Abram Khan",
+            "relation": "Child",
+            "file": "ShahRukh K with son.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ShahRukh%20K%20with%20son.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:ShahRukh_K_with_son.jpg"
+          }
+        ]
       }
     },
     {
@@ -67,7 +151,7 @@
       "category": "Sports",
       "role": "Footballer",
       "id": "cristiano-ronaldo",
-      "extract": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr. Nicknamed CR7, he played for the Portugal national team for 23 years, and was the captain for 19 years. He is widely regarded as one of the greatest footballers in history and the greatest Portuguese football player of all time. He has won numerous individual accolades throughout his career, including five Ballons d'Or, a record three UEFA Men's Player of the Year Awards, and four European Golden Shoes. He was named the world's best player five times by FIFA.\nRonaldo is one of the most decorated players in the history of professional football. His 35 trophies include five UEFA Champions Leagues, two UEFA Nations Leagues and the UEFA European Championship. He is the only player to have scored 100 goals with four different clubs and to finish as the top scorer in four different domestic leagues. He has made over 1,300 professional career appearances, the most by an outfield player, and has scored over 990 official senior career goals for club and country, making him the top goalscorer in the history of the sport.\nRonaldo began his career with Sporting CP before signing with Manchester United in 2003. He helped the club win three consecutive Premier League titles, the 2007–08 Champions League, and the 2008 FIFA Club World Cup. For his performances in 2007–08, Ronaldo was awarded his first Ballon d'Or at age 23. In 2009, he joined Real Madrid in a deal worth €94 million (£80 million), which was the most expensive transfer in history at the time. He helped Madrid win four Champions Leagues and two La Liga titles, and became the club's all-time top goalscorer. He joined Juventus in 2018 and helped them win two consecutive Serie A titles and the Coppa Italia. He returned briefly to Manchester United before joining Al-Nassr in 2023. He was the Saudi Pro League's top scorer in 2024 and 2025, and led Al-Nassr to the league title in 2026.\nRonaldo made his debut for Portugal in 2003 at the age of 18. He helped them reach the final of Euro 2004, and was named captain ahead of Euro 2008. He led Portugal to victory at Euro 2016 and at the UEFA Nations League in 2019 and 2025. His career with Portugal ended in November 2026, when he announced his retirement from international football. Ronaldo holds the records for most international appearances (234), most men's international goals (146), and most international victories (141). He was named in the UEFA Ultimate Team of the Year in 2015, the All-time UEFA Euro XI in 2016, and the Ballon d'Or Dream Team in 2020. In recognition of his record-breaking goalscoring success, he received special FIFA awards for Outstanding Career Achievement in 2021.\nRonaldo was ranked by Sportico as the third highest-paid athlete of all time in April 2026, and appeared on Forbes The World's Billionaires list the same year, with a net worth of $1.2 billion. Time included him on its list of the 100 most influential people in the world in 2014. Ronaldo is the most popular athlete on social media, with over 1 billion followers across Facebook, Twitter, YouTube, and Instagram.",
+      "extract": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr. Nicknamed CR7, he played for the Portugal national team for 23 years, and was the captain for 19 years. He is widely regarded as one of the greatest footballers in history and the greatest Portuguese football player of all time. He has won numerous individual accolades throughout his career, including five Ballons d'Or, a record three UEFA Men's Player of the Year Awards, and four European Golden Shoes. He was named the world's best player five times by FIFA.\nRonaldo is one of the most decorated players in the history of professional football. His 35 trophies include five UEFA Champions Leagues, two UEFA Nations Leagues and the UEFA European Championship. He is the only player to have scored 100 goals with four different clubs and to finish as the top scorer in four different domestic leagues. He has made over 1,300 professional career appearances, the most by an outfield player, and has scored over 990 official senior career goals for club and country, making him the top goalscorer in the history of the sport.\nRonaldo began his career with Sporting CP before signing with Manchester United in 2003. He helped the club win three consecutive Premier League titles, the 2007–08 Champions League, and the 2008 FIFA Club World Cup. For his performances in 2007–08, Ronaldo was awarded his first Ballon d'Or at age 23. In 2009, he joined Real Madrid in a deal worth €94 million (£80 million), which was the most expensive transfer in history at the time. He helped Madrid win four Champions Leagues and two La Liga titles, and became the club's all-time top goalscorer. He joined Juventus in 2018 and helped them win two consecutive Serie A titles and the Coppa Italia. He returned briefly to Manchester United before joining Al-Nassr in 2023. He was the Saudi Pro League's top scorer in 2024 and 2025, and led Al-Nassr to the league title in 2026.\nRonaldo made his debut for Portugal in 2003 at the age of 18. He helped them reach the final of Euro 2004, and was named captain ahead of Euro 2008. He led Portugal to victory at Euro 2016 and at the UEFA Nations League in 2019 and 2025. His career with Portugal ended in November 2026, when he announced his retirement from international football. Ronaldo holds the records for most international appearances (234), most men's international goals (146), and most international victories (141). He was named in the UEFA Ultimate Team of the Year in 2015, the All-time UEFA Euro XI in 2016, and the Ballon d'Or Dream Team in 2020. In recognition of his record-breaking goalscoring success, he received special FIFA awards for Outstanding Career Achievement in 2021.\nRonaldo was ranked by Sportico as the third highest-paid athlete of all time in April 2026, and appeared on Forbes The World's Billionaires list the same year, with a net worth of $1.2 billion. Time included him on its list of the 100 most influential people in the world in 2014. Ronaldo is the most popular athlete on social media, with over 1 billion followers across Facebook, Twitter, YouTube, and Instagram.\n\n",
       "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
       "image": "images/cristiano-ronaldo.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
@@ -76,16 +160,80 @@
         "birthDate": "1985-02-05",
         "deathDate": "",
         "age": 41,
-        "careerStart": "2002-00-00",
+        "careerStart": "2002",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
+        "birthPlace": "Funchal",
+        "nationality": [
+          "Portugal"
+        ],
         "occupations": [
+          "association football player",
+          "fashion entrepreneur",
+          "model",
+          "athlete",
           "actor"
         ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "Ballon d'Or",
+          "FIFA Ballon d'Or",
+          "FIFA Ballon d'Or",
+          "UEFA Team of the Year",
+          "PFA Team of the Year"
+        ],
+        "family": [
+          {
+            "id": "Q56166223",
+            "name": "José Dinis Aveiro",
+            "relation": "Father"
+          },
+          {
+            "id": "Q56166583",
+            "name": "Maria Dolores dos Santos Aveiro",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q33729164",
+            "name": "Georgina Rodríguez",
+            "relation": "Spouse",
+            "file": "Georgina Rodríguez in the Oval Office (54934212986) (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgina%20Rodr%C3%ADguez%20in%20the%20Oval%20Office%20(54934212986)%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Georgina_Rodr%C3%ADguez_in_the_Oval_Office_(54934212986)_(cropped).jpg"
+          },
+          {
+            "id": "Q111968916",
+            "name": "Alana Martina dos Santos Aveiro",
+            "relation": "Child"
+          },
+          {
+            "id": "Q111968941",
+            "name": "Bella Esmeralda",
+            "relation": "Child"
+          },
+          {
+            "id": "Q118125023",
+            "name": "Cristiano Ronaldo Jr",
+            "relation": "Child",
+            "file": "Cristiano Ronaldo Dos Santos Junior.png",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano%20Ronaldo%20Dos%20Santos%20Junior.png?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Dos_Santos_Junior.png"
+          },
+          {
+            "id": "Q131454952",
+            "name": "Eva dos Santos",
+            "relation": "Child"
+          },
+          {
+            "id": "Q131454970",
+            "name": "Mateo dos Santos",
+            "relation": "Child"
+          },
+          {
+            "id": "Q131681285",
+            "name": "Angel dos Santos Aveiro",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -102,18 +250,40 @@
         "birthDate": "1982-07-18",
         "deathDate": "",
         "age": 44,
-        "careerStart": "2002-00-00",
+        "careerStart": "2002",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
+        "birthPlace": "Jamshedpur",
+        "nationality": [
+          "India"
+        ],
         "occupations": [
+          "beauty pageant contestant",
           "film actor",
+          "fashion model",
           "singer",
           "film producer"
         ],
-        "education": [],
-        "awards": [],
-        "family": []
+        "education": [
+          "La Martiniere Lucknow",
+          "John F. Kennedy High School",
+          "North Central High School"
+        ],
+        "awards": [
+          "Padma Shri in Art",
+          "National Film Award for Best Actress",
+          "People's Choice Award for Favorite Actress in a New TV Series",
+          "BBC 100 Women"
+        ],
+        "family": [
+          {
+            "id": "Q201656",
+            "name": "Nick Jonas",
+            "relation": "Spouse",
+            "file": "Nick Jonas Cannes 2019 (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20Jonas%20Cannes%202019%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Nick_Jonas_Cannes_2019_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -121,7 +291,7 @@
       "category": "Sports",
       "role": "Cricketer",
       "id": "virat-kohli",
-      "extract": "Virat Kohli (born 5 November 1988) is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 88 tons across all formats. He is also the leading run-scorer in the Indian Premier League.\nKohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the Indian teams that won 2011 Cricket World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I cricket. In 2018, he was ranked number one in Test cricket, making him the only Indian to hold the top spot in all three formats. He is the first player to score 20,000 international runs in a decade. He was the ICC Men's Cricketer of the Decade for 2011 to 2020.\nKohli has won ten ICC Awards, making him the most awarded player in international cricket history. He won the ODI Player of the Year award four times, in 2012, 2017, 2018, and 2023. He won the Cricketer of the Year award on two occasions, in 2017 and 2018. In 2018, he became the first player to win all three major ICC awards including Cricketer of the Year, ODI Player of the Year and Test Player of the Year in the same year. He was honored with the Spirit of Cricket Award in 2019 and given the Cricketer of the Decade and ODI Cricketer of the Decade in 2020. Kohli was named the Wisden Leading Cricketer in the World for three consecutive years.\nKohli has won the most Player of the Series and second-most Player of the Match awards to his name in all three formats combined. He was honoured with the Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna Award, in 2018. Time included him on its 100 most influential people in the world list in 2018. Kohli has been deemed one of the most commercially valuable athletes, with estimated earnings of ₹634 crore (equivalent to ₹692 crore or US$74 million in 2026) in 2022.\nAfter winning the 2024 T20 World Cup being named Player of the Match award in the final, Kohli announced his retirement from T20Is. On 12 May 2025, at the age of 36, he announced his retirement from the Test cricket. He is married to actress Anushka Sharma, and they have two children.\n\n",
+      "extract": "Virat Kohli (born 5 November 1988) is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 88 tons across all formats. He is also the leading run-scorer in the Indian Premier League.\nKohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the Indian teams that won 2011 Cricket World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I cricket. In 2018, he was ranked number one in Test cricket, making him the only Indian to hold the top spot in all three formats. He is the first player to score 20,000 international runs in a decade. He was the ICC Men's Cricketer of the Decade for 2011 to 2020.\nKohli has won ten ICC Awards, making him the most awarded player in international cricket history. He won the ODI Player of the Year award four times, in 2012, 2017, 2018, and 2023. He won the Cricketer of the Year award on two occasions, in 2017 and 2018. In 2018, he became the first player to win all three major ICC awards including Cricketer of the Year, ODI Player of the Year and Test Player of the Year in the same year. He was honored with the Spirit of Cricket Award in 2019 and given the Cricketer of the Decade and ODI Cricketer of the Decade in 2020. Kohli was named the Wisden Leading Cricketer in the World for three consecutive years.\nKohli has won the most Player of the Series and second-most Player of the Match awards to his name in all three formats combined. He was honoured with the Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna Award, in 2018. Time included him on its 100 most influential people in the world list in 2018. Kohli has been deemed one of the most commercially valuable athletes, with estimated earnings of ₹634 crore (equivalent to ₹692 crore or US$74 million in 2026) in 2022.\nAfter winning the 2024 T20 World Cup being named Player of the Match award in the final, Kohli announced his retirement from T20Is. On 12 May 2025, at the age of 36, he announced his retirement from the Test cricket. He is married to actress Anushka Sharma, and they have two children.",
       "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
       "image": "images/virat-kohli.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
@@ -132,12 +302,36 @@
         "age": 38,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "birthPlace": "Delhi",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [
+          "cricketer"
+        ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "Padma Shri in Sports",
+          "Arjuna Award",
+          "Major Dhyan Chand Khel Ratna Award in Sports and Games",
+          "Time 100",
+          "Wisden Leading Cricketer in the World"
+        ],
+        "family": [
+          {
+            "id": "Q465815",
+            "name": "Anushka Sharma",
+            "relation": "Spouse",
+            "file": "Anushka Sharma promoting Zero.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anushka%20Sharma%20promoting%20Zero.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Anushka_Sharma_promoting_Zero.jpg"
+          },
+          {
+            "id": "Q106999850",
+            "name": "Vamika Kohli",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -145,7 +339,7 @@
       "category": "Music",
       "role": "Singer & performer",
       "id": "beyonce",
-      "extract": "Beyoncé Giselle Knowles-Carter (  bee-ON-say; born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time.\nBeyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child, one of the best-selling girl groups in history. Her debut solo album, Dangerously in Love (2003), became one of the best-selling albums of the 21st century. After Destiny's Child disbanded in 2005, Beyoncé released the funk-imbued B'Day (2006) and starred in the drama film Dreamgirls (2006). Her marriage to rapper Jay-Z and portrayal of Etta James in the biopic Cadillac Records (2008) influenced her pop-oriented double album I Am... Sasha Fierce (2008). Through the 2000s, Beyoncé garnered the US Billboard Hot 100 number-one singles \"Crazy in Love\", \"Baby Boy\", \"Check on It\", \"Irreplaceable\", and \"Single Ladies (Put a Ring on It)\".\nAfter forming the management company Parkwood Entertainment, Beyoncé embraced traditional R&B and soul on 4 (2011). The electronic-influenced Beyoncé (2013) popularized surprise and visual albums, inspiring the setting of Friday as Global Release Day, while the eclectic Lemonade (2016) sparked sociopolitical discourse and was the best-selling album of 2016. Her ongoing trilogy project—consisting of the queer-inspired dance album Renaissance (2022) and the Americana-rooted country record Cowboy Carter (2024)—has highlighted the overlooked contributions of Black pioneers to American musical and cultural history, spawning the respective US number-one singles \"Break My Soul\" and \"Texas Hold 'Em\".\nBeyoncé is one of the best-selling music artists of all time, with estimated sales of over 200 million records. She is the most-certified female artist by the Recording Industry Association of America and the only woman whose first eight studio albums each debuted atop the US Billboard 200. One of the most-awarded artists in popular music, she is the recipient of a record 35 Grammy Awards, 30 MTV Video Music Awards, a Primetime Emmy Award, and a Peabody Award. Beyoncé is the most-awarded artist of the BET Awards (36), NAACP Image Awards (32), and Soul Train Music Awards (25). The first woman to headline an all-stadium tour, she is the highest-grossing Black live music artist.\n\n",
+      "extract": "Beyoncé Giselle Knowles-Carter (  bee-ON-say; born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time.\nBeyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child, one of the best-selling girl groups in history. Her debut solo album, Dangerously in Love (2003), became one of the best-selling albums of the 21st century. After Destiny's Child disbanded in 2005, Beyoncé released the funk-imbued B'Day (2006) and starred in the drama film Dreamgirls (2006). Her marriage to rapper Jay-Z and portrayal of Etta James in the biopic Cadillac Records (2008) influenced her pop-oriented double album I Am... Sasha Fierce (2008). Through the 2000s, Beyoncé garnered the US Billboard Hot 100 number-one singles \"Crazy in Love\", \"Baby Boy\", \"Check on It\", \"Irreplaceable\", and \"Single Ladies (Put a Ring on It)\".\nAfter forming the management company Parkwood Entertainment, Beyoncé embraced traditional R&B and soul on 4 (2011). The electronic-influenced Beyoncé (2013) popularized surprise and visual albums, inspiring the setting of Friday as Global Release Day, while the eclectic Lemonade (2016) sparked sociopolitical discourse and was the best-selling album of 2016. Her ongoing trilogy project—consisting of the queer-inspired dance album Renaissance (2022) and the Americana-rooted country record Cowboy Carter (2024)—has highlighted the overlooked contributions of Black pioneers to American musical and cultural history, spawning the respective US number-one singles \"Break My Soul\" and \"Texas Hold 'Em\".\nBeyoncé is one of the best-selling music artists of all time, with estimated sales of over 200 million records. She is the most-certified female artist by the Recording Industry Association of America and the only woman whose first eight studio albums each debuted atop the US Billboard 200. One of the most-awarded artists in popular music, she is the recipient of a record 35 Grammy Awards, 30 MTV Video Music Awards, a Primetime Emmy Award, and a Peabody Award. Beyoncé is the most-awarded artist of the BET Awards (36), NAACP Image Awards (32), and Soul Train Music Awards (25). The first woman to headline an all-stadium tour, she is the highest-grossing Black live music artist.",
       "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
       "image": "images/beyonce.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
@@ -154,7 +348,7 @@
         "birthDate": "1981-09-04",
         "deathDate": "",
         "age": 45,
-        "careerStart": "1990-00-00",
+        "careerStart": "1990",
         "careerEnd": "",
         "birthPlace": "Houston",
         "nationality": [
@@ -175,6 +369,7 @@
           "Grammy Award for Best R&B Song",
           "MTV Movie Award for Best Fight",
           "Grammy Award for Best Melodic Rap Performance",
+          "Grammy Award for Best R&B Performance by a Duo or Group with Vocals",
           "Grammy Award for Best R&B Song"
         ],
         "family": [
@@ -234,7 +429,7 @@
         "birthDate": "1974-11-11",
         "deathDate": "",
         "age": 52,
-        "careerStart": "1989-00-00",
+        "careerStart": "1989",
         "careerEnd": "",
         "birthPlace": "Los Angeles",
         "nationality": [
@@ -291,19 +486,67 @@
         "birthDate": "1981-09-26",
         "deathDate": "",
         "age": 45,
-        "careerStart": "1995-10-00",
-        "careerEnd": "2022-09-00",
-        "birthPlace": "",
+        "careerStart": "1995-10",
+        "careerEnd": "2022-09",
+        "birthPlace": "Saginaw",
         "nationality": [
           "United States"
         ],
         "occupations": [
+          "tennis player",
+          "autobiographer",
           "actor",
-          "businessperson"
+          "businessperson",
+          "writer"
         ],
-        "education": [],
-        "awards": [],
-        "family": []
+        "education": [
+          "The Art Institute of Fort Lauderdale",
+          "homeschooling",
+          "Isenberg School of Management"
+        ],
+        "awards": [
+          "Laureus World Sports Award for Sportswoman of the Year",
+          "Best Female Tennis Player ESPY Award",
+          "Laureus World Sports Award for Sportswoman of the Year",
+          "Best Female Athlete ESPY Award",
+          "NAACP Image Award – President's Award"
+        ],
+        "family": [
+          {
+            "id": "Q1959913",
+            "name": "Richard A Williams Jr",
+            "relation": "Father",
+            "file": "Richard Williams at Acura Classic.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Williams%20at%20Acura%20Classic.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Richard_Williams_at_Acura_Classic.jpg"
+          },
+          {
+            "id": "Q7099217",
+            "name": "Oracene Price",
+            "relation": "Mother",
+            "file": "Oracene Price.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oracene%20Price.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Oracene_Price.jpg"
+          },
+          {
+            "id": "Q4721504",
+            "name": "Alexis Ohanian",
+            "relation": "Spouse",
+            "file": "TechCrunch Disrupt NY 2015 - Day 3 (17205541529).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202015%20-%20Day%203%20(17205541529).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2015_-_Day_3_(17205541529).jpg"
+          },
+          {
+            "id": "Q60664634",
+            "name": "Alexis Olympia Ohanian, Jr.",
+            "relation": "Child"
+          },
+          {
+            "id": "Q75386088",
+            "name": "Isabella Soames",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -311,7 +554,7 @@
       "category": "Pioneers",
       "role": "Scientist & former president",
       "id": "a-p-j-abdul-kalam",
-      "extract": "Avul Pakir Jainulabdeen Abdul Kalam (  UB-duul kə-LAHM; 15 October 1931 – 27 July 2015) was an Indian aerospace engineer and science administrator who served as president of India from 2002 to 2007. In 1997, he was awarded India's highest civilian honour, the Bharat Ratna, for his contribution to the scientific research and modernisation of defence technology in India.\nBorn and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He is popularly known as the \"Missile Man of India\" for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.\nKalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. He was widely referred to as the \"People's President\". He engaged in teaching, writing and public service after his presidency. While delivering a lecture at IIM Shillong, Kalam collapsed and died from an apparent cardiac arrest on 27 July 2015, aged 83. Thousands attended the funeral ceremony held in his hometown of Rameswaram, where he was buried with full state honours. A memorial was inaugurated near his home town in 2017.\n\n",
+      "extract": "Avul Pakir Jainulabdeen Abdul Kalam (  UB-duul kə-LAHM; 15 October 1931 – 27 July 2015) was an Indian aerospace engineer and science administrator who served as president of India from 2002 to 2007. In 1997, he was awarded India's highest civilian honour, the Bharat Ratna, for his contribution to the scientific research and modernisation of defence technology in India.\nBorn and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He is popularly known as the \"Missile Man of India\" for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.\nKalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. He was widely referred to as the \"People's President\". He engaged in teaching, writing and public service after his presidency. While delivering a lecture at IIM Shillong, Kalam collapsed and died from an apparent cardiac arrest on 27 July 2015, aged 83. Thousands attended the funeral ceremony held in his hometown of Rameswaram, where he was buried with full state honours. A memorial was inaugurated near his home town in 2017.",
       "source": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
       "image": "images/a-p-j-abdul-kalam.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg",
@@ -323,14 +566,10 @@
         "careerStart": "",
         "careerEnd": "",
         "birthPlace": "",
-        "nationality": [
-          "India"
-        ],
+        "nationality": [],
         "occupations": [],
         "education": [],
-        "awards": [
-          "Padma Bhushan"
-        ],
+        "awards": [],
         "family": []
       }
     },
@@ -348,20 +587,13 @@
         "birthDate": "1966-01-06",
         "deathDate": "",
         "age": 60,
-        "careerStart": "1985-00-00",
+        "careerStart": "1985",
         "careerEnd": "",
         "birthPlace": "",
-        "nationality": [
-          "India"
-        ],
-        "occupations": [
-          "singer"
-        ],
+        "nationality": [],
+        "occupations": [],
         "education": [],
-        "awards": [
-          "Padma Bhushan",
-          "CNN-News18 Indian of the Year"
-        ],
+        "awards": [],
         "family": []
       }
     },
@@ -379,20 +611,13 @@
         "birthDate": "1987-01-05",
         "deathDate": "",
         "age": 39,
-        "careerStart": "2006-00-00",
+        "careerStart": "2006",
         "careerEnd": "",
         "birthPlace": "",
-        "nationality": [
-          "India"
-        ],
-        "occupations": [
-          "actor",
-          "film actor"
-        ],
+        "nationality": [],
+        "occupations": [],
         "education": [],
-        "awards": [
-          "CNN-News18 Indian of the Year"
-        ],
+        "awards": [],
         "family": []
       }
     },
@@ -434,17 +659,13 @@
         "birthDate": "1958-08-29",
         "deathDate": "2009-06-25",
         "age": 50,
-        "careerStart": "1964-00-00",
-        "careerEnd": "2009-00-00",
+        "careerStart": "1964",
+        "careerEnd": "2009",
         "birthPlace": "",
         "nationality": [],
-        "occupations": [
-          "singer"
-        ],
+        "occupations": [],
         "education": [],
-        "awards": [
-          "Genesis Award"
-        ],
+        "awards": [],
         "family": []
       }
     },
@@ -453,7 +674,7 @@
       "category": "Film",
       "role": "Actor",
       "id": "amitabh-bachchan",
-      "extract": "Amitabh Bachchan (né Srivastava; born 11 October 1942) is an Indian actor, playback singer, and producer who primarily works in Hindi cinema. Widely considered one of the greatest, most accomplished and commercially successful actors in the history of Indian cinema, he has starred in over 200 films.  Bachchan has been called \"the Angry Young Man\", the Shahenshah of Bollywood, Sadi ke Mahanayak (literally meaning \"superstar of the century\"), Bollywood's Star of the Millennium, or simply Big B. His dominance in the Indian film industry during the 1970s–80s led the French director François Truffaut to describe him as a \"one-man industry\". He is a recipient of several accolades including seven National Film Awards and seventeen Filmfare Awards & one South Filmfare award.\nBachchan was born in Allahabad (now Prayagraj), and he was educated at Sherwood College, Nainital, Uttarakhand and Kirori Mal College, University of Delhi. His film career started in 1969 as a voice narrator in Mrinal Sen's film Bhuvan Shome and first gained popularity in the early-1970s, with films, such as Anand, Zanjeer, Namak Haraam and Roti Kapda Aur Makaan. He achieved greater stardom in later years, being dubbed as \"Angry Young Man\" for several of his on-screen roles in Hindi films. He consistently starred in a number of top-grossing Hindi films from the mid-1970s to the 1980s, such as Deewaar, Sholay, Kabhi Kabhie, Hera Pheri, Amar Akbar Anthony, Parvarish, Trishul, Don, Muqaddar Ka Sikandar, Kasme Vaade, Suhaag, Kaala Patthar, Dostana, Naseeb, Lawaaris, Namak Halaal, Khud-Daar, Coolie, Andhaa Kanoon, Sharaabi and Mard. Some of his most acclaimed performances, include Majboor, Chupke Chupke, Mili, Do Anjaane, Alaap, The Great Gambler, Shaan, Barsaat Ki Ek Raat, Silsila, Kaalia, Satte Pe Satta, Bemisal, Shakti, Aakhree Raasta and Shahenshah. Bachchan was voted the \"greatest star of stage or screen\" in the BBC Your Millennium online users poll in 1999. In October 2003, Time magazine said he is the undisputed godfather of Bollywood.\nAfter taking a break from acting in the 1990s, Bachchan's resurgence was marked in 2000 with Mohabbatein. Since then he starred in several successful and acclaimed films like Kabhi Khushi Kabhie Gham, Aankhen, Baghban, Veer-Zaara, Khakee, Black, Sarkar, Kabhi Alvida Naa Kehna, Cheeni Kum, Paa, Piku, Pink, Badla, Brahmāstra: Part One – Shiva and Kalki 2898 AD. He also made an appearance in the Hollywood film, The Great Gatsby (2013), in which he played a non-Indian Jewish character.\nBachchan has won numerous accolades in his career, including record four National Film Awards in Best Actor category and many awards at international film festivals and award ceremonies. He has won sixteen Filmfare Awards and is the most nominated performer in any major acting category at Filmfare with 34 nominations in Best Actor and 42 nominations overall. The Government of India honoured him with the Padma Shri in 1984, the Padma Bhushan in 2001, the Padma Vibhushan in 2015, and India's highest award in the field of cinema, the Dadasaheb Phalke Award in 2018 for his contributions to the arts. The Government of France honoured him with its highest civilian honour, Officer of the Legion of Honour, in 2007 for his exceptional career in the world of cinema and beyond.\nIn addition to acting, Bachchan has worked as a playback singer, film producer, and television presenter. He has hosted several seasons of the game show Kaun Banega Crorepati, which is the Indian version of the game show franchise, Who Wants to Be a Millionaire?. He also entered politics for a time in the 1980s. Bachchan has also been involved in several humanitarian works and he is a brand endorser in India. Beyond the Indian subcontinent, he acquired a large overseas following of the South Asian diaspora, as well as others, in markets including Africa (South Africa, Eastern Africa, and Mauritius), the Middle East (especially Egypt and the UAE), the United Kingdom, Russia, Central Asia, the Caribbean (Guyana, Suriname, and Trinidad and Tobago), Oceania (Fiji, Australia, and New Zealand), Canada and the United States.\n\n",
+      "extract": "Amitabh Bachchan (né Srivastava; born 11 October 1942) is an Indian actor, playback singer, and producer who primarily works in Hindi cinema. Widely considered one of the greatest, most accomplished and commercially successful actors in the history of Indian cinema, he has starred in over 200 films.  Bachchan has been called \"the Angry Young Man\", the Shahenshah of Bollywood, Sadi ke Mahanayak (literally meaning \"superstar of the century\"), Bollywood's Star of the Millennium, or simply Big B. His dominance in the Indian film industry during the 1970s–80s led the French director François Truffaut to describe him as a \"one-man industry\". He is a recipient of several accolades including seven National Film Awards and seventeen Filmfare Awards & one South Filmfare award.\nBachchan was born in Allahabad (now Prayagraj), and he was educated at Sherwood College, Nainital, Uttarakhand and Kirori Mal College, University of Delhi. His film career started in 1969 as a voice narrator in Mrinal Sen's film Bhuvan Shome and first gained popularity in the early-1970s, with films, such as Anand, Zanjeer, Namak Haraam and Roti Kapda Aur Makaan. He achieved greater stardom in later years, being dubbed as \"Angry Young Man\" for several of his on-screen roles in Hindi films. He consistently starred in a number of top-grossing Hindi films from the mid-1970s to the 1980s, such as Deewaar, Sholay, Kabhi Kabhie, Hera Pheri, Amar Akbar Anthony, Parvarish, Trishul, Don, Muqaddar Ka Sikandar, Kasme Vaade, Suhaag, Kaala Patthar, Dostana, Naseeb, Lawaaris, Namak Halaal, Khud-Daar, Coolie, Andhaa Kanoon, Sharaabi and Mard. Some of his most acclaimed performances, include Majboor, Chupke Chupke, Mili, Do Anjaane, Alaap, The Great Gambler, Shaan, Barsaat Ki Ek Raat, Silsila, Kaalia, Satte Pe Satta, Bemisal, Shakti, Aakhree Raasta and Shahenshah. Bachchan was voted the \"greatest star of stage or screen\" in the BBC Your Millennium online users poll in 1999. In October 2003, Time magazine said he is the undisputed godfather of Bollywood.\nAfter taking a break from acting in the 1990s, Bachchan's resurgence was marked in 2000 with Mohabbatein. Since then he starred in several successful and acclaimed films like Kabhi Khushi Kabhie Gham, Aankhen, Baghban, Veer-Zaara, Khakee, Black, Sarkar, Kabhi Alvida Naa Kehna, Cheeni Kum, Paa, Piku, Pink, Badla, Brahmāstra: Part One – Shiva and Kalki 2898 AD. He also made an appearance in the Hollywood film, The Great Gatsby (2013), in which he played a non-Indian Jewish character.\nBachchan has won numerous accolades in his career, including record four National Film Awards in Best Actor category and many awards at international film festivals and award ceremonies. He has won sixteen Filmfare Awards and is the most nominated performer in any major acting category at Filmfare with 34 nominations in Best Actor and 42 nominations overall. The Government of India honoured him with the Padma Shri in 1984, the Padma Bhushan in 2001, the Padma Vibhushan in 2015, and India's highest award in the field of cinema, the Dadasaheb Phalke Award in 2018 for his contributions to the arts. The Government of France honoured him with its highest civilian honour, Officer of the Legion of Honour, in 2007 for his exceptional career in the world of cinema and beyond.\nIn addition to acting, Bachchan has worked as a playback singer, film producer, and television presenter. He has hosted several seasons of the game show Kaun Banega Crorepati, which is the Indian version of the game show franchise, Who Wants to Be a Millionaire?. He also entered politics for a time in the 1980s. Bachchan has also been involved in several humanitarian works and he is a brand endorser in India. Beyond the Indian subcontinent, he acquired a large overseas following of the South Asian diaspora, as well as others, in markets including Africa (South Africa, Eastern Africa, and Mauritius), the Middle East (especially Egypt and the UAE), the United Kingdom, Russia, Central Asia, the Caribbean (Guyana, Suriname, and Trinidad and Tobago), Oceania (Fiji, Australia, and New Zealand), Canada and the United States.",
       "source": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
       "image": "images/amitabh-bachchan.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg",
@@ -462,72 +683,14 @@
         "birthDate": "1942-10-11",
         "deathDate": "",
         "age": 84,
-        "careerStart": "1969-00-00",
+        "careerStart": "1969",
         "careerEnd": "",
-        "birthPlace": "Prayagraj",
-        "nationality": [
-          "India",
-          "United Kingdom"
-        ],
-        "occupations": [
-          "film actor",
-          "film producer",
-          "singer",
-          "television actor",
-          "actor"
-        ],
-        "education": [
-          "Sherwood College",
-          "Kirori Mal College",
-          "Boys' High School & College",
-          "Post Graduate Government College – 11, Chandigarh"
-        ],
-        "awards": [
-          "Padma Bhushan",
-          "Filmfare Lifetime Achievement Award",
-          "National Film Award for Best Actor",
-          "CNN-News18 Indian of the Year",
-          "Officer of the Legion of Honour"
-        ],
-        "family": [
-          {
-            "id": "Q9575",
-            "name": "Harivansh Rai Bachchan",
-            "relation": "Father",
-            "file": "Harivansh Rai Bachchan 2003 stamp of India.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harivansh%20Rai%20Bachchan%202003%20stamp%20of%20India.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Harivansh_Rai_Bachchan_2003_stamp_of_India.jpg"
-          },
-          {
-            "id": "Q2723530",
-            "name": "Teji Bachchan",
-            "relation": "Mother"
-          },
-          {
-            "id": "Q464932",
-            "name": "Jaya Bachchan",
-            "relation": "Spouse",
-            "file": "Jaya B Big B’s birthday.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaya%20B%20Big%20B%E2%80%99s%20birthday.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Jaya_B_Big_B%E2%80%99s_birthday.jpg"
-          },
-          {
-            "id": "Q187058",
-            "name": "Abhishek Bachchan",
-            "relation": "Child",
-            "file": "Abhishek Bachchan.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abhishek%20Bachchan.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Abhishek_Bachchan.jpg"
-          },
-          {
-            "id": "Q2774229",
-            "name": "Shweta Bachchan Nanda",
-            "relation": "Child",
-            "file": "Shweta Bachchan Nanda at Timekeepers Chopard event.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shweta%20Bachchan%20Nanda%20at%20Timekeepers%20Chopard%20event.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Shweta_Bachchan_Nanda_at_Timekeepers_Chopard_event.jpg"
-          }
-        ]
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
       }
     },
     {
@@ -544,12 +707,10 @@
         "birthDate": "1973-04-24",
         "deathDate": "",
         "age": 53,
-        "careerStart": "1989-00-00",
-        "careerEnd": "2013-00-00",
+        "careerStart": "1989",
+        "careerEnd": "2013",
         "birthPlace": "",
-        "nationality": [
-          "India"
-        ],
+        "nationality": [],
         "occupations": [],
         "education": [],
         "awards": [],
@@ -572,61 +733,12 @@
         "age": 91,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "Hampstead",
-        "nationality": [
-          "United Kingdom"
-        ],
-        "occupations": [
-          "university teacher",
-          "activist",
-          "ethologist",
-          "primatologist",
-          "anthropologist"
-        ],
-        "education": [
-          "Newnham College",
-          "University of Cambridge"
-        ],
-        "awards": [
-          "Officer of the Legion of Honour",
-          "Dame Commander of the Order of the British Empire",
-          "Princess of Asturias Award for Technical and Scientific Research",
-          "William Procter Prize for Scientific Achievement",
-          "Catalonia International Prize"
-        ],
-        "family": [
-          {
-            "id": "Q18536075",
-            "name": "Mortimer Morris-Goodall",
-            "relation": "Father"
-          },
-          {
-            "id": "Q110518652",
-            "name": "Margaret Myfanwe Joseph",
-            "relation": "Mother"
-          },
-          {
-            "id": "Q1281022",
-            "name": "Hugo van Lawick",
-            "relation": "Spouse",
-            "file": "Jesús Mosterín, Hugo van Lawick and Félix Rodríguez de la Fuente in Africa (1969).jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jes%C3%BAs%20Moster%C3%ADn%2C%20Hugo%20van%20Lawick%20and%20F%C3%A9lix%20Rodr%C3%ADguez%20de%20la%20Fuente%20in%20Africa%20(1969).jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Jes%C3%BAs_Moster%C3%ADn%2C_Hugo_van_Lawick_and_F%C3%A9lix_Rodr%C3%ADguez_de_la_Fuente_in_Africa_(1969).jpg"
-          },
-          {
-            "id": "Q123166150",
-            "name": "Derek Bryceson",
-            "relation": "Spouse",
-            "file": "Derek Bryceson (The National Archives UK - CO 1069-157-21 (cropped)).jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek%20Bryceson%20(The%20National%20Archives%20UK%20-%20CO%201069-157-21%20(cropped)).jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Derek_Bryceson_(The_National_Archives_UK_-_CO_1069-157-21_(cropped)).jpg"
-          },
-          {
-            "id": "Q123166218",
-            "name": "Hugo Eric Louis van Lawick",
-            "relation": "Child"
-          }
-        ]
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
       }
     },
     {
@@ -829,7 +941,41 @@
       "extract": "Ansel Easton Adams ( AN-səl; February 20, 1902 – April 22, 1984) was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocating \"pure\" photography which favored sharp focus and the use of the full tonal range of a photograph. He and Fred Archer developed a system of image-making called the Zone System, a method of achieving a desired final print through a technical understanding of how the tonal range of an image is the result of choices made in exposure, negative development, and printing.\nAdams was a life-long advocate for environmental conservation, and his photographic practice was deeply entwined with this advocacy. At age 14, he was given his first camera during his first visit to Yosemite National Park. He developed his early photographic work as a member of the Sierra Club. He was later contracted with the United States Department of the Interior to make photographs of national parks. For his work and his persistent advocacy, which helped expand the National Park system, he was awarded the Presidential Medal of Freedom in 1980.\nIn the founding and establishment of the photography department at the Museum of Modern Art in New York City, an important landmark in securing photography's institutional legitimacy, Adams was a key advisor. He assisted the staging of that department's first photography exhibition, helped to found the photography magazine Aperture and co-founded the Center for Creative Photography at the University of Arizona.",
       "source": "https://en.wikipedia.org/wiki/Ansel_Adams",
       "image": "images/ansel-adams.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Ansel_Adams_and_camera.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Ansel_Adams_and_camera.jpg",
+      "wikidataId": "Q60809",
+      "details": {
+        "birthDate": "1902-02-20",
+        "deathDate": "1984-04-22",
+        "age": 82,
+        "careerStart": "1930",
+        "careerEnd": "1984",
+        "birthPlace": "San Francisco",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "photographer",
+          "pianist",
+          "writer",
+          "mountaineer",
+          "university teacher"
+        ],
+        "education": [],
+        "awards": [
+          "Guggenheim Fellowship",
+          "Hasselblad Award",
+          "Presidential Medal of Freedom",
+          "California Hall of Fame",
+          "John Muir Award"
+        ],
+        "family": [
+          {
+            "id": "Q1064886",
+            "name": "Charles Hitchcock Adams",
+            "relation": "Father"
+          }
+        ]
+      }
     },
     {
       "title": "Anya Taylor-Joy",
@@ -839,7 +985,54 @@
       "extract": "Anya-Josephine Marie Taylor-Joy (; born 16 April 1996) is an actress. Her accolades include an Actor Award and Golden Globe Award, in addition to a nomination for a Primetime Emmy Award.\nTaylor-Joy made her feature film debut with the leading role in Robert Eggers's acclaimed horror film The Witch (2015). She followed this by starring in M. Night Shyamalan's thrillers Split (2016) and Glass (2019). She has since portrayed the titular roles in Emma (2020) and Furiosa: A Mad Max Saga (2024); voiced Princess Peach in The Super Mario Bros. Movie (2023) and its sequel; and portrayed Alia Atreides in the latter two films of Denis Villeneuve's Dune trilogy. Her other film credits include Thoroughbreds (2017), Last Night in Soho (2021), The Northman (2022), and The Menu (2022).\nOn television, Taylor-Joy gained recognition for her portrayal of Beth Harmon in the Netflix miniseries The Queen's Gambit (2020), which earned her an Actor Award and Golden Globe Award for Best Actress and a nomination for the Primetime Emmy for Outstanding Lead Actress. She also starred in the BBC two-part series The Miniaturist (2017), the crime drama Peaky Blinders (2019–2022), the fantasy series The Dark Crystal: Age of Resistance (2019), and the Apple TV miniseries Lucky (2026).",
       "source": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
       "image": "images/anya-taylor-joy.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+      "wikidataId": "Q20882479",
+      "details": {
+        "birthDate": "1996-04-16",
+        "deathDate": "",
+        "age": 30,
+        "careerStart": "2013",
+        "careerEnd": "",
+        "birthPlace": "Miami",
+        "nationality": [
+          "United Kingdom",
+          "United States"
+        ],
+        "occupations": [
+          "model",
+          "television actor",
+          "film actor",
+          "voice actor",
+          "executive producer"
+        ],
+        "education": [
+          "Queen's Gate School",
+          "Northlands School"
+        ],
+        "awards": [
+          "Golden Globe Award for Best Actress – Miniseries or Television Film",
+          "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Miniseries or Television Movie",
+          "Critics' Choice Television Award for Best Movie/Miniseries Actress",
+          "Trophée Chopard"
+        ],
+        "family": [
+          {
+            "id": "Q105881670",
+            "name": "Dennis Taylor",
+            "relation": "Father"
+          },
+          {
+            "id": "Q106785782",
+            "name": "Jennifer Marina Joy-Morancho",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q123346441",
+            "name": "Malcolm McRae",
+            "relation": "Spouse"
+          }
+        ]
+      }
     },
     {
       "title": "Florence Pugh",
@@ -849,7 +1042,33 @@
       "extract": "Florence Pugh ( PEW; born 3 January 1996) is an English actress. Her accolades include a British Independent Film Award and three Critics' Choice Awards, in addition to nominations for an Academy Award, three BAFTA Awards and a Golden Globe Award.\nPugh made her acting debut in the drama film The Falling (2014), before starring in the independent drama Lady Macbeth (2016) and the miniseries The Little Drummer Girl (2018). Her international breakthrough came in 2019 with her portrayals of professional wrestler Paige in the sports film Fighting with My Family, Dani Ardor in the horror film Midsommar, and Amy March in the period drama Little Women. The latter performance earned her a nomination for the Academy Award for Best Supporting Actress.\nPugh achieved wider recognition for portraying Yelena Belova / Black Widow in the Marvel Cinematic Universe, starring in the films Black Widow (2021), Thunderbolts* (2025), Spider-Man: Brand New Day, and Avengers: Doomsday (both 2026), as well as the Disney+ miniseries Hawkeye (2021). She also voiced Goldilocks in Puss in Boots: The Last Wish (2022), and portrayed Jean Tatlock in Oppenheimer (2023) and Princess Irulan in the latter two films of Denis Villeneuve's Dune trilogy. Pugh earned further acclaim for her performances in the film We Live in Time (2024) and the Netflix miniseries East of Eden (2026).",
       "source": "https://en.wikipedia.org/wiki/Florence_Pugh",
       "image": "images/florence-pugh.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Florence_Pugh_2026.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Florence_Pugh_2026.jpg",
+      "wikidataId": "Q22277803",
+      "details": {
+        "birthDate": "1996-01-03",
+        "deathDate": "",
+        "age": 30,
+        "careerStart": "2014",
+        "careerEnd": "",
+        "birthPlace": "Oxford",
+        "nationality": [
+          "United Kingdom"
+        ],
+        "occupations": [
+          "actor",
+          "film actor",
+          "singer",
+          "songwriter"
+        ],
+        "education": [
+          "St Edward's School",
+          "Cokethorpe School"
+        ],
+        "awards": [
+          "Trophée Chopard"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Tommy Tuberville",
@@ -859,7 +1078,36 @@
       "extract": "Thomas Hawley Tuberville (; TUB-ər-vil; born September 18, 1954) is an American politician, businessman, and retired college football coach and sports broadcaster, who is the governor-elect of Alabama. Tuberville is a member of the Republican Party and, since 2021, the senior senator from Alabama. \nBorn in Camden, Arkansas, Tuberville graduated from Southern Arkansas University in 1976. Before entering politics, Tuberville was the head football coach at Auburn University from 1999 to 2008. He was also the head football coach at the University of Mississippi from 1995 to 1998, Texas Tech University from 2010 to 2012, and the University of Cincinnati from 2013 to 2016. Tuberville won five national coach-of-the-year awards (AP, AFCA, Sporting News, Walter Camp, and Bear Bryant) after Auburn's 13–0 season in 2004, in which Auburn won the Southeastern Conference title and the Sugar Bowl, but was left out of the BCS National Championship Game. He earned his 100th career win in 2007. Tuberville is the only Auburn football coach to beat in-state rival Alabama six consecutive times. In 2015, he was the president of the American Football Coaches Association. He worked for ESPN as a color analyst for its college football coverage during 2017.\nIn his first political campaign, Tuberville ran for Senate in 2020, winning the Republican primary and defeating Democratic incumbent Doug Jones. Establishing himself as an ally of President Donald Trump, he was among a group of Republican senators who voted to object to the certification of the 2020 presidential election. In 2023, in protest of a Defense Department policy reimbursing travel for soldiers seeking abortions, Tuberville blocked all promotions of senior officers in the U.S. military for 10 months, delaying over 450 promotions. He initially planned to run for reelection, but later announced that he would instead run in the 2026 Alabama gubernatorial election, which he won. Tuberville was the sole U.S. Senator to vote against overriding Trump's veto of the Epstein Files Transparency Act II.\n\n",
       "source": "https://en.wikipedia.org/wiki/Tommy_Tuberville",
       "image": "images/tommy-tuberville.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Tommy_tuberville.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Tommy_tuberville.jpg",
+      "wikidataId": "Q7819948",
+      "details": {
+        "birthDate": "1954-09-18",
+        "deathDate": "",
+        "age": 72,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "Camden",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "head coach",
+          "American football player",
+          "politician"
+        ],
+        "education": [
+          "Harmony Grove High School",
+          "Southern Arkansas University"
+        ],
+        "awards": [
+          "Associated Press College Football Coach of the Year Award",
+          "AFCA Coach of the Year",
+          "Paul \"Bear\" Bryant Award",
+          "Sporting News College Football Coach of the Year",
+          "Walter Camp Coach of the Year Award"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Justin Timberlake",
@@ -869,7 +1117,61 @@
       "extract": "Justin Randall Timberlake (born January 31, 1981) is an American singer, songwriter, actor, and record producer. Dubbed the \"Prince of Pop\", he is known for his showmanship, tenor vocal range, versatility across the entertainment industry, and frequent collaborations with hip-hop producers such as the Neptunes and Timbaland.\nAs a child, Timberlake appeared on the competition show Star Search and was a cast member on Disney Channel's The All New Mickey Mouse Club (1993–1995). He rose to fame in the late 1990s as a member of NSYNC, one of the best-selling boy bands of all time. His first two solo albums, Justified (2002) and FutureSex/LoveSounds (2006), both sold over 10 million copies worldwide. The latter became his first to debut atop the US Billboard 200 and produced the US Billboard Hot 100 chart-topping singles \"SexyBack\", \"My Love\", and \"What Goes Around... Comes Around\". Timberlake scored his fourth US number-one single with a feature on Timbaland's \"Give It to Me\", before landing roles in the films Shrek the Third (2007), The Love Guru (2008), The Social Network (2010), Bad Teacher, Friends with Benefits and In Time (all 2011).\nTimberlake's next three albums―The 20/20 Experience, The 20/20 Experience – 2 of 2 (both 2013), and Man of the Woods (2018)―all peaked atop the Billboard 200; the first of these became the best-selling album of 2013 in the United States. In 2016, he began voicing Branch with the first film of the Trolls franchise. \"Can't Stop the Feeling!\", a song from its soundtrack, became his fifth US number-one single and earned him an Academy Award nomination. His sixth album, Everything I Thought It Was (2024), peaked in the top five. Timberlake also continued his film career, with roles in Wonder Wheel (2017), Palmer (2021) and Reptile (2023).\nTimberlake has received numerous accolades, including ten Grammy Awards, four Primetime Emmy Awards, three Brit Awards, nine Billboard Music Awards, seven American Music Awards and eleven MTV Video Music Awards (including the Michael Jackson Video Vanguard Award). He is one of the best-selling music artists of all time. Time named him one of the 100 most influential people in the world in 2007 and 2013. In 2019, Timberlake received the Contemporary Icon Award by the Songwriters Hall of Fame and an honorary Doctor of Music degree from Berklee College of Music. He also has a star on the Hollywood Walk of Fame as a member of NSYNC. Billboard ranked him among the Greatest Pop Stars of the 21st Century in 2024.",
       "source": "https://en.wikipedia.org/wiki/Justin_Timberlake",
       "image": "images/justin-timberlake.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Justin_Timberlake_(27868667044)_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Justin_Timberlake_(27868667044)_(cropped).jpg",
+      "wikidataId": "Q43432",
+      "details": {
+        "birthDate": "1981-01-31",
+        "deathDate": "",
+        "age": 45,
+        "careerStart": "1992",
+        "careerEnd": "",
+        "birthPlace": "Memphis",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "singer",
+          "songwriter",
+          "record producer",
+          "dancer",
+          "actor"
+        ],
+        "education": [
+          "University of Nebraska High School"
+        ],
+        "awards": [
+          "Primetime Emmy Award for Outstanding Original Music and Lyrics",
+          "Grammy Award for Best Melodic Rap Performance",
+          "Primetime Emmy Award for Outstanding Guest Actor in a Comedy Series",
+          "Primetime Emmy Award for Outstanding Guest Actor in a Comedy Series",
+          "QQ Music Awards"
+        ],
+        "family": [
+          {
+            "id": "Q96817174",
+            "name": "Randall Timberlake",
+            "relation": "Father"
+          },
+          {
+            "id": "Q96817261",
+            "name": "Lynn Bomar",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q163249",
+            "name": "Jessica Biel",
+            "relation": "Spouse",
+            "file": "Jessica Biel 2012.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Biel%202012.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Jessica_Biel_2012.jpg"
+          },
+          {
+            "id": "Q23820958",
+            "name": "Silas Timberlake",
+            "relation": "Child"
+          }
+        ]
+      }
     },
     {
       "title": "Robert Downey Jr.",
@@ -879,7 +1181,69 @@
       "extract": "Robert John Downey Jr. (born April 4, 1965) is an American actor. His films as a leading actor have grossed over $14.3 billion worldwide, making him one of the highest-grossing actors of all time. Downey was the highest-paid actor in the world annually from 2013 to 2015. Known for his versatility across roles, he is the recipient of various accolades, including an Academy Award, a Daytime Emmy Award, three Golden Globe Awards, and two British Academy Film Awards.\nAt the age of five, Downey made his acting debut in his father Robert Downey Sr.'s film Pound (1970). He rose to prominence by working with the Brat Pack for the teen films Weird Science (1985) and Less than Zero (1987). His portrayal of Charlie Chaplin in the biopic Chaplin (1992) earned him the BAFTA Award for Best Actor and an Academy Award nomination. After spending less than a year at a treatment facility on drug charges, Downey joined the television series Ally McBeal in 2000, earning a Golden Globe for his performance. Dismissed from the show in 2001 following further drug-related arrests, he entered a court-ordered rehabilitation program and has remained sober since 2003.\nDowney revitalized his career by starring as Tony Stark / Iron Man in ten Marvel Cinematic Universe films, beginning with Iron Man (2008) and culminating with Avengers: Endgame (2019). During this period, he also starred in Sherlock Holmes (2009), Due Date (2010), Sherlock Holmes: A Game of Shadows (2011), and The Judge (2014). He earned his second Academy Award nomination for his performance in the satirical comedy  Tropic Thunder (2008) and later won the Academy Award for Best Supporting Actor for his portrayal of bureaucrat Lewis Strauss in Christopher Nolan's Oppenheimer (2023). Downey later returned to the Marvel Cinematic Universe to portray Victor von Doom / Doctor Doom in Avengers: Doomsday (2026) and its upcoming sequel Avengers: Secret Wars (2027).\nTime named Downey one of the 100 most influential people in the world in 2008 and Forbes featured him on the Celebrity 100 in 2013 and 2014. He has pursued music, releasing the jazz-pop album The Futurist (2004), which charted on the US Billboard 200. Divorced from singer Deborah Falconer, Downey has been married to film producer Susan Levin since 2005; they co-founded the production company Team Downey. Downey has three children: one with Falconer and two with Levin. The Independent named one of the greatest film actors of the 21st century in 2025, and he received a star on the Hollywood Walk of Fame in 2026.",
       "source": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
       "image": "images/robert-downey-jr.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+      "wikidataId": "Q165219",
+      "details": {
+        "birthDate": "1965-04-04",
+        "deathDate": "",
+        "age": 61,
+        "careerStart": "1970",
+        "careerEnd": "",
+        "birthPlace": "Manhattan",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "actor",
+          "television actor",
+          "film producer",
+          "musician",
+          "screenwriter"
+        ],
+        "education": [
+          "Santa Monica High School"
+        ],
+        "awards": [
+          "California Hall of Fame",
+          "Golden Globe Award for Best Actor – Motion Picture Musical or Comedy",
+          "BAFTA Award for Best Actor in a Leading Role",
+          "Golden Globes",
+          "Saturn Award for Best Actor"
+        ],
+        "family": [
+          {
+            "id": "Q587102",
+            "name": "Robert Downey Sr.",
+            "relation": "Father",
+            "file": "Wheeler Winston Dixon and Robert Downey Sr. in 2016.png",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheeler%20Winston%20Dixon%20and%20Robert%20Downey%20Sr.%20in%202016.png?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Wheeler_Winston_Dixon_and_Robert_Downey_Sr._in_2016.png"
+          },
+          {
+            "id": "Q107467183",
+            "name": "Elsie Downey",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q433157",
+            "name": "Susan Downey",
+            "relation": "Spouse",
+            "file": "SusanDowney-byPhilipRomano.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SusanDowney-byPhilipRomano.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:SusanDowney-byPhilipRomano.jpg"
+          },
+          {
+            "id": "Q3020857",
+            "name": "Deborah Falconer",
+            "relation": "Spouse"
+          },
+          {
+            "id": "Q32810868",
+            "name": "Indio Downey",
+            "relation": "Child"
+          }
+        ]
+      }
     }
   ]
 }
