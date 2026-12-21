@@ -6,7 +6,7 @@ on:
     - cron: '17 3 * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -15,24 +15,47 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Refresh biographies
         run: npm run refresh
-      - uses: actions/configure-pages@v5
-      - name: Collect public site
+      - name: Commit refreshed source data
         run: |
-          mkdir _site
-          cp index.html site.css site.js _site/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profiles.json index.html people images
+          git diff --cached --quiet || git commit -m "Automated biography refresh"
+          git push
+      - uses: actions/configure-pages@v5
+      - name: Build public site and sitemap
+        run: |
+          mkdir -p _site
+          cp index.html site.css site.js about.html editorial-policy.html privacy-policy.html disclaimer.html contact.html _site/
           cp -r people images _site/
+          BASE="https://popcornmovieshub.github.io/famcelbsbios"
+          {
+            echo 'User-agent: *'
+            echo 'Allow: /'
+            echo "Sitemap: $BASE/sitemap.xml"
+          } > _site/robots.txt
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            for page in index.html about.html editorial-policy.html privacy-policy.html disclaimer.html contact.html; do
+              echo "<url><loc>$BASE/$page</loc></url>"
+            done
+            for page in _site/people/*.html; do
+              name=$(basename "$page")
+              echo "<url><loc>$BASE/people/$name</loc></url>"
+            done
+            echo '</urlset>'
+          } > _site/sitemap.xml
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v4
