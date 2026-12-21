@@ -109,12 +109,12 @@ for (let i = 0; i < people.length; i += 8) {
       }));
       entities = wd.entities || {};
       const relationIds = [...new Set(Object.values(entities).flatMap(entity =>
-        ['P19','P22','P25','P26','P27','P40','P69','P106','P166'].flatMap(prop => (entity.claims?.[prop] || [])
+        ['P19','P22','P25','P26','P27','P40','P69','P106','P166'].flatMap(prop => (entity.claims?.[prop] || []).slice(0, 8)
           .map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean))
-      ))].slice(0, 50);
-      if (relationIds.length) {
+      ))];
+      for (let i = 0; i < relationIds.length; i += 50) {
         const rel = await getJson(api('https://www.wikidata.org/w/api.php', {
-          action:'wbgetentities', ids:relationIds.join('|'), props:'claims|labels', languages:'en', format:'json'
+          action:'wbgetentities', ids:relationIds.slice(i, i + 50).join('|'), props:'claims|labels', languages:'en', format:'json'
         }));
         Object.assign(entities, rel.entities || {});
       }
@@ -124,7 +124,11 @@ for (let i = 0; i < people.length; i += 8) {
   const wdDate = value => {
     if (!value?.time) return '';
     const match = value.time.match(/^[+]?([0-9]{4})-([0-9]{2})-([0-9]{2})/);
-    return match ? match.slice(1).join('-') : '';
+    if (!match) return '';
+    const [, year, month, day] = match;
+    if ((value.precision || 11) <= 9 || month === '00') return year;
+    if (value.precision === 10 || day === '00') return year + '-' + month;
+    return year + '-' + month + '-' + day;
   };
   const wdLabel = id => entities[id]?.labels?.en?.value || '';
   const wdImage = entity => {
