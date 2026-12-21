@@ -38,7 +38,7 @@ jobs:
       - name: Build public site and sitemap
         run: |
           mkdir -p _site
-          cp index.html site.css site.js about.html editorial-policy.html privacy-policy.html disclaimer.html contact.html _site/
+          cp index.html site.css site.js favicon.svg about.html editorial-policy.html privacy-policy.html disclaimer.html contact.html _site/
           cp -r people images _site/
           BASE="https://popcornmovieshub.github.io/famcelbsbios"
           {
