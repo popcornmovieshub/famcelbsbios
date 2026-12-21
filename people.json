@@ -1,31 +1,122 @@
 [
-  {"title":"Taylor Swift","category":"Music","role":"Singer-songwriter"},
-  {"title":"Shah Rukh Khan","category":"Film","role":"Actor & producer"},
-  {"title":"Cristiano Ronaldo","category":"Sports","role":"Footballer"},
-  {"title":"Priyanka Chopra Jonas","category":"Film","role":"Actor & producer"},
-  {"title":"Virat Kohli","category":"Sports","role":"Cricketer"},
-  {"title":"Beyoncé","category":"Music","role":"Singer & performer"},
-  {"title":"Leonardo DiCaprio","category":"Film","role":"Actor & producer"},
-  {"title":"Serena Williams","category":"Sports","role":"Tennis champion"},
-  {"title":"A. P. J. Abdul Kalam","category":"Pioneers","role":"Scientist & former president"},
-  {"title":"A. R. Rahman","category":"Music","role":"Composer & singer"},
-  {"title":"Deepika Padukone","category":"Film","role":"Actor & producer"},
-  {"title":"Lionel Messi","category":"Sports","role":"Footballer"},
-  {"title":"Michael Jackson","category":"Music","role":"Singer & performer"},
-  {"title":"Amitabh Bachchan","category":"Film","role":"Actor"},
-  {"title":"Sachin Tendulkar","category":"Sports","role":"Cricketer"},
-  {"title":"Jane Goodall","category":"Pioneers","role":"Primatologist & conservationist"},
-  {"title":"Billie Eilish","category":"Music","role":"Singer-songwriter"},
-  {"title":"Meryl Streep","category":"Film","role":"Actor"},
-  {"title":"Neeraj Chopra","category":"Sports","role":"Javelin thrower"},
-  {"title":"Malala Yousafzai","category":"Pioneers","role":"Education activist"},
-  {"title":"Lata Mangeshkar","category":"Music","role":"Playback singer"},
-  {"title":"Denzel Washington","category":"Film","role":"Actor & filmmaker"},
-  {"title":"Simone Biles","category":"Sports","role":"Gymnast"},
-  {"title":"Katherine Johnson","category":"Pioneers","role":"Mathematician"},
-  {"title":"Sunny Leone","category":"Adult","role":"Actor & former adult film performer"},
-  {"title":"Sasha Grey","category":"Adult","role":"Actor & former adult film performer"},
-  {"title":"Mia Khalifa","category":"Adult","role":"Media personality & former adult film performer"},
-  {"title":"Jenna Jameson","category":"Adult","role":"Writer & former adult film performer"},
-  {"title":"Asa Akira","category":"Adult","role":"Adult film performer & director"}
+  {
+    "title": "Taylor Swift",
+    "category": "Music",
+    "role": "Singer-songwriter"
+  },
+  {
+    "title": "Shah Rukh Khan",
+    "category": "Film",
+    "role": "Actor & producer"
+  },
+  {
+    "title": "Cristiano Ronaldo",
+    "category": "Sports",
+    "role": "Footballer"
+  },
+  {
+    "title": "Priyanka Chopra Jonas",
+    "category": "Film",
+    "role": "Actor & producer"
+  },
+  {
+    "title": "Virat Kohli",
+    "category": "Sports",
+    "role": "Cricketer"
+  },
+  {
+    "title": "Beyoncé",
+    "category": "Music",
+    "role": "Singer & performer"
+  },
+  {
+    "title": "Leonardo DiCaprio",
+    "category": "Film",
+    "role": "Actor & producer"
+  },
+  {
+    "title": "Serena Williams",
+    "category": "Sports",
+    "role": "Tennis champion"
+  },
+  {
+    "title": "A. P. J. Abdul Kalam",
+    "category": "Pioneers",
+    "role": "Scientist & former president"
+  },
+  {
+    "title": "A. R. Rahman",
+    "category": "Music",
+    "role": "Composer & singer"
+  },
+  {
+    "title": "Deepika Padukone",
+    "category": "Film",
+    "role": "Actor & producer"
+  },
+  {
+    "title": "Lionel Messi",
+    "category": "Sports",
+    "role": "Footballer"
+  },
+  {
+    "title": "Michael Jackson",
+    "category": "Music",
+    "role": "Singer & performer"
+  },
+  {
+    "title": "Amitabh Bachchan",
+    "category": "Film",
+    "role": "Actor"
+  },
+  {
+    "title": "Sachin Tendulkar",
+    "category": "Sports",
+    "role": "Cricketer"
+  },
+  {
+    "title": "Jane Goodall",
+    "category": "Pioneers",
+    "role": "Primatologist & conservationist"
+  },
+  {
+    "title": "Billie Eilish",
+    "category": "Music",
+    "role": "Singer-songwriter"
+  },
+  {
+    "title": "Meryl Streep",
+    "category": "Film",
+    "role": "Actor"
+  },
+  {
+    "title": "Neeraj Chopra",
+    "category": "Sports",
+    "role": "Javelin thrower"
+  },
+  {
+    "title": "Malala Yousafzai",
+    "category": "Pioneers",
+    "role": "Education activist"
+  },
+  {
+    "title": "Lata Mangeshkar",
+    "category": "Music",
+    "role": "Playback singer"
+  },
+  {
+    "title": "Denzel Washington",
+    "category": "Film",
+    "role": "Actor & filmmaker"
+  },
+  {
+    "title": "Simone Biles",
+    "category": "Sports",
+    "role": "Gymnast"
+  },
+  {
+    "title": "Katherine Johnson",
+    "category": "Pioneers",
+    "role": "Mathematician"
+  }
 ]
