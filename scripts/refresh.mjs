@@ -88,7 +88,7 @@ for (let i = 0; i < people.length; i += 8) {
   const batch = people.slice(i, i + 8);
   const params = {
     action:'query', format:'json', redirects:'1', titles:batch.map(p => p.title).join('|'),
-    prop:'extracts|pageimages|info', exintro:'1', explaintext:'1', exlimit:'max',
+    prop:'extracts|pageimages|info|pageprops', ppprop:'wikibase_item', exintro:'1', explaintext:'1', exlimit:'max',
     piprop:'thumbnail|name', pithumbsize:'900', inprop:'url'
   };
   let data;
@@ -100,6 +100,43 @@ for (let i = 0; i < people.length; i += 8) {
     }
   }
   const pages = Object.values(data?.query?.pages || {});
+  const wikidataIds = pages.map(page => page.pageprops?.wikibase_item).filter(Boolean);
+  let entities = {};
+  if (wikidataIds.length) {
+    try {
+      const wd = await getJson(api('https://www.wikidata.org/w/api.php', {
+        action:'wbgetentities', ids:wikidataIds.join('|'), props:'claims|labels', languages:'en', format:'json'
+      }));
+      entities = wd.entities || {};
+      const relationIds = [...new Set(Object.values(entities).flatMap(entity =>
+        ['P19','P22','P25','P26','P27','P40','P69','P106','P166'].flatMap(prop => (entity.claims?.[prop] || [])
+          .map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean))
+      ))].slice(0, 50);
+      if (relationIds.length) {
+        const rel = await getJson(api('https://www.wikidata.org/w/api.php', {
+          action:'wbgetentities', ids:relationIds.join('|'), props:'claims|labels', languages:'en', format:'json'
+        }));
+        Object.assign(entities, rel.entities || {});
+      }
+    } catch (err) { console.warn('Wikidata facts unavailable for this batch:', err.message); }
+  }
+  const wdValue = (entity, prop) => entity?.claims?.[prop]?.[0]?.mainsnak?.datavalue?.value;
+  const wdDate = value => {
+    if (!value?.time) return '';
+    const match = value.time.match(/^[+]?([0-9]{4})-([0-9]{2})-([0-9]{2})/);
+    return match ? match.slice(1).join('-') : '';
+  };
+  const wdLabel = id => entities[id]?.labels?.en?.value || '';
+  const wdImage = entity => {
+    const file = wdValue(entity, 'P18');
+    return typeof file === 'string' ? { file, url:'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file) + '?width=260', source:'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(file.replaceAll(' ','_')) } : null;
+  };
+  const wdPeople = (entity, prop, relation) => (entity?.claims?.[prop] || []).slice(0, 8).map(claim => {
+    const id = claim.mainsnak?.datavalue?.value?.id;
+    const relative = entities[id];
+    const image = wdImage(relative);
+    return id && wdLabel(id) ? { id, name:wdLabel(id), relation, ...(image || {}) } : null;
+  }).filter(Boolean);
   const aliases = new Map([...(data?.query?.normalized || []), ...(data?.query?.redirects || [])].map(x => [x.from, x.to]));
   for (const person of batch) {
     let title = person.title;
@@ -120,7 +157,31 @@ for (let i = 0; i < people.length; i += 8) {
       try { await access(join(root, old.image)); image = old.image; } catch {}
     }
     if (!image && photoUrl && await saveImage(photoUrl, join(root, imagePath))) image = imagePath;
-    profiles.push({ ...person, id, title:page.title, extract:page.extract, source:page.fullurl, image, imageSource });
+    const entity = entities[page.pageprops?.wikibase_item];
+    const birth = wdDate(wdValue(entity, 'P569'));
+    const death = wdDate(wdValue(entity, 'P570'));
+    const ageAt = (date, end = new Date()) => {
+      if (!date) return null;
+      const [y,m,d] = date.split('-').map(Number);
+      let age = end.getUTCFullYear() - y;
+      if (end.getUTCMonth() + 1 < m || (end.getUTCMonth() + 1 === m && end.getUTCDate() < d)) age--;
+      return age >= 0 && age < 130 ? age : null;
+    };
+    const labelList = prop => (entity?.claims?.[prop] || []).slice(0, 5)
+      .map(c => wdLabel(c.mainsnak?.datavalue?.value?.id)).filter(Boolean);
+    const birthPlaceId = wdValue(entity, 'P19')?.id;
+    const details = entity ? {
+      birthDate:birth, deathDate:death, age:death ? ageAt(birth, new Date(death+'T00:00:00Z')) : ageAt(birth), careerStart:wdDate(wdValue(entity,'P2031')), careerEnd:wdDate(wdValue(entity,'P2032')),
+      birthPlace:wdLabel(birthPlaceId), nationality:labelList('P27'),
+      occupations:labelList('P106'), education:labelList('P69'), awards:labelList('P166'),
+      family:[
+        ...wdPeople(entity,'P22','Father'),
+        ...wdPeople(entity,'P25','Mother'),
+        ...wdPeople(entity,'P26','Spouse'),
+        ...wdPeople(entity,'P40','Child')
+      ]
+    } : null;
+    profiles.push({ ...person, id, title:page.title, extract:page.extract, source:page.fullurl, image, imageSource, wikidataId:page.pageprops?.wikibase_item || '', details });
     console.log('Prepared ' + page.title);
   }
   await delay(1700);
