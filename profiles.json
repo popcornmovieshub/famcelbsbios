@@ -9,7 +9,27 @@
       "extract": "Taylor Alison Swift (born December 13, 1989) is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.\nSwift signed with Big Machine Records in 2005 and debuted as a country singer with the albums Taylor Swift (2006) and Fearless (2008). The singles \"Teardrops on My Guitar\", \"Love Story\", and \"You Belong with Me\" found crossover success on country and pop radio formats. Her songs began incorporating stronger rock elements with Speak Now (2010) and electronic styles with Red (2012). She subsequently recalibrated her artistic identity from country to pop with the synth-pop album 1989 (2014), while ensuing media scrutiny inspired the trap-imbued Reputation (2017). Through the 2010s, Swift accumulated the US Billboard Hot 100 number-one singles \"We Are Never Ever Getting Back Together\", \"Shake It Off\", \"Blank Space\", \"Bad Blood\", and \"Look What You Made Me Do\".\nShifting to Republic Records in 2018, Swift released the eclectic pop album Lover (2019) and re-recorded four of her first six albums due to a dispute with Big Machine. She explored indie folk on the 2020 albums Folklore and Evermore, followed by mellower pop subgenres on Midnights (2022) and The Tortured Poets Department (2024), as well as soft rock on The Life of a Showgirl (2025). The singles \"Cardigan\", \"Willow\", \"All Too Well (Taylor's Version)\", \"Anti-Hero\", \"Cruel Summer\", \"Is It Over Now?\", \"Fortnight\", \"The Fate of Ophelia\", \"Opalite\", \"I Knew It, I Knew You\", and \"Patient Zero\" topped the Hot 100. Her Eras Tour (2023–2024) and its associated film, Taylor Swift: The Eras Tour (2023), are the highest-grossing concert tour and concert film of all time.\nSwift is the only artist to have been named the IFPI Global Recording Artist of the Year six times. A record eight of her albums have each sold over a million copies first-week in the US. Publications such as Rolling Stone and Billboard have ranked Swift among the greatest artists of all time. She is the first individual from the arts to be named Time Person of the Year (2023) and the youngest female inductee of the Songwriters Hall of Fame (2026). Her accolades include 14 Grammy Awards—including a record four Album of the Year wins—and a Primetime Emmy Award. Swift is the most-awarded artist of the American Music Awards, the Billboard Music Awards, and the MTV Video Music Awards. A subject of extensive media coverage, she has a global fanbase known as Swifties.",
       "source": "https://en.wikipedia.org/wiki/Taylor_Swift",
       "image": "images/taylor-swift.png",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+      "wikidataId": "Q26876",
+      "details": {
+        "birthDate": "1989-12-13",
+        "deathDate": "",
+        "age": 37,
+        "careerStart": "2003-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "singer",
+          "musician",
+          "composer"
+        ],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Shah Rukh Khan",
@@ -19,17 +39,54 @@
       "extract": "Shah Rukh Khan (pronounced [ˈʃaːɦɾʊx xäːn] ; born 2 November 1965), popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema. Referred to in the media as the \"Baadshah of Bollywood\" and \"King Khan\", he has appeared in more than 90 films and earned numerous accolades, including a National Film Award and 15 Filmfare Awards. He has been awarded the Padma Shri by the Government of India, as well as the Order of Arts and Letters and Legion of Honour by the Government of France. Khan has a significant following in Asia and among the Indian diaspora worldwide. In terms of audience size and income, several media outlets have described him as one of the most successful film stars in the world. Many of his films thematise Indian national identity and connections with diaspora communities, or gender, racial, social and religious differences and grievances.\nKhan began his career with appearances in several television series in the late 1980s and made his Hindi film debut in 1992 with the musical romance Deewana. He was initially recognised for playing villainous roles in the films Baazigar (1993), Darr (1993), and Anjaam (1994). Khan established himself as a leading actor by starring in a series of top-grossing romantic films, reaching international audiences with hits such as Dilwale Dulhania Le Jayenge (1995), Yes Boss, Pardes, Dil To Pagal Hai (all 1997), Kuch Kuch Hota Hai (1998), Mohabbatein (2000), Kabhi Khushi Kabhie Gham (2001), Kal Ho Naa Ho (2003), Veer-Zaara (2004), and Kabhi Alvida Naa Kehna (2006). He earned critical acclaim for his portrayal of an alcoholic in the period romantic drama Devdas (2002), a NASA scientist in the social drama Swades (2004), a hockey coach in the sports drama Chak De! India (2007), and a man with Asperger syndrome in the drama My Name Is Khan (2010). Further commercial successes came with the romances Om Shanti Om (2007) and Rab Ne Bana Di Jodi (2008), and with his expansion to comedies in Chennai Express (2013) and Happy New Year (2014). Following a brief setback and hiatus, Khan made a career comeback with the 2023 action thrillers Pathaan and Jawan, both of which rank among the highest-grossing Indian films. For Jawan, he received the National Film Award for Best Actor in a Leading Role.\nAs of 2015, Khan is co-chairman of the motion picture production company Red Chillies Entertainment and its subsidiaries and is the co-owner of the Indian Premier League cricket team Kolkata Knight Riders and the Caribbean Premier League team Trinbago Knight Riders. He is a frequent television presenter and stage show performer. Khan's philanthropic endeavours have provided health care and disaster relief, and he was honoured with UNESCO's Pyramide con Marni award in 2011 for his support of children's education and the World Economic Forum's Crystal Award in 2018 for advocating for women's and children's rights in India. He regularly features in listings of the most influential people in Indian culture, and in 2008, Newsweek named him one of their fifty most powerful people in the world. In 2022, Khan was voted one of the 50 greatest actors of all time in a readers' poll by Empire, in 2023, Time named him as one of the most influential people in the world., and in 2026, Variety named him as one of the 100 greatest movie stars of all time.",
       "source": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
       "image": "images/shah-rukh-khan.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro_(cropped).jpg",
+      "wikidataId": "Q9535",
+      "details": {
+        "birthDate": "1965-11-02",
+        "deathDate": "",
+        "age": 61,
+        "careerStart": "1988-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [
+          "actor",
+          "screenwriter",
+          "film producer",
+          "dancer"
+        ],
+        "education": [],
+        "awards": [
+          "Crystal Award"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Cristiano Ronaldo",
       "category": "Sports",
       "role": "Footballer",
       "id": "cristiano-ronaldo",
-      "extract": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr. Nicknamed CR7, he played for the Portugal national team for 23 years, and was the captain for 19 years. He is widely regarded as one of the greatest footballers in history and the greatest Portuguese football player of all time. He has won numerous individual accolades throughout his career, including five Ballons d'Or, a record three UEFA Men's Player of the Year Awards, and four European Golden Shoes. He was named the world's best player five times by FIFA.\nRonaldo is one of the most decorated players in the history of professional football. His 35 trophies include five UEFA Champions Leagues, two UEFA Nations Leagues and the UEFA European Championship. He is the only player to have scored 100 goals with four different clubs and to finish as the top scorer in four different domestic leagues. He has made over 1,300 professional career appearances, the most by an outfield player, and has scored over 990 official senior career goals for club and country, making him the top goalscorer in the history of the sport.\nRonaldo began his career with Sporting CP before signing with Manchester United in 2003. He helped the club win three consecutive Premier League titles, the 2007–08 Champions League, and the 2008 FIFA Club World Cup. For his performances in 2007–08, Ronaldo was awarded his first Ballon d'Or at age 23. In 2009, he joined Real Madrid in a deal worth €94 million (£80 million), which was the most expensive transfer in history at the time. He helped Madrid win four Champions Leagues and two La Liga titles, and became the club's all-time top goalscorer. He joined Juventus in 2018 and helped them win two consecutive Serie A titles and the Coppa Italia. He returned briefly to Manchester United before joining Al-Nassr in 2023. He was the Saudi Pro League's top scorer in 2024 and 2025, and led Al-Nassr to the league title in 2026.\nRonaldo made his debut for Portugal in 2003 at the age of 18. He helped them reach the final of Euro 2004, and was named captain ahead of Euro 2008. He led Portugal to victory at Euro 2016 and at the UEFA Nations League in 2019 and 2025. His career with Portugal ended in November 2026, when he announced his retirement from international football. Ronaldo holds the records for most international appearances (234), most men's international goals (146), and most international victories (141). He was named in the UEFA Ultimate Team of the Year in 2015, the All-time UEFA Euro XI in 2016, and the Ballon d'Or Dream Team in 2020. In recognition of his record-breaking goalscoring success, he received special FIFA awards for Outstanding Career Achievement in 2021.\nRonaldo was ranked by Sportico as the third highest-paid athlete of all time in April 2026, and appeared on Forbes The World's Billionaires list the same year, with a net worth of $1.2 billion. Time included him on its list of the 100 most influential people in the world in 2014. Ronaldo is the most popular athlete on social media, with over 1 billion followers across Facebook, Twitter, YouTube, and Instagram.\n\n",
+      "extract": "Cristiano Ronaldo dos Santos Aveiro (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr. Nicknamed CR7, he played for the Portugal national team for 23 years, and was the captain for 19 years. He is widely regarded as one of the greatest footballers in history and the greatest Portuguese football player of all time. He has won numerous individual accolades throughout his career, including five Ballons d'Or, a record three UEFA Men's Player of the Year Awards, and four European Golden Shoes. He was named the world's best player five times by FIFA.\nRonaldo is one of the most decorated players in the history of professional football. His 35 trophies include five UEFA Champions Leagues, two UEFA Nations Leagues and the UEFA European Championship. He is the only player to have scored 100 goals with four different clubs and to finish as the top scorer in four different domestic leagues. He has made over 1,300 professional career appearances, the most by an outfield player, and has scored over 990 official senior career goals for club and country, making him the top goalscorer in the history of the sport.\nRonaldo began his career with Sporting CP before signing with Manchester United in 2003. He helped the club win three consecutive Premier League titles, the 2007–08 Champions League, and the 2008 FIFA Club World Cup. For his performances in 2007–08, Ronaldo was awarded his first Ballon d'Or at age 23. In 2009, he joined Real Madrid in a deal worth €94 million (£80 million), which was the most expensive transfer in history at the time. He helped Madrid win four Champions Leagues and two La Liga titles, and became the club's all-time top goalscorer. He joined Juventus in 2018 and helped them win two consecutive Serie A titles and the Coppa Italia. He returned briefly to Manchester United before joining Al-Nassr in 2023. He was the Saudi Pro League's top scorer in 2024 and 2025, and led Al-Nassr to the league title in 2026.\nRonaldo made his debut for Portugal in 2003 at the age of 18. He helped them reach the final of Euro 2004, and was named captain ahead of Euro 2008. He led Portugal to victory at Euro 2016 and at the UEFA Nations League in 2019 and 2025. His career with Portugal ended in November 2026, when he announced his retirement from international football. Ronaldo holds the records for most international appearances (234), most men's international goals (146), and most international victories (141). He was named in the UEFA Ultimate Team of the Year in 2015, the All-time UEFA Euro XI in 2016, and the Ballon d'Or Dream Team in 2020. In recognition of his record-breaking goalscoring success, he received special FIFA awards for Outstanding Career Achievement in 2021.\nRonaldo was ranked by Sportico as the third highest-paid athlete of all time in April 2026, and appeared on Forbes The World's Billionaires list the same year, with a net worth of $1.2 billion. Time included him on its list of the 100 most influential people in the world in 2014. Ronaldo is the most popular athlete on social media, with over 1 billion followers across Facebook, Twitter, YouTube, and Instagram.",
       "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
       "image": "images/cristiano-ronaldo.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "wikidataId": "Q11571",
+      "details": {
+        "birthDate": "1985-02-05",
+        "deathDate": "",
+        "age": 41,
+        "careerStart": "2002-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [
+          "actor"
+        ],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Priyanka Chopra",
@@ -39,27 +96,129 @@
       "extract": "Priyanka Chopra Jonas (née Chopra; born 18 July 1982) is an Indian actress, film producer and singer. The winner of the Miss World 2000 pageant, she is India's highest-paid actress and her accolades include two National Film Awards and five Filmfare Awards. In 2016, the Government of India honoured her with the Padma Shri, and Time named her one of the 100 most influential people in the world. Forbes listed her among the World's 100 Most Powerful Women, and in 2022, she was named in the BBC 100 Women list.\nChopra accepted offers to join the Indian film industry following her pageant wins. Her acting debut came in the Tamil film Thamizhan (2002), followed by her Bollywood debut in The Hero: Love Story of a Spy (2003). She played the leading lady in the box-office hits Andaaz (2003) and Mujhse Shaadi Karogi (2004) and had her breakout role in the 2004 romantic thriller Aitraaz. Chopra established herself with starring roles in the top-grossing productions Krrish and Don (both 2006), and later reprised her role in their successful sequels Krrish 3 (2013) and Don 2 (2011). For playing a troubled model in the drama Fashion (2008), Chopra won a National Film Award and a Filmfare Award for Best Actress. Chopra gained further praise for portraying a range of characters in the films Dostana (2008), Kaminey (2009), 7 Khoon Maaf (2011), Barfi! (2012), Mary Kom (2014), Dil Dhadakne Do (2015), and Bajirao Mastani (2015).\nFrom 2015 to 2018, Chopra starred as Alex Parrish in the ABC thriller series Quantico, becoming the first South Asian to headline an American network drama series. Founding the production company Purple Pebble Pictures in 2015, she produced several films under it, including the Marathi films Ventilator (2016) and Paani (2019), and the self-starring Hindi biopic The Sky Is Pink (2019). Chopra has also appeared in Hollywood films, such as Baywatch (2017), Isn't It Romantic (2019), The White Tiger (2021), and The Matrix Resurrections (2021), and starred in the action thriller series Citadel (2023–present).\nChopra ventured into music by releasing three singles and into writing with her memoir Unfinished (2021), which reached The New York Times Best Seller list. Her other ventures include tech investments, a haircare brand, a restaurant, and a homeware line. She promotes social causes such as environment and women's rights and is vocal about gender equality, the gender pay gap, and feminism. She has worked with UNICEF since 2006 and was appointed as the national and global UNICEF Goodwill Ambassador for child rights in 2010 and 2016, respectively. Her namesake foundation for health and education works towards providing support to underprivileged Indian children. Chopra has walked the Met Gala red carpet in Manhattan five times as of 2025. Despite maintaining privacy, Chopra's off-screen life, including her marriage to American singer and actor Nick Jonas, is the subject of substantial media coverage.",
       "source": "https://en.wikipedia.org/wiki/Priyanka_Chopra",
       "image": "images/priyanka-chopra-jonas.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Priyanka_Chopra_at_Bulgary_launch%2C_2024_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Priyanka_Chopra_at_Bulgary_launch%2C_2024_(cropped).jpg",
+      "wikidataId": "Q158957",
+      "details": {
+        "birthDate": "1982-07-18",
+        "deathDate": "",
+        "age": 44,
+        "careerStart": "2002-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [
+          "film actor",
+          "singer",
+          "film producer"
+        ],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Virat Kohli",
       "category": "Sports",
       "role": "Cricketer",
       "id": "virat-kohli",
-      "extract": "Virat Kohli (born 5 November 1988) is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 88 tons across all formats. He is also the leading run-scorer in the Indian Premier League.\nKohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the Indian teams that won 2011 Cricket World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I cricket. In 2018, he was ranked number one in Test cricket, making him the only Indian to hold the top spot in all three formats. He is the first player to score 20,000 international runs in a decade. He was the ICC Men's Cricketer of the Decade for 2011 to 2020.\nKohli has won ten ICC Awards, making him the most awarded player in international cricket history. He won the ODI Player of the Year award four times, in 2012, 2017, 2018, and 2023. He won the Cricketer of the Year award on two occasions, in 2017 and 2018. In 2018, he became the first player to win all three major ICC awards including Cricketer of the Year, ODI Player of the Year and Test Player of the Year in the same year. He was honored with the Spirit of Cricket Award in 2019 and given the Cricketer of the Decade and ODI Cricketer of the Decade in 2020. Kohli was named the Wisden Leading Cricketer in the World for three consecutive years.\nKohli has won the most Player of the Series and second-most Player of the Match awards to his name in all three formats combined. He was honoured with the Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna Award, in 2018. Time included him on its 100 most influential people in the world list in 2018. Kohli has been deemed one of the most commercially valuable athletes, with estimated earnings of ₹634 crore (equivalent to ₹692 crore or US$74 million in 2026) in 2022.\nAfter winning the 2024 T20 World Cup being named Player of the Match award in the final, Kohli announced his retirement from T20Is. On 12 May 2025, at the age of 36, he announced his retirement from the Test cricket. He is married to actress Anushka Sharma, and they have two children.",
+      "extract": "Virat Kohli (born 5 November 1988) is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 88 tons across all formats. He is also the leading run-scorer in the Indian Premier League.\nKohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the Indian teams that won 2011 Cricket World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I cricket. In 2018, he was ranked number one in Test cricket, making him the only Indian to hold the top spot in all three formats. He is the first player to score 20,000 international runs in a decade. He was the ICC Men's Cricketer of the Decade for 2011 to 2020.\nKohli has won ten ICC Awards, making him the most awarded player in international cricket history. He won the ODI Player of the Year award four times, in 2012, 2017, 2018, and 2023. He won the Cricketer of the Year award on two occasions, in 2017 and 2018. In 2018, he became the first player to win all three major ICC awards including Cricketer of the Year, ODI Player of the Year and Test Player of the Year in the same year. He was honored with the Spirit of Cricket Award in 2019 and given the Cricketer of the Decade and ODI Cricketer of the Decade in 2020. Kohli was named the Wisden Leading Cricketer in the World for three consecutive years.\nKohli has won the most Player of the Series and second-most Player of the Match awards to his name in all three formats combined. He was honoured with the Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna Award, in 2018. Time included him on its 100 most influential people in the world list in 2018. Kohli has been deemed one of the most commercially valuable athletes, with estimated earnings of ₹634 crore (equivalent to ₹692 crore or US$74 million in 2026) in 2022.\nAfter winning the 2024 T20 World Cup being named Player of the Match award in the final, Kohli announced his retirement from T20Is. On 12 May 2025, at the age of 36, he announced his retirement from the Test cricket. He is married to actress Anushka Sharma, and they have two children.\n\n",
       "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
       "image": "images/virat-kohli.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
+      "wikidataId": "Q213854",
+      "details": {
+        "birthDate": "1988-11-05",
+        "deathDate": "",
+        "age": 38,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Beyoncé",
       "category": "Music",
       "role": "Singer & performer",
       "id": "beyonce",
-      "extract": "Beyoncé Giselle Knowles-Carter (  bee-ON-say; born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time.\nBeyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child, one of the best-selling girl groups in history. Her debut solo album, Dangerously in Love (2003), became one of the best-selling albums of the 21st century. After Destiny's Child disbanded in 2005, Beyoncé released the funk-imbued B'Day (2006) and starred in the drama film Dreamgirls (2006). Her marriage to rapper Jay-Z and portrayal of Etta James in the biopic Cadillac Records (2008) influenced her pop-oriented double album I Am... Sasha Fierce (2008). Through the 2000s, Beyoncé garnered the US Billboard Hot 100 number-one singles \"Crazy in Love\", \"Baby Boy\", \"Check on It\", \"Irreplaceable\", and \"Single Ladies (Put a Ring on It)\".\nAfter forming the management company Parkwood Entertainment, Beyoncé embraced traditional R&B and soul on 4 (2011). The electronic-influenced Beyoncé (2013) popularized surprise and visual albums, inspiring the setting of Friday as Global Release Day, while the eclectic Lemonade (2016) sparked sociopolitical discourse and was the best-selling album of 2016. Her ongoing trilogy project—consisting of the queer-inspired dance album Renaissance (2022) and the Americana-rooted country record Cowboy Carter (2024)—has highlighted the overlooked contributions of Black pioneers to American musical and cultural history, spawning the respective US number-one singles \"Break My Soul\" and \"Texas Hold 'Em\".\nBeyoncé is one of the best-selling music artists of all time, with estimated sales of over 200 million records. She is the most-certified female artist by the Recording Industry Association of America and the only woman whose first eight studio albums each debuted atop the US Billboard 200. One of the most-awarded artists in popular music, she is the recipient of a record 35 Grammy Awards, 30 MTV Video Music Awards, a Primetime Emmy Award, and a Peabody Award. Beyoncé is the most-awarded artist of the BET Awards (36), NAACP Image Awards (32), and Soul Train Music Awards (25). The first woman to headline an all-stadium tour, she is the highest-grossing Black live music artist.",
+      "extract": "Beyoncé Giselle Knowles-Carter (  bee-ON-say; born September 4, 1981) is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time.\nBeyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child, one of the best-selling girl groups in history. Her debut solo album, Dangerously in Love (2003), became one of the best-selling albums of the 21st century. After Destiny's Child disbanded in 2005, Beyoncé released the funk-imbued B'Day (2006) and starred in the drama film Dreamgirls (2006). Her marriage to rapper Jay-Z and portrayal of Etta James in the biopic Cadillac Records (2008) influenced her pop-oriented double album I Am... Sasha Fierce (2008). Through the 2000s, Beyoncé garnered the US Billboard Hot 100 number-one singles \"Crazy in Love\", \"Baby Boy\", \"Check on It\", \"Irreplaceable\", and \"Single Ladies (Put a Ring on It)\".\nAfter forming the management company Parkwood Entertainment, Beyoncé embraced traditional R&B and soul on 4 (2011). The electronic-influenced Beyoncé (2013) popularized surprise and visual albums, inspiring the setting of Friday as Global Release Day, while the eclectic Lemonade (2016) sparked sociopolitical discourse and was the best-selling album of 2016. Her ongoing trilogy project—consisting of the queer-inspired dance album Renaissance (2022) and the Americana-rooted country record Cowboy Carter (2024)—has highlighted the overlooked contributions of Black pioneers to American musical and cultural history, spawning the respective US number-one singles \"Break My Soul\" and \"Texas Hold 'Em\".\nBeyoncé is one of the best-selling music artists of all time, with estimated sales of over 200 million records. She is the most-certified female artist by the Recording Industry Association of America and the only woman whose first eight studio albums each debuted atop the US Billboard 200. One of the most-awarded artists in popular music, she is the recipient of a record 35 Grammy Awards, 30 MTV Video Music Awards, a Primetime Emmy Award, and a Peabody Award. Beyoncé is the most-awarded artist of the BET Awards (36), NAACP Image Awards (32), and Soul Train Music Awards (25). The first woman to headline an all-stadium tour, she is the highest-grossing Black live music artist.\n\n",
       "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
       "image": "images/beyonce.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+      "wikidataId": "Q36153",
+      "details": {
+        "birthDate": "1981-09-04",
+        "deathDate": "",
+        "age": 45,
+        "careerStart": "1990-00-00",
+        "careerEnd": "",
+        "birthPlace": "Houston",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "singer",
+          "songwriter",
+          "record producer",
+          "dancer",
+          "actor"
+        ],
+        "education": [
+          "High School for the Performing and Visual Arts",
+          "Alief Elsik High School"
+        ],
+        "awards": [
+          "Grammy Award for Best R&B Song",
+          "MTV Movie Award for Best Fight",
+          "Grammy Award for Best Melodic Rap Performance",
+          "Grammy Award for Best R&B Song"
+        ],
+        "family": [
+          {
+            "id": "Q3043962",
+            "name": "Mathew Knowles",
+            "relation": "Father"
+          },
+          {
+            "id": "Q2623520",
+            "name": "Tina Knowles",
+            "relation": "Mother",
+            "file": "Miss Tina Knowles high res vmag.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miss%20Tina%20Knowles%20high%20res%20vmag.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Miss_Tina_Knowles_high_res_vmag.jpg"
+          },
+          {
+            "id": "Q62766",
+            "name": "Jay-Z",
+            "relation": "Spouse",
+            "file": "Jay-Z meets with New York Senate Majority Leader in Albany (cropped).webp",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jay-Z%20meets%20with%20New%20York%20Senate%20Majority%20Leader%20in%20Albany%20(cropped).webp?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp"
+          },
+          {
+            "id": "Q18913048",
+            "name": "Blue Ivy Carter",
+            "relation": "Child",
+            "file": "Blue Ivy Carter - Beyoncé Renaissance World Tour - Tottenham Hotspur Stadium - 1st June 2023 (62 of 118) (52945302082) (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Ivy%20Carter%20-%20Beyonc%C3%A9%20Renaissance%20World%20Tour%20-%20Tottenham%20Hotspur%20Stadium%20-%201st%20June%202023%20(62%20of%20118)%20(52945302082)%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Blue_Ivy_Carter_-_Beyonc%C3%A9_Renaissance_World_Tour_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(62_of_118)_(52945302082)_(cropped).jpg"
+          },
+          {
+            "id": "Q47509542",
+            "name": "Rumi Carter",
+            "relation": "Child"
+          },
+          {
+            "id": "Q47509493",
+            "name": "Sir Carter",
+            "relation": "Child"
+          }
+        ]
+      }
     },
     {
       "title": "Leonardo DiCaprio",
@@ -69,7 +228,54 @@
       "extract": "Leonardo Wilhelm DiCaprio ( ; Italian: [diˈkaːprjo]; born November 11, 1974) is an American actor and film producer. Regarded as one of Hollywood’s defining leading men, his work spans character-driven cinema and major blockbusters across genres, exploring themes of ambition, corruption, and moral decline. He is the recipient of numerous accolades, including an Academy Award, an Actor Award, a BAFTA Award, an Emmy Award, a Silver Bear and three Golden Globes. With his starring films grossing $7 billion worldwide, he has placed eight times in annual rankings of the world's highest-paid actors. \nBorn in Los Angeles, DiCaprio began his career in the late 1980s by appearing in television commercials. He had a starring role in the last season of the sitcom Growing Pains (1991–1992), and had his first major film part as author Tobias Wolff in This Boy's Life (1993). He received critical acclaim and his first Academy Award nomination for playing a developmentally disabled boy in What's Eating Gilbert Grape (1993). DiCaprio achieved international stardom with the star-crossed romances Romeo + Juliet (1996) and Titanic (1997), the highest-grossing film in the world at the time.\nDiCaprio transitioned away from his romantic hero image and began leading films across various genres, including several collaborations with Martin Scorsese. He earned Academy Award nominations for his performances in The Aviator (2004), Blood Diamond (2006), The Wolf of Wall Street (2013), Once Upon a Time in Hollywood (2019), and  One Battle After Another (2025). He won the Academy Award for Best Actor for his portrayal of Hugh Glass in The Revenant (2015). DiCaprio's other acclaimed films include Catch Me If You Can (2002), Revolutionary Road (2008), Inception (2010), Django Unchained (2012), and Don't Look Up (2021).\nDiCaprio is the founder of Appian Way Productions—a production company that has made some of his films and environmental documentaries, such as the series Greensburg (2008–2010)—and the Leonardo DiCaprio Foundation, a nonprofit organization devoted to promoting environmental awareness. A United Nations Messenger of Peace, he regularly supports charitable causes. In 2005, he was named a Commander of the Order of Arts and Letters for his contributions to the arts, and in 2016, he appeared in Time magazine's 100 most influential people in the world. DiCaprio was voted one of the 50 greatest actors of all time in a 2022 readers' poll by Empire magazine.",
       "source": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
       "image": "images/leonardo-dicaprio.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+      "wikidataId": "Q38111",
+      "details": {
+        "birthDate": "1974-11-11",
+        "deathDate": "",
+        "age": 52,
+        "careerStart": "1989-00-00",
+        "careerEnd": "",
+        "birthPlace": "Los Angeles",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "actor",
+          "film actor",
+          "screenwriter",
+          "television actor",
+          "film producer"
+        ],
+        "education": [
+          "John Marshall High School",
+          "Los Angeles Center for Enriched Studies",
+          "UCLA Lab School",
+          "Young Actors Space"
+        ],
+        "awards": [
+          "Silver Bear for Best Actor",
+          "Golden Globe Award for Best Actor – Motion Picture Drama",
+          "Golden Globe Award for Best Actor – Motion Picture Musical or Comedy",
+          "Academy Award for Best Actor",
+          "Golden Globe Award for Best Actor – Motion Picture Drama"
+        ],
+        "family": [
+          {
+            "id": "Q5538516",
+            "name": "George DiCaprio",
+            "relation": "Father",
+            "file": "George DiCaprio (Leonardo's dad).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20DiCaprio%20(Leonardo's%20dad).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:George_DiCaprio_(Leonardo's_dad).jpg"
+          },
+          {
+            "id": "Q22984557",
+            "name": "Irmelin Indenbirken",
+            "relation": "Mother"
+          }
+        ]
+      }
     },
     {
       "title": "Serena Williams",
@@ -79,17 +285,54 @@
       "extract": "Serena Jameka Williams (born September 26, 1981) is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks (third-most of all time), and finished as the year-end No. 1 five times. Williams won 73 WTA Tour–level singles titles, including 23 major women's singles titles—the most in the Open Era, and the second-most of all time. She also won an Olympic gold medal at the 2012 London Olympics, five Tour Finals titles, and was part of the victorious United States team at the 1999 Fed Cup.\nAlong with her elder sister Venus, Serena Williams was coached by her parents Oracene Price and Richard Williams. Turning professional in 1995, she won her first major singles title at the 1999 US Open. From the 2002 French Open to the 2003 Australian Open she was dominant, winning all four major singles titles consecutively (each time over Venus in the final) to achieve a non-calendar year Grand Slam (nicknamed the \"Serena Slam\"). After injuries, Williams returned to dominance in 2012, claiming Olympic gold (completing the career Golden Slam in singles) and winning eight out of thirteen singles majors, including all four in a row in 2014–2015 to achieve a second \"Serena Slam\". At the 2017 Australian Open, she won her 23rd major singles title, surpassing Steffi Graf's Open Era record. \nIn doubles, Williams won 23 WTA Tour–level doubles titles, including 14 women's doubles majors, all with her sister Venus. The pair was undefeated in major doubles finals, earning the best unbeaten record in major finals in any discipline of the sport. The sisters achieved a non-calendar year Grand Slam between the 2009 Wimbledon Championships and the 2010 French Open. Williams won three Olympic gold medals in women's doubles—an all-time joint record in tennis, shared with her sister. The duo are the only women in the Open Era to win Olympic gold in both singles and doubles. Williams also won two mixed doubles majors, both in 1998.\nWilliams is the only player to accomplish a career Golden Slam in both singles and doubles, the only player to have simultaneously held Olympic gold and all four major titles in both singles and doubles, and the only player to complete three career Golden Slams—one in women's singles and two in women's doubles. She has the all-time record for career prize money earnings by a women's tennis player. In 2020, the Tennis Channel ranked Williams as the greatest women's tennis player of all time.",
       "source": "https://en.wikipedia.org/wiki/Serena_Williams",
       "image": "images/serena-williams.png",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Serena-Smiling-2020.png"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Serena-Smiling-2020.png",
+      "wikidataId": "Q11459",
+      "details": {
+        "birthDate": "1981-09-26",
+        "deathDate": "",
+        "age": 45,
+        "careerStart": "1995-10-00",
+        "careerEnd": "2022-09-00",
+        "birthPlace": "",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "actor",
+          "businessperson"
+        ],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "A. P. J. Abdul Kalam",
       "category": "Pioneers",
       "role": "Scientist & former president",
       "id": "a-p-j-abdul-kalam",
-      "extract": "Avul Pakir Jainulabdeen Abdul Kalam (  UB-duul kə-LAHM; 15 October 1931 – 27 July 2015) was an Indian aerospace engineer and science administrator who served as president of India from 2002 to 2007. In 1997, he was awarded India's highest civilian honour, the Bharat Ratna, for his contribution to the scientific research and modernisation of defence technology in India.\nBorn and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He is popularly known as the \"Missile Man of India\" for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.\nKalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. He was widely referred to as the \"People's President\". He engaged in teaching, writing and public service after his presidency. While delivering a lecture at IIM Shillong, Kalam collapsed and died from an apparent cardiac arrest on 27 July 2015, aged 83. Thousands attended the funeral ceremony held in his hometown of Rameswaram, where he was buried with full state honours. A memorial was inaugurated near his home town in 2017.",
+      "extract": "Avul Pakir Jainulabdeen Abdul Kalam (  UB-duul kə-LAHM; 15 October 1931 – 27 July 2015) was an Indian aerospace engineer and science administrator who served as president of India from 2002 to 2007. In 1997, he was awarded India's highest civilian honour, the Bharat Ratna, for his contribution to the scientific research and modernisation of defence technology in India.\nBorn and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He is popularly known as the \"Missile Man of India\" for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.\nKalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. He was widely referred to as the \"People's President\". He engaged in teaching, writing and public service after his presidency. While delivering a lecture at IIM Shillong, Kalam collapsed and died from an apparent cardiac arrest on 27 July 2015, aged 83. Thousands attended the funeral ceremony held in his hometown of Rameswaram, where he was buried with full state honours. A memorial was inaugurated near his home town in 2017.\n\n",
       "source": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
       "image": "images/a-p-j-abdul-kalam.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg",
+      "wikidataId": "Q9513",
+      "details": {
+        "birthDate": "1931-10-15",
+        "deathDate": "2015-07-27",
+        "age": 83,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [],
+        "education": [],
+        "awards": [
+          "Padma Bhushan"
+        ],
+        "family": []
+      }
     },
     {
       "title": "A. R. Rahman",
@@ -99,7 +342,28 @@
       "extract": "Allah Rakha Rahman (; born A. S. Dileep Kumar; 6 January 1967), also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly in Tamil and Hindi films, with occasional forays in international cinema. He is a recipient of seven National Film Awards, two Academy Awards, two Grammy Awards, a BAFTA Award, a Golden Globe Award, seven Tamil Nadu State Film Awards, fifteen Filmfare Awards, and eighteen Filmfare Awards South. In 2010, the Government of India conferred him with the Padma Bhushan, the nation's third-highest civilian award.\nWith his in-house studio Panchathan Record Inn, Rahman's film-scoring career began during the early 1990s with the Tamil film Roja.  Following that, he went on to score several songs for Tamil language films, including Mani Ratnam's politically charged Bombay, the urban Kaadhalan, Thiruda Thiruda, and S. Shankar's debut film Gentleman. Rahman's score for his first Hollywood film, the comedy Couples Retreat (2009), won the BMI Award for Best Score. His music for Slumdog Millionaire (2008) earned him Best Original Score and Best Original Song (for Jai Ho) at the 81st Academy Awards. He was also awarded Best Compilation Soundtrack Album and Best Song Written for Visual Media at the 2010 Grammy Awards. He is nicknamed \"Isai Puyal\" (transl. Musical Storm) and \"Mozart of Madras\".\nRahman has also become a humanitarian and philanthropist, donating and raising money for a number of causes and charities. In 2006, he was honoured by Stanford University for his contributions to global music. In 2008, he received Lifetime Achievement Award from the Rotary Club of Madras. In 2009, he was included on the Time list of the world's 100 most influential people. In 2014, he was awarded an honorary doctorate from Berklee College of Music. He has also received honorary doctorate from Aligarh Muslim University. In 2017, he made his debut as a director and writer for the film Le Musk. In 2024, Rahman was named Honorary President of Trinity Laban.",
       "source": "https://en.wikipedia.org/wiki/A._R._Rahman",
       "image": "images/a-r-rahman.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:AR_Rahman_at_Premier_Futsal_Press_Meet_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:AR_Rahman_at_Premier_Futsal_Press_Meet_(cropped).jpg",
+      "wikidataId": "Q108560",
+      "details": {
+        "birthDate": "1966-01-06",
+        "deathDate": "",
+        "age": 60,
+        "careerStart": "1985-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [
+          "singer"
+        ],
+        "education": [],
+        "awards": [
+          "Padma Bhushan",
+          "CNN-News18 Indian of the Year"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Deepika Padukone",
@@ -109,7 +373,28 @@
       "extract": "Deepika Prakash Padukone (pronounced [d̪iːpɪkaː pəɖʊkoːɳeː]; born 5 January 1986) is an Indian actress who works predominantly in Hindi films. One of India's highest-paid actresses, Padukone's accolades include three Filmfare Awards. Time named her one of the 100 most influential people in the world in 2018 and awarded her the Time100 Impact Award in 2022.\nPadukone, the daughter of the badminton player Prakash Padukone, was born in Copenhagen and raised in Bangalore. As a teenager, she played badminton in national level championships but left her career in the sport to become a fashion model. She soon received offers for film roles and made her acting debut in 2006 as the title character of the Kannada film Aishwarya. Padukone then played a dual role opposite Shah Rukh Khan in her first Bollywood release, the romance Om Shanti Om (2007), which won her the Filmfare Award for Best Female Debut. Padukone received praise for her starring role in the romance Love Aaj Kal (2009), but this was followed by a brief setback.\nThe romantic comedy Cocktail (2012) marked a turning point in her career, and she gained further success with starring roles in the romantic comedies Yeh Jawaani Hai Deewani and Chennai Express (both 2013), the heist comedy Happy New Year (2014), Sanjay Leela Bhansali's period dramas Bajirao Mastani (2015) and Padmaavat (2018), and the Hollywood action film XXX: Return of Xander Cage (2017). She also received critical acclaim for playing a character based on Juliet in Bhansali's Goliyon Ki Raasleela Ram-Leela (2013) and a headstrong daughter in Piku (2015), winning two Filmfare Awards for Best Actress. Following a short hiatus and producing two films under her own company Ka Productions, Padukone took on roles in top-grossing action films, including Pathaan (2023), Fighter and Kalki 2898 AD (both 2024).\nPadukone is the founder of The Live Love Laugh Foundation, which creates awareness on mental health in India, for which she received the World Economic Forum's Crystal Award in 2018. She also participates in stage shows, has designed her own line of clothing for women, and is a prominent celebrity endorser for brands and products. Padukone has walked the Met Gala red carpet in Manhattan thrice: in 2017, 2018, and 2019. Her other ventures include startup investments and a self-care brand. Padukone is married to her frequent co-star Ranveer Singh, with whom she has two daughters.\n\n",
       "source": "https://en.wikipedia.org/wiki/Deepika_Padukone",
       "image": "images/deepika-padukone.png",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Deepika_Padukone_2025_(1).png"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Deepika_Padukone_2025_(1).png",
+      "wikidataId": "Q159178",
+      "details": {
+        "birthDate": "1987-01-05",
+        "deathDate": "",
+        "age": 39,
+        "careerStart": "2006-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [
+          "actor",
+          "film actor"
+        ],
+        "education": [],
+        "awards": [
+          "CNN-News18 Indian of the Year"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Lionel Messi",
@@ -119,7 +404,21 @@
       "extract": "Lionel Andrés \"Leo\" Messi (born 24 June 1987) is an Argentine professional footballer who plays as a forward for and captains the Major League Soccer club Inter Miami. Widely regarded as one of the greatest players in history, he played for the Argentina national team for 21 years. During his career, he has set numerous records for individual accolades won, including eight Ballons d'Or, six European Golden Shoes, and being named the world's best player by FIFA eight times. Messi was named the Laureus World Sportsman of the Year in 2020 and 2023, and was named the All Time Men's World Best Player by the IFFHS in 2025. He was among Time's 100 most influential people in the world in 2011, 2012, and 2023.\nMessi is the most decorated player in the history of professional football, having won 47 team trophies across more than 1,200 career appearances. He has scored over 930 senior career goals and provided over 420 assists for club and country, making him the second-highest goalscorer and the highest assist provider in the history of football. He was ranked as the world's highest-paid athlete by Forbes in 2019 and 2022. In 2020, he became the second footballer to surpass $1 billion in career earnings.\nIn 2004, Messi made his professional debut for the La Liga club Barcelona at age 17. He was awarded the FIFPRO Young Player of the Year in 2006, 2007 and 2008. During the 2008–09 season, he helped Barcelona achieve the first treble in Spanish football, earning him the first of four consecutive Ballons d'Or. By the 2011–12 season he had set the European record for most goals in a season and was Barcelona's all-time top scorer. During the 2014–15 season, Messi was part of the attacking trio MSN with Luis Suárez and Neymar, and helped Barcelona achieve a historic second treble.\nMessi was named Barcelona's captain in 2018. While playing for the club, he won a club-record 34 trophies, including 10 La Liga titles and four UEFA Champions Leagues. With Barcelona, he set records for most goals for a single club (672) and most goals in La Liga (474). Financial difficulties at Barcelona forced Messi to depart in 2021 and sign with Ligue 1 club Paris Saint-Germain, where he won the Ligue 1 title twice. He joined the MLS club Inter Miami in 2023 and led them to their first MLS Cup victory in 2025, while also winning the league MVP award in 2024, 2025 and 2026. Following his arrival and impact on football in the United States, Messi was named Time's Athlete of the Year in 2023 and was awarded the Presidential Medal of Freedom by US president Joe Biden in 2025.\n\nMessi is the all-time leading goalscorer (126) and most-capped player (208) of the Argentina national team. Several years after his senior debut in 2005, he won the gold medal at the 2008 Summer Olympics. Assuming captaincy in 2011, he led Argentina to the finals of the 2014 World Cup, the 2015 Copa América, and the 2016 Copa América Centenario, all of which they lost. He subsequently announced his retirement from international football, but returned soon after. He then led Argentina to victory at the 2021 Copa América, the 2022 World Cup, and the 2024 Copa América. He led Argentina to their second consecutive World Cup final at the 2026 World Cup, where he won the Silver Ball and his second consecutive Silver Boot. Messi retired from international football for a second time in October 2026.",
       "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
       "image": "images/lionel-messi.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+      "wikidataId": "Q615",
+      "details": {
+        "birthDate": "1987-06-24",
+        "deathDate": "",
+        "age": 39,
+        "careerStart": "2004-10-16",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Michael Jackson",
@@ -129,17 +428,107 @@
       "extract": "Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most significant cultural figures of the 20th century. His musical achievements broke American racial barriers and made him a dominant figure worldwide. Through his songs, music videos, concerts, and fashion, he transformed visual performance in popular music, popularizing street dance moves such as the moonwalk, the robot, and the anti-gravity lean. Jackson is often deemed the greatest entertainer of all time.\nThe eighth of 10 children in the Jackson family, Jackson made his public debut at age six as the lead singer of the Jackson 5. He rose to solo stardom with Off the Wall (1979) and achieved unprecedented global success with Thriller (1982), which became the best-selling album in history. The music videos for \"Thriller\", \"Beat It\", and \"Billie Jean\" redefined the medium. Bad (1987) was the first album to produce five US Billboard Hot 100 number-one singles: \"I Just Can't Stop Loving You\", \"Bad\", \"The Way You Make Me Feel\", \"Man in the Mirror\", and \"Dirty Diana\". Jackson engaged with a multitude of genres on the commercial blockbuster Dangerous (1991). HIStory (1995) was also successful. Jackson's final album, Invincible (2001), is the most expensive ever made.\nFrom the mid-1980s, Jackson came under public scrutiny for his relationships, lifestyle, and changing appearance. He was accused of sexually abusing a child in 1993 and settled out of court in 1994. In 2005, he was tried and acquitted on other child sexual abuse charges. While preparing for This Is It, a series of comeback concerts, he died in 2009 from an overdose of propofol administered by his personal physician, Conrad Murray. His death caused unprecedented surges in internet traffic and a spike in music sales. Posthumous Jackson releases include the documentary Michael Jackson's This Is It (2009) and the albums Michael (2010) and Xscape (2014). The 2019 documentary Leaving Neverland detailed further child sexual abuse allegations against Jackson.\nJackson is one of the best-selling music artists of all time, with estimated sales of more than 500 million records worldwide as a solo artist. He is also one of three musicians, alongside Paul McCartney and Phil Collins, to have sold more than 100 million records both as a solo artist and as a principal member of a band. He scored 13 number-one singles on the Billboard Hot 100 and is the only artist to have a US top-10 single in six decades. His accolades include 13 Grammy Awards, the Grammy Legend Award, the Grammy Lifetime Achievement Award, 26 American Music Awards, 12 World Music Awards, eight MTV Video Music Awards, six Brit Awards, and three US presidential honors. He was inducted into the Rock and Roll Hall of Fame twice, as well as the Songwriters Hall of Fame and the Dance Hall of Fame. Having donated an estimated $500 million, Jackson is credited with setting a standard for celebrity charity. The 2026 film Michael is the highest-grossing biographical film of all time and Jackson's music catalog is the highest-selling of any solo musician.",
       "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
       "image": "images/michael-jackson.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+      "wikidataId": "Q2831",
+      "details": {
+        "birthDate": "1958-08-29",
+        "deathDate": "2009-06-25",
+        "age": 50,
+        "careerStart": "1964-00-00",
+        "careerEnd": "2009-00-00",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [
+          "singer"
+        ],
+        "education": [],
+        "awards": [
+          "Genesis Award"
+        ],
+        "family": []
+      }
     },
     {
       "title": "Amitabh Bachchan",
       "category": "Film",
       "role": "Actor",
       "id": "amitabh-bachchan",
-      "extract": "Amitabh Bachchan (né Srivastava; born 11 October 1942) is an Indian actor, playback singer, and producer who primarily works in Hindi cinema. Widely considered one of the greatest, most accomplished and commercially successful actors in the history of Indian cinema, he has starred in over 200 films.  Bachchan has been called \"the Angry Young Man\", the Shahenshah of Bollywood, Sadi ke Mahanayak (literally meaning \"superstar of the century\"), Bollywood's Star of the Millennium, or simply Big B. His dominance in the Indian film industry during the 1970s–80s led the French director François Truffaut to describe him as a \"one-man industry\". He is a recipient of several accolades including seven National Film Awards and seventeen Filmfare Awards & one South Filmfare award.\nBachchan was born in Allahabad (now Prayagraj), and he was educated at Sherwood College, Nainital, Uttarakhand and Kirori Mal College, University of Delhi. His film career started in 1969 as a voice narrator in Mrinal Sen's film Bhuvan Shome and first gained popularity in the early-1970s, with films, such as Anand, Zanjeer, Namak Haraam and Roti Kapda Aur Makaan. He achieved greater stardom in later years, being dubbed as \"Angry Young Man\" for several of his on-screen roles in Hindi films. He consistently starred in a number of top-grossing Hindi films from the mid-1970s to the 1980s, such as Deewaar, Sholay, Kabhi Kabhie, Hera Pheri, Amar Akbar Anthony, Parvarish, Trishul, Don, Muqaddar Ka Sikandar, Kasme Vaade, Suhaag, Kaala Patthar, Dostana, Naseeb, Lawaaris, Namak Halaal, Khud-Daar, Coolie, Andhaa Kanoon, Sharaabi and Mard. Some of his most acclaimed performances, include Majboor, Chupke Chupke, Mili, Do Anjaane, Alaap, The Great Gambler, Shaan, Barsaat Ki Ek Raat, Silsila, Kaalia, Satte Pe Satta, Bemisal, Shakti, Aakhree Raasta and Shahenshah. Bachchan was voted the \"greatest star of stage or screen\" in the BBC Your Millennium online users poll in 1999. In October 2003, Time magazine said he is the undisputed godfather of Bollywood.\nAfter taking a break from acting in the 1990s, Bachchan's resurgence was marked in 2000 with Mohabbatein. Since then he starred in several successful and acclaimed films like Kabhi Khushi Kabhie Gham, Aankhen, Baghban, Veer-Zaara, Khakee, Black, Sarkar, Kabhi Alvida Naa Kehna, Cheeni Kum, Paa, Piku, Pink, Badla, Brahmāstra: Part One – Shiva and Kalki 2898 AD. He also made an appearance in the Hollywood film, The Great Gatsby (2013), in which he played a non-Indian Jewish character.\nBachchan has won numerous accolades in his career, including record four National Film Awards in Best Actor category and many awards at international film festivals and award ceremonies. He has won sixteen Filmfare Awards and is the most nominated performer in any major acting category at Filmfare with 34 nominations in Best Actor and 42 nominations overall. The Government of India honoured him with the Padma Shri in 1984, the Padma Bhushan in 2001, the Padma Vibhushan in 2015, and India's highest award in the field of cinema, the Dadasaheb Phalke Award in 2018 for his contributions to the arts. The Government of France honoured him with its highest civilian honour, Officer of the Legion of Honour, in 2007 for his exceptional career in the world of cinema and beyond.\nIn addition to acting, Bachchan has worked as a playback singer, film producer, and television presenter. He has hosted several seasons of the game show Kaun Banega Crorepati, which is the Indian version of the game show franchise, Who Wants to Be a Millionaire?. He also entered politics for a time in the 1980s. Bachchan has also been involved in several humanitarian works and he is a brand endorser in India. Beyond the Indian subcontinent, he acquired a large overseas following of the South Asian diaspora, as well as others, in markets including Africa (South Africa, Eastern Africa, and Mauritius), the Middle East (especially Egypt and the UAE), the United Kingdom, Russia, Central Asia, the Caribbean (Guyana, Suriname, and Trinidad and Tobago), Oceania (Fiji, Australia, and New Zealand), Canada and the United States.",
+      "extract": "Amitabh Bachchan (né Srivastava; born 11 October 1942) is an Indian actor, playback singer, and producer who primarily works in Hindi cinema. Widely considered one of the greatest, most accomplished and commercially successful actors in the history of Indian cinema, he has starred in over 200 films.  Bachchan has been called \"the Angry Young Man\", the Shahenshah of Bollywood, Sadi ke Mahanayak (literally meaning \"superstar of the century\"), Bollywood's Star of the Millennium, or simply Big B. His dominance in the Indian film industry during the 1970s–80s led the French director François Truffaut to describe him as a \"one-man industry\". He is a recipient of several accolades including seven National Film Awards and seventeen Filmfare Awards & one South Filmfare award.\nBachchan was born in Allahabad (now Prayagraj), and he was educated at Sherwood College, Nainital, Uttarakhand and Kirori Mal College, University of Delhi. His film career started in 1969 as a voice narrator in Mrinal Sen's film Bhuvan Shome and first gained popularity in the early-1970s, with films, such as Anand, Zanjeer, Namak Haraam and Roti Kapda Aur Makaan. He achieved greater stardom in later years, being dubbed as \"Angry Young Man\" for several of his on-screen roles in Hindi films. He consistently starred in a number of top-grossing Hindi films from the mid-1970s to the 1980s, such as Deewaar, Sholay, Kabhi Kabhie, Hera Pheri, Amar Akbar Anthony, Parvarish, Trishul, Don, Muqaddar Ka Sikandar, Kasme Vaade, Suhaag, Kaala Patthar, Dostana, Naseeb, Lawaaris, Namak Halaal, Khud-Daar, Coolie, Andhaa Kanoon, Sharaabi and Mard. Some of his most acclaimed performances, include Majboor, Chupke Chupke, Mili, Do Anjaane, Alaap, The Great Gambler, Shaan, Barsaat Ki Ek Raat, Silsila, Kaalia, Satte Pe Satta, Bemisal, Shakti, Aakhree Raasta and Shahenshah. Bachchan was voted the \"greatest star of stage or screen\" in the BBC Your Millennium online users poll in 1999. In October 2003, Time magazine said he is the undisputed godfather of Bollywood.\nAfter taking a break from acting in the 1990s, Bachchan's resurgence was marked in 2000 with Mohabbatein. Since then he starred in several successful and acclaimed films like Kabhi Khushi Kabhie Gham, Aankhen, Baghban, Veer-Zaara, Khakee, Black, Sarkar, Kabhi Alvida Naa Kehna, Cheeni Kum, Paa, Piku, Pink, Badla, Brahmāstra: Part One – Shiva and Kalki 2898 AD. He also made an appearance in the Hollywood film, The Great Gatsby (2013), in which he played a non-Indian Jewish character.\nBachchan has won numerous accolades in his career, including record four National Film Awards in Best Actor category and many awards at international film festivals and award ceremonies. He has won sixteen Filmfare Awards and is the most nominated performer in any major acting category at Filmfare with 34 nominations in Best Actor and 42 nominations overall. The Government of India honoured him with the Padma Shri in 1984, the Padma Bhushan in 2001, the Padma Vibhushan in 2015, and India's highest award in the field of cinema, the Dadasaheb Phalke Award in 2018 for his contributions to the arts. The Government of France honoured him with its highest civilian honour, Officer of the Legion of Honour, in 2007 for his exceptional career in the world of cinema and beyond.\nIn addition to acting, Bachchan has worked as a playback singer, film producer, and television presenter. He has hosted several seasons of the game show Kaun Banega Crorepati, which is the Indian version of the game show franchise, Who Wants to Be a Millionaire?. He also entered politics for a time in the 1980s. Bachchan has also been involved in several humanitarian works and he is a brand endorser in India. Beyond the Indian subcontinent, he acquired a large overseas following of the South Asian diaspora, as well as others, in markets including Africa (South Africa, Eastern Africa, and Mauritius), the Middle East (especially Egypt and the UAE), the United Kingdom, Russia, Central Asia, the Caribbean (Guyana, Suriname, and Trinidad and Tobago), Oceania (Fiji, Australia, and New Zealand), Canada and the United States.\n\n",
       "source": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
       "image": "images/amitabh-bachchan.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg",
+      "wikidataId": "Q9570",
+      "details": {
+        "birthDate": "1942-10-11",
+        "deathDate": "",
+        "age": 84,
+        "careerStart": "1969-00-00",
+        "careerEnd": "",
+        "birthPlace": "Prayagraj",
+        "nationality": [
+          "India",
+          "United Kingdom"
+        ],
+        "occupations": [
+          "film actor",
+          "film producer",
+          "singer",
+          "television actor",
+          "actor"
+        ],
+        "education": [
+          "Sherwood College",
+          "Kirori Mal College",
+          "Boys' High School & College",
+          "Post Graduate Government College – 11, Chandigarh"
+        ],
+        "awards": [
+          "Padma Bhushan",
+          "Filmfare Lifetime Achievement Award",
+          "National Film Award for Best Actor",
+          "CNN-News18 Indian of the Year",
+          "Officer of the Legion of Honour"
+        ],
+        "family": [
+          {
+            "id": "Q9575",
+            "name": "Harivansh Rai Bachchan",
+            "relation": "Father",
+            "file": "Harivansh Rai Bachchan 2003 stamp of India.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harivansh%20Rai%20Bachchan%202003%20stamp%20of%20India.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Harivansh_Rai_Bachchan_2003_stamp_of_India.jpg"
+          },
+          {
+            "id": "Q2723530",
+            "name": "Teji Bachchan",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q464932",
+            "name": "Jaya Bachchan",
+            "relation": "Spouse",
+            "file": "Jaya B Big B’s birthday.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaya%20B%20Big%20B%E2%80%99s%20birthday.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Jaya_B_Big_B%E2%80%99s_birthday.jpg"
+          },
+          {
+            "id": "Q187058",
+            "name": "Abhishek Bachchan",
+            "relation": "Child",
+            "file": "Abhishek Bachchan.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abhishek%20Bachchan.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Abhishek_Bachchan.jpg"
+          },
+          {
+            "id": "Q2774229",
+            "name": "Shweta Bachchan Nanda",
+            "relation": "Child",
+            "file": "Shweta Bachchan Nanda at Timekeepers Chopard event.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shweta%20Bachchan%20Nanda%20at%20Timekeepers%20Chopard%20event.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Shweta_Bachchan_Nanda_at_Timekeepers_Chopard_event.jpg"
+          }
+        ]
+      }
     },
     {
       "title": "Sachin Tendulkar",
@@ -149,7 +538,23 @@
       "extract": "Sachin Ramesh Tendulkar ( ; Marathi: [sətɕin t̪eɳɖulkəɾ]; born 24 April 1973) is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket. He holds several world records, including being the all-time highest run-scorer in international cricket, receiving the most player of the match awards in international cricket, and being the only batsman to score 100 international centuries. Tendulkar was a Member of Parliament, Rajya Sabha by presidential nomination from 2012 to 2018.\nTendulkar took up cricket at the age of eleven, made his Test match debut on 15 November 1989 against Pakistan in Karachi at the age of sixteen, and went on to represent Mumbai domestically and India internationally for over 24 years. In 2002, halfway through his career, Wisden ranked him the second-greatest Test batsman of all time, behind Don Bradman, and the second-greatest ODI batsman of all time, behind Viv Richards. The same year, Tendulkar was a part of the team that was one of the joint-winners of the 2002 ICC Champions Trophy. Later in his career, Tendulkar was part of the Indian team that won the 2011 Cricket World Cup, his first win in six World Cup appearances for India. He had previously been named \"Player of the Tournament\" at the 2003 World Cup.\nTendulkar has received several awards from the government of India: the Arjuna Award (1994), the Khel Ratna Award (1997), the Padma Shri (1998), and the Padma Vibhushan (2008). After Tendulkar played his last match in November 2013, the Prime Minister's Office announced the decision to award him the Bharat Ratna, India's highest civilian award. He was the first sportsman to receive the honour, upon receiving the Bharat Ratna in February 2014 at age 40, he also became the youngest recipient of India's highest civilian award. Having retired from ODI cricket in 2012, he retired from all forms of cricket in November 2013 after playing his 200th Test match. Tendulkar played 664 international cricket matches in total, scoring 34,357 runs. In 2013, Tendulkar was included in an all-time Test World XI to mark the 150th anniversary of Wisden Cricketers' Almanack, and he was one of only two specialist batsmen of the post–World War II era, along with Viv Richards, to get featured in the team.\nTendulkar is regarded as a symbol of national pride in India for his achievements. In 2010, Time included Tendulkar in its annual list of the most influential people in the world. Tendulkar was awarded the Sir Garfield Sobers Trophy for cricketer of the year at the 2010 International Cricket Council (ICC) Awards. In 2019, he was inducted into the ICC Cricket Hall of Fame.",
       "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
       "image": "images/sachin-tendulkar.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg",
+      "wikidataId": "Q9488",
+      "details": {
+        "birthDate": "1973-04-24",
+        "deathDate": "",
+        "age": 53,
+        "careerStart": "1989-00-00",
+        "careerEnd": "2013-00-00",
+        "birthPlace": "",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Jane Goodall",
@@ -159,7 +564,70 @@
       "extract": "Dame Valerie Jane Morris-Goodall ( GUUD-awl; 3 April 1934 – 1 October 2025) was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee expert\", she was best known for more than six decades of field research on the social and family life of wild chimpanzees in the Kasakela chimpanzee community at Gombe Stream National Park in Tanzania. Beginning in 1960, under the mentorship of the palaeontologist Louis Leakey, Goodall's research demonstrated that chimpanzees share many key traits with humans, such as using tools, having complex emotions, forming lasting social bonds, engaging in organised warfare, and passing on knowledge across generations, which redefined the traditional view that humans are uniquely different from other animals.\nIn 1965, Goodall was awarded a PhD in ethology from the University of Cambridge. In the 1960s, Goodall published several accounts of her research in Tanzania, including a series of articles in National Geographic. Her first book-length study, In the Shadow of Man (1971), was later translated into 48 languages. She founded the Jane Goodall Institute in 1977 to promote wildlife conservation, followed by the Roots & Shoots youth programme in 1991, which grew into a global network. Goodall also established wildlife sanctuaries and reforestation projects in Africa and campaigned for the ethical treatment of animals in animal testing, animal husbandry and captivity. Goodall was appointed a United Nations Messenger of Peace in 2002, and advised organisations such as Save the Chimps and the Society for the Protection of Underground Networks.\nThroughout her career, Goodall wrote 32 books, 15 of them for children, and was the subject of over 40 films. She remained an active lecturer, travelling extensively to promote conservation and climate action. Goodall was an honorary member of the World Future Council. Among other honours, she was a recipient of the National Geographic Society's Hubbard Medal, the Kyoto Prize, the Templeton Prize and the United States Presidential Medal of Freedom. In 2003, she was named a dame commander of the Order of the British Empire by Queen Elizabeth II. Goodall served on the board of the Nonhuman Rights Project from 2022 until her death.",
       "source": "https://en.wikipedia.org/wiki/Jane_Goodall",
       "image": "images/jane-goodall.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department's_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department's_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+      "wikidataId": "Q184746",
+      "details": {
+        "birthDate": "1934-04-03",
+        "deathDate": "2025-10-01",
+        "age": 91,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "Hampstead",
+        "nationality": [
+          "United Kingdom"
+        ],
+        "occupations": [
+          "university teacher",
+          "activist",
+          "ethologist",
+          "primatologist",
+          "anthropologist"
+        ],
+        "education": [
+          "Newnham College",
+          "University of Cambridge"
+        ],
+        "awards": [
+          "Officer of the Legion of Honour",
+          "Dame Commander of the Order of the British Empire",
+          "Princess of Asturias Award for Technical and Scientific Research",
+          "William Procter Prize for Scientific Achievement",
+          "Catalonia International Prize"
+        ],
+        "family": [
+          {
+            "id": "Q18536075",
+            "name": "Mortimer Morris-Goodall",
+            "relation": "Father"
+          },
+          {
+            "id": "Q110518652",
+            "name": "Margaret Myfanwe Joseph",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q1281022",
+            "name": "Hugo van Lawick",
+            "relation": "Spouse",
+            "file": "Jesús Mosterín, Hugo van Lawick and Félix Rodríguez de la Fuente in Africa (1969).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jes%C3%BAs%20Moster%C3%ADn%2C%20Hugo%20van%20Lawick%20and%20F%C3%A9lix%20Rodr%C3%ADguez%20de%20la%20Fuente%20in%20Africa%20(1969).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Jes%C3%BAs_Moster%C3%ADn%2C_Hugo_van_Lawick_and_F%C3%A9lix_Rodr%C3%ADguez_de_la_Fuente_in_Africa_(1969).jpg"
+          },
+          {
+            "id": "Q123166150",
+            "name": "Derek Bryceson",
+            "relation": "Spouse",
+            "file": "Derek Bryceson (The National Archives UK - CO 1069-157-21 (cropped)).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek%20Bryceson%20(The%20National%20Archives%20UK%20-%20CO%201069-157-21%20(cropped)).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Derek_Bryceson_(The_National_Archives_UK_-_CO_1069-157-21_(cropped)).jpg"
+          },
+          {
+            "id": "Q123166218",
+            "name": "Hugo Eric Louis van Lawick",
+            "relation": "Child"
+          }
+        ]
+      }
     },
     {
       "title": "Billie Eilish",
@@ -169,7 +637,21 @@
       "extract": "Billie Eilish Pirate Baird O'Connell ( EYE-lish; born December 18, 2001) is an American singer-songwriter. Known for her breathy vocal style and minimalist production, her music frequently incorporates harmony lines and vocal layering, an extension of double tracking.\nEilish first gained public attention in 2015 with \"Ocean Eyes\", written and produced by her brother, Finneas O'Connell. Her debut extended play, Don't Smile at Me (2017), charted in several countries, including the United States, the United Kingdom, and Australia. Eilish's debut studio album, When We All Fall Asleep, Where Do We Go? (2019), debuted atop the US Billboard 200 and the UK Albums Chart and became one of the year's best-selling albums. Its US Billboard Hot 100 number-one single \"Bad Guy\" was certified Diamond by the Recording Industry Association of America (RIAA).\nEilish's second studio album, Happier Than Ever (2021), also topped the Billboard 200 and produced the US top-ten singles \"My Future\", \"Therefore I Am\", and \"Your Power\". She won the Academy Award for Best Original Song twice for co-writing \"No Time to Die\" from the James Bond film No Time to Die (2021) and \"What Was I Made For?\" from the fantasy film Barbie (2023). Eilish's third studio album, Hit Me Hard and Soft (2024), featured the Billboard Global 200 number-one single \"Birds of a Feather\", which became the most-streamed solo song by a female artist on Spotify.\nEilish's accolades include two Academy Awards, ten Grammy Awards, nine American Music Awards, twenty Guinness World Records, eight MTV Video Music Awards, four Brit Awards, and two Golden Globes. She is the second artist and first woman in Grammy history to win all four general field categories in a single ceremony, the first person born in the 21st century to win a Grammy Award and an Academy Award, and the youngest two-time Academy Award winner. Outside of music, Eilish has engaged in political activism focusing on climate change awareness, women's reproductive rights, and gender equality.",
       "source": "https://en.wikipedia.org/wiki/Billie_Eilish",
       "image": "images/billie-eilish.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
+      "wikidataId": "Q29564107",
+      "details": {
+        "birthDate": "2001-12-18",
+        "deathDate": "",
+        "age": 25,
+        "careerStart": "2015-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Meryl Streep",
@@ -179,7 +661,21 @@
       "extract": "Mary Louise \"Meryl\" Streep (born June 22, 1949) is an American actress. Widely regarded by peers and critics as one of the greatest actors of her generation, she is recognized for her versatility, technical precision, nuanced emotional depth, command of dialects, and professional longevity. Her artistic process often includes refining her characters' dialogue so that their motivations possess a psychological depth and agency that transcend traditional archetypes. Beyond her creative work, she is a prominent advocate for gender parity, labor protections, and challenging the influence of the male gaze in film criticism and production. \nAfter graduating from Vassar College and the Yale School of Drama, Streep began her professional acting career in 1975 with a starring role in the Broadway play Trelawny of the Wells. She earned a Tony Award nomination the following year for performance in 27 Wagons Full of Cotton. Streep transitioned to film acting with her feature film debut in Julia (1977) and followed this with her breakthrough role in The Deer Hunter (1978).\nThe most-nominated actor in Academy Award history, Streep won the award for Best Supporting Actress for her performance in Kramer vs. Kramer (1979), as well as Best Actress twice for her performances in  Sophie's Choice (1982) and The Iron Lady (2011), respectively. She achieved further critical and commercial success with the films The French Lieutenant's Woman (1981), Silkwood (1983), Out of Africa (1985), Postcards from the Edge (1990), Death Becomes Her (1992), The Bridges of Madison County (1995), The Hours (2002), The Devil Wears Prada (2006), Mamma Mia! (2008), Doubt (2008), Julie & Julia (2009), Into the Woods (2014), and The Post (2017). On television, Streep starred in the miniseries Holocaust (1978) and Angels in America (2003), as well as the drama series Big Little Lies (2019) and comedy series  Only Murders in the Building (2023–present).\nStreep's career honors include eight Golden Globe Awards, three Academy Awards, three Primetime Emmy Awards, two British Academy Film Awards (BAFTAs), two Screen Actors Guild (SAG) Awards, and one Children's and Family Emmy Award. She is a recipient of the American Film Institute (AFI) Life Achievement Award, the Honorary Palme d'Or, the Kennedy Center Honor, the Golden Globe Cecil B. DeMille Award, and an Honorary César. In 2014, she was awarded the Presidential Medal of Freedom. She holds the record for the most Golden Globe and Academy Award nominations of any performer, with 34 and 21 respectively. A prolific artist, her career spans over 64 films, 18 television projects, 30 audiobooks and 20 musical recordings.",
       "source": "https://en.wikipedia.org/wiki/Meryl_Streep",
       "image": "images/meryl-streep.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg",
+      "wikidataId": "Q873",
+      "details": {
+        "birthDate": "1949-06-22",
+        "deathDate": "",
+        "age": 77,
+        "careerStart": "1975-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Neeraj Chopra",
@@ -189,7 +685,21 @@
       "extract": "Lieutenant Colonel Neeraj Chopra   (born 24 December 1997) is an Indian javelin thrower. He has won gold medals at the Olympic Games, World Championships, Commonwealth Games, Asian Championships and Asian Games. Chopra has won the Diamond League once. He won the Olympic gold medal in 2020 and became the first Asian javelin thrower to do so. He became the first Asian to win a gold medal in javelin throw at the 2023 World Championships. Chopra finished in the top two in 26 consecutive tournaments from June 2021 to September 2025, the second longest such streak in history behind that of javelin world record holder Jan Železný.\nChopra is the first athletics gold medalist for India. As of 2024, he is one of only two Indians to have won an individual Olympic gold medal, the youngest-ever Indian Olympic gold medalist in an individual event and the only individual to have won gold on his Olympic debut. After his silver at the 2024 Olympics, he became one of five individual multiple Olympic medalists for India. He is the first Indian to win a gold medal at the World U20 Championships, where he set the current world U20 record throw of 86.48 m in 2016, also becoming the first Indian athlete to set a world record in athletics.\n\n",
       "source": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
       "image": "images/neeraj-chopra.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Neeraj_Chopra_Olympic_gold_medalist.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Neeraj_Chopra_Olympic_gold_medalist.jpg",
+      "wikidataId": "Q24955843",
+      "details": {
+        "birthDate": "1997-12-24",
+        "deathDate": "",
+        "age": 28,
+        "careerStart": "2017-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Malala Yousafzai",
@@ -199,17 +709,45 @@
       "extract": "Malala Yousafzai (born 12 July 1997) is a Pakistani female education activist, and producer of film and television. She is the youngest Nobel Prize laureate in history, receiving the Peace Prize in 2014 at age 17, and is the second Pakistani and the only Pashtun to receive a Nobel Prize. Yousafzai is a human rights advocate for the education of women and children in her native district, Swat, where the Pakistani Taliban had at times banned girls from attending school. Her advocacy has grown into an international movement, and according to former prime minister Shahid Khaqan Abbasi, she has become Pakistan's \"most prominent citizen\".\nThe daughter of the education activist Ziauddin Yousafzai, she was born to a Yousafzai Pashtun family in Swat and was named after the Afghan folk heroine Malalai of Maiwand. Considering Bacha Khan, Barack Obama, and Benazir Bhutto as her role models, she was also inspired by her father's thoughts and humanitarian work. In early 2009, when she was 11, she wrote a blog under her pseudonym Gul Makai for the BBC Urdu to detail her life during the Taliban's occupation of Swat. The following summer, the journalist Adam B. Ellick made a New York Times documentary about her life as the Pakistan Armed Forces launched Operation Rah-e-Rast against the militants in Swat. In 2011, she received Pakistan's first National Youth Peace Prize. She interned for the Swat Relief Initiative, a foundation founded by Zebunisa Jilani, a princess of the Royal House of Swat which supports schools and clinics. She rose in prominence, giving interviews in print and on television, and was nominated for the International Children's Peace Prize by activist Desmond Tutu.\nOn 9 October 2012, while on a bus in Swat District after taking an exam, Yousafzai and two other girls were shot by a Taliban gunman in an assassination attempt targeting her for her activism; the gunman fled the scene. She was struck in the head by a bullet and remained unconscious and in critical condition at the Rawalpindi Institute of Cardiology, but her condition later improved enough for her to be transferred to the Queen Elizabeth Hospital in Birmingham, UK. The attempt on her life sparked an international outpouring of support. Deutsche Welle reported in January 2013 that she may have become \"the most famous teenager in the world\". Weeks after the attempted murder, a group of 50 leading Muslim clerics in Pakistan issued a fatwā against those who had tried to kill her. Governments, human rights organizations and feminist groups subsequently condemned the Tehrik-i-Taliban Pakistan. In response, the Taliban further denounced Yousafzai, indicating plans for a possible second assassination attempt which the Taliban felt was justified as a religious obligation. This sparked another international outcry.\nAfter her recovery, Yousafzai became a more prominent activist for the right to education. Based in Birmingham, she co-founded the Malala Fund, a non-profit organisation, with Shiza Shahid. In 2013, she co-authored I Am Malala, an international best seller. In 2013, she received the Sakharov Prize, and in 2014, she was the co-recipient of the 2014 Nobel Peace Prize with Kailash Satyarthi of India. Aged 17 at the time, she was the youngest-ever Nobel Prize laureate. In 2015, she was the subject of the Oscar-shortlisted documentary He Named Me Malala. In 2016, she was selected for the Forbes 30 Under 30 list in the Social Entrepreneurs category. In 2022, Forbes added her to the \"Hall of Fame\" Forbes 30 under 30 list. The 2013, 2014 and 2015 issues of Time magazine featured her as one of the most influential people globally. In 2017, she was awarded honorary Canadian citizenship and became the youngest person to address the House of Commons of Canada. Yousafzai completed her secondary school education at Edgbaston High School, Birmingham in England from 2013 to 2017. From there she won a place at Lady Margaret Hall, Oxford, and undertook three years' study for a Bachelor of Arts degree in Philosophy, Politics and Economics (PPE), graduating in 2020. She returned in 2023 to become the youngest ever Honorary Fellow at Linacre College, Oxford.",
       "source": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
       "image": "images/malala-yousafzai.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_(cropped).jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_(cropped).jpg",
+      "wikidataId": "Q32732",
+      "details": {
+        "birthDate": "1997-07-12",
+        "deathDate": "",
+        "age": 29,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Lata Mangeshkar",
       "category": "Music",
       "role": "Playback singer",
       "id": "lata-mangeshkar",
-      "extract": "Lata Deenanath Mangeshkar (Marathi pronunciation: [ləˈt̪aː məŋˈɡeːʃkəɾ] ; born Hemalata Deenanath Mangeshkar; 28 September 1929 – 6 February 2022) was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent. Her contribution to the Indian music industry in a career spanning eight decades gained her honorific titles such as the \"Queen of Melody\" and \"Voice of the Millennium\".\nMangeshkar recorded songs in over thirty-six Indian languages and a few foreign languages, though primarily in Hindustani, Bengali and Marathi.\nKnown for her discipline, Mangeshkar always recorded her songs barefoot as a mark of respect for the recording studio, which she considered a temple. Despite her perfectionism, she famously never listened to her own songs after their release, stating in interviews that she would only find mistakes in her singing.\nShe received accolades and honors throughout her career. In 1989, the Dadasaheb Phalke Award was bestowed on her by the Government of India. In 2001, in recognition of her contributions to the nation, she was awarded the Bharat Ratna, becoming only the second singer to receive India's highest civilian honour. In 2009, France made her an officer of the National Order of the Legion of Honour, the country's highest civilian award.\nShe was the recipient of three National Film Awards, 15 Bengal Film Journalists' Association Awards, four Filmfare Best Female Playback Awards, before declining further ones, two Filmfare Special Awards, the Filmfare Lifetime Achievement Award amongst others. In 1974, she became the first Indian playback singer to perform at the Royal Albert Hall in London, England.\nShe appeared in the Guinness World Records as the most recorded artist in history before being replaced by her sister, Asha Bhosle.",
+      "extract": "Lata Deenanath Mangeshkar (Marathi pronunciation: [ləˈt̪aː məŋˈɡeːʃkəɾ] ; born Hemalata Deenanath Mangeshkar; 28 September 1929 – 6 February 2022) was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent. Her contribution to the Indian music industry in a career spanning eight decades gained her honorific titles such as the \"Queen of Melody\" and \"Voice of the Millennium\".\nMangeshkar recorded songs in over thirty-six Indian languages and a few foreign languages, though primarily in Hindustani, Bengali and Marathi.\nKnown for her discipline, Mangeshkar always recorded her songs barefoot as a mark of respect for the recording studio, which she considered a temple. Despite her perfectionism, she famously never listened to her own songs after their release, stating in interviews that she would only find mistakes in her singing.\nShe received accolades and honors throughout her career. In 1989, the Dadasaheb Phalke Award was bestowed on her by the Government of India. In 2001, in recognition of her contributions to the nation, she was awarded the Bharat Ratna, becoming only the second singer to receive India's highest civilian honour. In 2009, France made her an officer of the National Order of the Legion of Honour, the country's highest civilian award.\nShe was the recipient of three National Film Awards, 15 Bengal Film Journalists' Association Awards, four Filmfare Best Female Playback Awards, before declining further ones, two Filmfare Special Awards, the Filmfare Lifetime Achievement Award amongst others. In 1974, she became the first Indian playback singer to perform at the Royal Albert Hall in London, England.\nShe appeared in the Guinness World Records as the most recorded artist in history before being replaced by her sister, Asha Bhosle.\n\n",
       "source": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
       "image": "images/lata-mangeshkar.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Lata_Mangeshkar_-_still_29065_crop.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Lata_Mangeshkar_-_still_29065_crop.jpg",
+      "wikidataId": "Q156347",
+      "details": {
+        "birthDate": "1929-09-28",
+        "deathDate": "2022-02-06",
+        "age": 92,
+        "careerStart": "1942-00-00",
+        "careerEnd": "2022-00-00",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Denzel Washington",
@@ -219,17 +757,45 @@
       "extract": "Denzel Hayes Washington Jr. (born December 28, 1954) is an American actor and film producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two Golden Globes, two Silver Bears and a Tony Award, as well as nominations for a Grammy Award and two Primetime Emmy Awards. In 2020, The New York Times named Washington the greatest actor of the 21st century. He has also been honored with the Cecil B. DeMille Award (2016), AFI Life Achievement Award (2019) the Honorary Palme d'Or (2025), and the Presidential Medal of Freedom (2025). Films in which he has appeared have grossed over $5.1 billion worldwide.\nAfter training at the American Conservatory Theater, Washington began his career in theater, acting in performances off-Broadway. He first came to prominence in the NBC medical drama series St. Elsewhere (1982–1988), and in the war film A Soldier's Story (1984). Washington won Academy Awards for Best Supporting Actor for playing an American Civil War soldier in the war drama Glory (1989), and for Best Actor for playing a corrupt police officer in the crime thriller Training Day (2001). He was nominated for further Academy Awards for his roles in Cry Freedom (1987), Malcolm X (1992), The Hurricane (1999), Flight (2012), Fences (2016), Roman J. Israel, Esq. (2017), and The Tragedy of Macbeth (2021).\nWashington has also starred in the films The Pelican Brief, Philadelphia (both 1993); Crimson Tide, Devil in a Blue Dress (both 1995); He Got Game (1998); Remember the Titans (2000); Man on Fire (2004); Déjà Vu, Inside Man (both 2006); American Gangster (2007); Unstoppable, The Book of Eli (both 2010); The Equalizer trilogy (2014–2023), Gladiator II (2024), and Highest 2 Lowest (2025). Washington has also directed the films Antwone Fisher (2002), The Great Debaters (2007), Fences (2016), and A Journal for Jordan (2021).\nOn stage, Washington appeared in The Public Theater productions of Coriolanus (1979) and The Tragedy of Richard III (1990). He made his Broadway debut in the Ron Milner play Checkmates (1988). He won the Tony Award for Best Actor in a Play for his role as a disillusioned working class father in the Broadway revival of August Wilson's play Fences (2010). He also performed in the Broadway revivals of William Shakespeare's Julius Caesar (2005) and Othello (2025), Lorraine Hansberry's play A Raisin in the Sun (2014), and Eugene O'Neill's play The Iceman Cometh (2018).",
       "source": "https://en.wikipedia.org/wiki/Denzel_Washington",
       "image": "images/denzel-washington.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+      "wikidataId": "Q42101",
+      "details": {
+        "birthDate": "1954-12-28",
+        "deathDate": "",
+        "age": 71,
+        "careerStart": "1974-00-00",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Simone Biles",
       "category": "Sports",
       "role": "Gymnast",
       "id": "simone-biles",
-      "extract": "Simone Arianne Biles Owens (née  Biles; born March 14, 1997) is an American artistic gymnast. Her 11 Olympic medals and 30 World Championship medals make her the most decorated gymnast in history. She is widely regarded as one of the greatest gymnasts of all time, and one of the greatest female athletes in history. With 11 Olympic medals, she is tied with Věra Čáslavská as the second-most decorated female Olympic gymnast behind Larisa Latynina, and has the most Olympic medals earned by a U.S. gymnast.\nAt the Olympic Games, Biles is a two-time gold medalist in the individual all-around (2016, 2024). She is also a two-time champion on vault (2016, 2024), the 2016 champion and 2024 silver medalist on floor exercise, and a two-time bronze medalist on balance beam (2016, 2020). Biles led the gold medal-winning U.S. teams in 2016, dubbed the \"Final Five\", and in 2024, dubbed the \"Golden Girls\". At the 2020 Summer Olympics, where she was favored to win at least four of the six available gold medals, she withdrew from most of the competition after the qualification round due to \"the twisties\", a temporary loss of proprioception while performing twisting elements. She won a silver medal with the U.S. team nicknamed the \"Fighting Four\".\nBiles is the most-decorated gymnast of the World Championships, with 30 medals, all but seven gold. She is a six-time all-around champion (2013, 2014, 2015, 2018, 2019 and 2023), six-time floor exercise champion (2013–2015, 2018–2019, 2023), and four-time balance beam champion (2014–2015, 2019, 2023), all record totals. She is also a two-time vault champion (2018–2019) and a member of a record five gold-medal-winning U.S. teams (2014–2015, 2018–2019, 2023). She is also a four-time silver medalist (2013–2014 and 2023 on vault, 2018 on uneven bars) and a three-time bronze medalist (2015 on vault, 2013 and 2018 on balance beam).\nDomestically, Biles has won a record nine U.S. national all-around championships (2013–2016, 2018–2019, 2021, 2023–2024); in 2024, she became the oldest female gymnast to win the title. She is a seven-time champion on vault, balance beam, and floor exercise; a two-time uneven bars champion; and the only woman to win all five gold medals in a single championships twice (2018, 2024).\nBiles is the sixth woman to win an individual all-around title at both the Olympics and the World Championships; she is the first since Lilia Podkopayeva in 1996 to hold both titles simultaneously. She is the tenth woman and first American woman to win a World medal on every event, and the first woman since Daniela Silivaș in 1988 to win a medal on every event at a single Olympics or World Championships. Biles is the originator of the most difficult skill on women's vault, balance beam, and floor exercise; so far, she is the only gymnast to attempt them.\nIn 2022, President Joe Biden awarded her the Presidential Medal of Freedom. In 2023, she won her eighth U.S. Gymnastics title, breaking the 90-year-old record held by Alfred Jochim. Biles has won the Laureus World Sportswoman of the Year four times (2017, 2019, 2020, 2025) and Comeback of the Year once (2024).",
+      "extract": "Simone Arianne Biles Owens (née  Biles; born March 14, 1997) is an American artistic gymnast. Her 11 Olympic medals and 30 World Championship medals make her the most decorated gymnast in history. She is widely regarded as one of the greatest gymnasts of all time, and one of the greatest female athletes in history. With 11 Olympic medals, she is tied with Věra Čáslavská as the second-most decorated female Olympic gymnast behind Larisa Latynina, and has the most Olympic medals earned by a U.S. gymnast.\nAt the Olympic Games, Biles is a two-time gold medalist in the individual all-around (2016, 2024). She is also a two-time champion on vault (2016, 2024), the 2016 champion and 2024 silver medalist on floor exercise, and a two-time bronze medalist on balance beam (2016, 2020). Biles led the gold medal-winning U.S. teams in 2016, dubbed the \"Final Five\", and in 2024, dubbed the \"Golden Girls\". At the 2020 Summer Olympics, where she was favored to win at least four of the six available gold medals, she withdrew from most of the competition after the qualification round due to \"the twisties\", a temporary loss of proprioception while performing twisting elements. She won a silver medal with the U.S. team nicknamed the \"Fighting Four\".\nBiles is the most-decorated gymnast of the World Championships, with 30 medals, all but seven gold. She is a six-time all-around champion (2013, 2014, 2015, 2018, 2019 and 2023), six-time floor exercise champion (2013–2015, 2018–2019, 2023), and four-time balance beam champion (2014–2015, 2019, 2023), all record totals. She is also a two-time vault champion (2018–2019) and a member of a record five gold-medal-winning U.S. teams (2014–2015, 2018–2019, 2023). She is also a four-time silver medalist (2013–2014 and 2023 on vault, 2018 on uneven bars) and a three-time bronze medalist (2015 on vault, 2013 and 2018 on balance beam).\nDomestically, Biles has won a record nine U.S. national all-around championships (2013–2016, 2018–2019, 2021, 2023–2024); in 2024, she became the oldest female gymnast to win the title. She is a seven-time champion on vault, balance beam, and floor exercise; a two-time uneven bars champion; and the only woman to win all five gold medals in a single championships twice (2018, 2024).\nBiles is the sixth woman to win an individual all-around title at both the Olympics and the World Championships; she is the first since Lilia Podkopayeva in 1996 to hold both titles simultaneously. She is the tenth woman and first American woman to win a World medal on every event, and the first woman since Daniela Silivaș in 1988 to win a medal on every event at a single Olympics or World Championships. Biles is the originator of the most difficult skill on women's vault, balance beam, and floor exercise; so far, she is the only gymnast to attempt them.\nIn 2022, President Joe Biden awarded her the Presidential Medal of Freedom. In 2023, she won her eighth U.S. Gymnastics title, breaking the 90-year-old record held by Alfred Jochim. Biles has won the Laureus World Sportswoman of the Year four times (2017, 2019, 2020, 2025) and Comeback of the Year once (2024).\n\n",
       "source": "https://en.wikipedia.org/wiki/Simone_Biles",
       "image": "images/simone-biles.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
+      "wikidataId": "Q7520267",
+      "details": {
+        "birthDate": "1997-03-14",
+        "deathDate": "",
+        "age": 29,
+        "careerStart": "",
+        "careerEnd": "",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Katherine Johnson",
@@ -239,7 +805,21 @@
       "extract": "Creola Katherine Johnson (née Coleman, previously Goble; August 26, 1918 – February 24, 2020) was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S. crewed spaceflights. During her 33-year career at NASA and its predecessor, the National Advisory Committee for Aeronautics, she earned a reputation for mastering complex manual calculations and helped pioneer the use of computers to perform tasks previously requiring humans. The space agency noted her \"historical role as one of the first African-American women to work as a NASA scientist\".\nJohnson's work included calculating trajectories, launch windows, and emergency return paths for Project Mercury spaceflights, including those for astronauts Alan Shepard (the first American in space) and John Glenn (the first American in orbit), and rendezvous paths for the Apollo Lunar Module and command module on flights to the Moon. Her calculations were also essential to the beginning of the Space Shuttle program, and she worked on plans for a human mission to Mars.\nIn 2015 President Barack Obama awarded Johnson the Presidential Medal of Freedom. In 2016, she received the Silver Snoopy Award from NASA astronaut Leland D. Melvin and a NASA Group Achievement Award. She was portrayed by Taraji P. Henson in the 2016 film Hidden Figures. In 2019, the United States Congress awarded Johnson the Congressional Gold Medal and NASA announced the establishment of the Katherine Johnson Independent Verification and Validation Facility in her home state of West Virginia. In 2021, she was posthumously inducted into the National Women's Hall of Fame.",
       "source": "https://en.wikipedia.org/wiki/Katherine_Johnson",
       "image": "images/katherine-johnson.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Katherine_Johnson_1983.jpg"
+      "imageSource": "https://en.wikipedia.org/wiki/File:Katherine_Johnson_1983.jpg",
+      "wikidataId": "Q11740",
+      "details": {
+        "birthDate": "1918-08-26",
+        "deathDate": "2020-02-24",
+        "age": 101,
+        "careerStart": "1953-00-00",
+        "careerEnd": "1986-00-00",
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
+      }
     },
     {
       "title": "Ansel Adams",
