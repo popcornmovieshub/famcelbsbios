@@ -1,6 +1,6 @@
 # Famefolio
 
-A static celebrity biography directory with search, category filters, a daily spotlight and individual profile pages. Text comes from Wikipedia; each profile links to its source and photo credit. Photos retain their individual licenses.
+A premium editorial biography publication with search, category filters, cinematic profile pages and a responsive dark-and-gold design. Profile pages include sourced birth facts, calculated age, career dates, education, awards and public family relationships when those fields are available from Wikidata. Biography excerpts link to their source; portraits and family images link to attribution pages.
 
 ## Open locally
 
@@ -20,6 +20,6 @@ The workflow refreshes the Wikipedia excerpts and photos daily at 03:17 UTC and 
 
 ## Edit the directory
 
-Edit people.json to add or remove names. Use the exact English Wikipedia article title and one of Film, Music, Sports, Pioneers or Adult. Set the role as a short display label. Run npm run refresh to regenerate the pages and images, or push the change to GitHub and let the workflow do it. The Adult category contains biographies about the adult entertainment industry.
+Edit people.json to add or remove names. Use the exact English Wikipedia article title and one of Film, Music, Sports or Pioneers. Set the role as a short display label. Run npm run refresh to regenerate the pages and images, or push the change to GitHub and let the workflow do it. Adult-industry profiles are excluded from the public directory.
 
-The generator preserves the existing site if fewer than eight articles can be fetched. It uses Wikipedia excerpts rather than generating new claims. Text is available under Wikipedia's applicable licenses; see the linked article history and license information. Follow each image's linked file page for its attribution and license.
+The generator preserves the existing site if fewer than eight articles can be fetched. It does not invent missing facts: absent dates, family details or images are omitted. Age is calculated from a sourced birth date. Wikipedia excerpts are attributed to their source, and images link to their individual attribution and license pages. Structured facts are linked to Wikidata.
