@@ -53,7 +53,7 @@ export async function renderSite(root, data) {
   const factRows = [
    fact('Date of birth',birthLine),fact(ageLabel,d.age !== null && d.age !== undefined ? d.age+' years' : ''),
    fact('Place of birth',d.birthPlace),fact('Nationality',d.nationality),fact('Profession',d.occupations?.length ? d.occupations : p.role),
-   fact('Education',d.education),fact('Awards & honours',d.awards)
+   fact('Education',d.education),fact('Career began',formatDate(d.careerStart)),fact('Career ended',formatDate(d.careerEnd)),fact('Awards & honours',d.awards)
   ].filter(Boolean).join('');
   const family = (d.family || []).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)===i);
   const paragraphs = String(p.extract||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);
