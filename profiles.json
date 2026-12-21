@@ -565,14 +565,30 @@
         "age": 83,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Rameswaram",
         "nationality": [
-          "India"
+          "India",
+          "British Raj",
+          "Dominion of India"
         ],
-        "occupations": [],
-        "education": [],
+        "occupations": [
+          "politician",
+          "military flight engineer",
+          "poet",
+          "engineer",
+          "scientist"
+        ],
+        "education": [
+          "St Joseph's College, Tiruchirappalli",
+          "University of Madras",
+          "Oakland University"
+        ],
         "awards": [
-          "Padma Bhushan"
+          "Padma Bhushan",
+          "Bharat Ratna",
+          "H K Firodia awards",
+          "Padma Vibhushan in Science & Engineering",
+          "Om Prakash Bhasin Award"
         ],
         "family": []
       }
@@ -593,19 +609,40 @@
         "age": 60,
         "careerStart": "1985",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Chennai",
         "nationality": [
           "India"
         ],
         "occupations": [
-          "singer"
+          "composer",
+          "singer",
+          "entrepreneur",
+          "multi-instrumentalist",
+          "record producer"
         ],
-        "education": [],
+        "education": [
+          "Trinity Laban Conservatoire of Music and Dance",
+          "Madras Christian College Higher Secondary School"
+        ],
         "awards": [
           "Padma Bhushan",
-          "CNN-News18 Indian of the Year"
+          "CNN-News18 Indian of the Year",
+          "National Film Award for Best Music Direction",
+          "Filmfare Award for Best Music Director – Tamil",
+          "Filmfare RD Burman Award for New Music Talent"
         ],
-        "family": []
+        "family": [
+          {
+            "id": "Q7273773",
+            "name": "R. K. Shekhar",
+            "relation": "Father"
+          },
+          {
+            "id": "Q117836386",
+            "name": "Khatija Rahman",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -624,19 +661,43 @@
         "age": 39,
         "careerStart": "2006",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Copenhagen",
         "nationality": [
           "India"
         ],
         "occupations": [
           "actor",
+          "model",
           "film actor"
         ],
-        "education": [],
-        "awards": [
-          "CNN-News18 Indian of the Year"
+        "education": [
+          "Indira Gandhi National Open University"
         ],
-        "family": []
+        "awards": [
+          "Filmfare Award for Best Actress",
+          "BIG Star Entertainment Awards",
+          "CNN-News18 Indian of the Year",
+          "IIFA Award for Best Actress",
+          "NDTV Indian of the Year"
+        ],
+        "family": [
+          {
+            "id": "Q1391342",
+            "name": "Prakash Padukone",
+            "relation": "Father",
+            "file": "Prakash Padukone at the Tata Open championship.JPG",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prakash%20Padukone%20at%20the%20Tata%20Open%20championship.JPG?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Prakash_Padukone_at_the_Tata_Open_championship.JPG"
+          },
+          {
+            "id": "Q902879",
+            "name": "Ranveer Singh",
+            "relation": "Spouse",
+            "file": "Ranveer Singh in 2023 (1) (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranveer%20Singh%20in%202023%20(1)%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Ranveer_Singh_in_2023_(1)_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -655,12 +716,45 @@
         "age": 39,
         "careerStart": "2004-10-16",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "birthPlace": "Rosario",
+        "nationality": [
+          "Argentina",
+          "Spain",
+          "Italy"
+        ],
+        "occupations": [
+          "association football player"
+        ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "World Cup Golden Ball",
+          "FIFA Ballon d'Or",
+          "Ballon d'Or",
+          "FIFA World Player of the Year",
+          "European Golden boot"
+        ],
+        "family": [
+          {
+            "id": "Q140461555",
+            "name": "Celia Cuccittini",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q32999543",
+            "name": "Antonela Roccuzzo",
+            "relation": "Spouse"
+          },
+          {
+            "id": "Q108049261",
+            "name": "Mateo Messi Roccuzzo",
+            "relation": "Child"
+          },
+          {
+            "id": "Q108049303",
+            "name": "Ciro Messi",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -679,16 +773,89 @@
         "age": 50,
         "careerStart": "1964",
         "careerEnd": "2009",
-        "birthPlace": "",
-        "nationality": [],
+        "birthPlace": "Gary",
+        "nationality": [
+          "United States"
+        ],
         "occupations": [
+          "songwriter",
+          "musician",
+          "dancer",
+          "philanthropist",
           "singer"
         ],
-        "education": [],
-        "awards": [
-          "Genesis Award"
+        "education": [
+          "Montclair College Preparatory School"
         ],
-        "family": []
+        "awards": [
+          "Grammy Lifetime Achievement Award",
+          "Grammy Legend Award",
+          "International Artist Award of Excellence",
+          "Genesis Award",
+          "Grammy Award for Best Male R&B Vocal Performance"
+        ],
+        "family": [
+          {
+            "id": "Q361297",
+            "name": "Joe Jackson",
+            "relation": "Father",
+            "file": "JosephJackson2007(cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JosephJackson2007(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:JosephJackson2007(cropped).jpg"
+          },
+          {
+            "id": "Q238402",
+            "name": "Katherine Jackson",
+            "relation": "Mother",
+            "file": "Katherine Jackson, MJ, others, New York Amsterdam News 1977 12 03 pg40 (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine%20Jackson%2C%20MJ%2C%20others%2C%20New%20York%20Amsterdam%20News%201977%2012%2003%20pg40%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Katherine_Jackson%2C_MJ%2C_others%2C_New_York_Amsterdam_News_1977_12_03_pg40_(cropped).jpg"
+          },
+          {
+            "id": "Q237324",
+            "name": "Lisa Marie Presley",
+            "relation": "Spouse",
+            "file": "Lisa Marie Presley at car race (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisa%20Marie%20Presley%20at%20car%20race%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Lisa_Marie_Presley_at_car_race_(cropped).jpg"
+          },
+          {
+            "id": "Q3078773",
+            "name": "Debbie Rowe",
+            "relation": "Spouse"
+          },
+          {
+            "id": "Q7244161",
+            "name": "Prince Jackson",
+            "relation": "Child"
+          },
+          {
+            "id": "Q7137312",
+            "name": "Paris Jackson",
+            "relation": "Child",
+            "file": "Paris-Michael Katherine Jackson at 82nd Venice International Film Festival (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris-Michael%20Katherine%20Jackson%20at%2082nd%20Venice%20International%20Film%20Festival%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Paris-Michael_Katherine_Jackson_at_82nd_Venice_International_Film_Festival_(cropped).jpg"
+          },
+          {
+            "id": "Q16240598",
+            "name": "Blanket Jackson",
+            "relation": "Child"
+          },
+          {
+            "id": "Q7244095",
+            "name": "Prince Jackson",
+            "relation": "Child"
+          },
+          {
+            "id": "Q16221338",
+            "name": "B Howard",
+            "relation": "Child",
+            "file": "B. Howard at Akon Home on October 09, 2014.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B.%20Howard%20at%20Akon%20Home%20on%20October%2009%2C%202014.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:B._Howard_at_Akon_Home_on_October_09%2C_2014.jpg"
+          }
+        ]
       }
     },
     {
@@ -793,10 +960,48 @@
         "nationality": [
           "India"
         ],
-        "occupations": [],
-        "education": [],
-        "awards": [],
-        "family": []
+        "occupations": [
+          "cricketer",
+          "politician"
+        ],
+        "education": [
+          "Kirti M.Doongursee College"
+        ],
+        "awards": [
+          "Arjuna Award",
+          "Wisden Cricketer of the Year",
+          "Maharashtra Bhushan Award",
+          "Bharat Ratna",
+          "Major Dhyan Chand Khel Ratna Award in Sports and Games"
+        ],
+        "family": [
+          {
+            "id": "Q13120415",
+            "name": "Ramesh Tendulkar",
+            "relation": "Father"
+          },
+          {
+            "id": "Q22327426",
+            "name": "Anjali Tendulkar",
+            "relation": "Spouse",
+            "file": "AnjaliTendulkar2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AnjaliTendulkar2.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:AnjaliTendulkar2.jpg"
+          },
+          {
+            "id": "Q22327435",
+            "name": "Sara Tendulkar",
+            "relation": "Child"
+          },
+          {
+            "id": "Q22327439",
+            "name": "Arjun Tendulkar",
+            "relation": "Child",
+            "file": "Sachin Tendulkar family (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sachin%20Tendulkar%20family%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_family_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -886,14 +1091,42 @@
         "birthDate": "2001-12-18",
         "deathDate": "",
         "age": 25,
-        "careerStart": "2015-00-00",
+        "careerStart": "2015",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "birthPlace": "Los Angeles",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "singer-songwriter",
+          "singer",
+          "composer",
+          "dancer",
+          "director"
+        ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "American Music Award for New Artist of the Year",
+          "American Music Award for Favorite Alternative Rock Artist",
+          "Billboard Music Award for Top New Artist",
+          "Billboard Music Award for Top Female Artist",
+          "Billboard Music Award for Top Billboard 200 Album"
+        ],
+        "family": [
+          {
+            "id": "Q23054718",
+            "name": "Patrick O'Connell",
+            "relation": "Father"
+          },
+          {
+            "id": "Q23301569",
+            "name": "Maggie Baird",
+            "relation": "Mother",
+            "file": "Maggie Baird in 2014.png",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%20Baird%20in%202014.png?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Maggie_Baird_in_2014.png"
+          }
+        ]
       }
     },
     {
@@ -910,14 +1143,76 @@
         "birthDate": "1949-06-22",
         "deathDate": "",
         "age": 77,
-        "careerStart": "1975-00-00",
+        "careerStart": "1975",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
-        "education": [],
-        "awards": [],
-        "family": []
+        "birthPlace": "Summit",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "film actor",
+          "stage actor",
+          "television actor",
+          "voice actor",
+          "actor"
+        ],
+        "education": [
+          "Vassar College",
+          "Yale University",
+          "Yale School of Drama",
+          "Bernards High School"
+        ],
+        "awards": [
+          "Academy Award for Best Actress",
+          "Academy Award for Best Supporting Actress",
+          "National Medal of Arts",
+          "Donostia Award",
+          "Academy Award for Best Actress"
+        ],
+        "family": [
+          {
+            "id": "Q17711441",
+            "name": "Mary Wilkinson Streep",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q1271632",
+            "name": "Don Gummer",
+            "relation": "Spouse",
+            "file": "Don Gummer (6070037472) (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Don%20Gummer%20(6070037472)%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Don_Gummer_(6070037472)_(cropped).jpg"
+          },
+          {
+            "id": "Q242555",
+            "name": "Mamie Gummer",
+            "relation": "Child",
+            "file": "Mamie Gummer for Make it Fair, air quotes.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamie%20Gummer%20for%20Make%20it%20Fair%2C%20air%20quotes.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Mamie_Gummer_for_Make_it_Fair%2C_air_quotes.jpg"
+          },
+          {
+            "id": "Q15052227",
+            "name": "Henry Wolfe Gummer",
+            "relation": "Child"
+          },
+          {
+            "id": "Q3486444",
+            "name": "Grace Gummer",
+            "relation": "Child",
+            "file": "Guests at the 2026 Met Gala 286.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guests%20at%20the%202026%20Met%20Gala%20286.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_286.jpg"
+          },
+          {
+            "id": "Q17523834",
+            "name": "Louisa Jacobson",
+            "relation": "Child",
+            "file": "Guests at the 2026 Met Gala 546 (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guests%20at%20the%202026%20Met%20Gala%20546%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_546_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -934,13 +1229,22 @@
         "birthDate": "1997-12-24",
         "deathDate": "",
         "age": 28,
-        "careerStart": "2017-00-00",
+        "careerStart": "2017",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "birthPlace": "Khandra, Panipat district",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [
+          "javelin thrower",
+          "athletics competitor"
+        ],
         "education": [],
-        "awards": [],
+        "awards": [
+          "Arjuna Award",
+          "Major Dhyan Chand Khel Ratna Award in Sports and Games",
+          "Padma Shri in Sports"
+        ],
         "family": []
       }
     },
@@ -960,12 +1264,48 @@
         "age": 29,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
-        "education": [],
-        "awards": [],
-        "family": []
+        "birthPlace": "Mingora",
+        "nationality": [
+          "Pakistan"
+        ],
+        "occupations": [
+          "blogger",
+          "human rights defender",
+          "memoirist",
+          "writer",
+          "women's rights activist"
+        ],
+        "education": [
+          "Edgbaston High School",
+          "Lady Margaret Hall"
+        ],
+        "awards": [
+          "Nobel Peace Prize",
+          "Sakharov Prize",
+          "Simone de Beauvoir Prize",
+          "National Malala Peace Prize",
+          "Anna Politkovskaya Award"
+        ],
+        "family": [
+          {
+            "id": "Q8071389",
+            "name": "Ziauddin Yousafzai",
+            "relation": "Father",
+            "file": "Photo of Ziauddin Yousafzai.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20Ziauddin%20Yousafzai.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Ziauddin_Yousafzai.jpg"
+          },
+          {
+            "id": "Q18213412",
+            "name": "Toorpekai Yousafzai",
+            "relation": "Mother"
+          },
+          {
+            "id": "Q109509820",
+            "name": "Asser Malik",
+            "relation": "Spouse"
+          }
+        ]
       }
     },
     {
@@ -982,14 +1322,37 @@
         "birthDate": "1929-09-28",
         "deathDate": "2022-02-06",
         "age": 92,
-        "careerStart": "1942-00-00",
-        "careerEnd": "2022-00-00",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "careerStart": "1942",
+        "careerEnd": "2022",
+        "birthPlace": "Indore",
+        "nationality": [
+          "India"
+        ],
+        "occupations": [
+          "singer",
+          "film actor",
+          "film score composer",
+          "film producer",
+          "playback singer"
+        ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "Bharat Ratna",
+          "Padma Vibhushan",
+          "Padma Bhushan in Art",
+          "Officer of the Legion of Honour",
+          "Maharashtra Bhushan Award"
+        ],
+        "family": [
+          {
+            "id": "Q5250040",
+            "name": "Deenanath Mangeshkar",
+            "relation": "Father",
+            "file": "Dinanath Mangeshkar.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dinanath%20Mangeshkar.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Dinanath_Mangeshkar.jpg"
+          }
+        ]
       }
     },
     {
@@ -1006,14 +1369,64 @@
         "birthDate": "1954-12-28",
         "deathDate": "",
         "age": 71,
-        "careerStart": "1974-00-00",
+        "careerStart": "1974",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
-        "education": [],
-        "awards": [],
-        "family": []
+        "birthPlace": "Mount Vernon",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "film director",
+          "film producer",
+          "film actor",
+          "stage actor",
+          "television actor"
+        ],
+        "education": [
+          "Fordham University",
+          "Pennington-Grimes Elementary School",
+          "Oakland Military Academy",
+          "Mainland High School",
+          "Mount Vernon High School"
+        ],
+        "awards": [
+          "Donostia Award",
+          "Academy Award for Best Supporting Actor",
+          "Academy Award for Best Actor",
+          "Tony Award for Best Actor in a Play",
+          "MTV Movie Award for Best Villain"
+        ],
+        "family": [
+          {
+            "id": "Q11813757",
+            "name": "Pauletta Pearson Washington",
+            "relation": "Spouse",
+            "file": "Pauletta Washington at the 2024 Toronto International Film Festival.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pauletta%20Washington%20at%20the%202024%20Toronto%20International%20Film%20Festival.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Pauletta_Washington_at_the_2024_Toronto_International_Film_Festival.jpg"
+          },
+          {
+            "id": "Q4120019",
+            "name": "John David Washington",
+            "relation": "Child",
+            "file": "John David Washington in 2024.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20David%20Washington%20in%202024.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:John_David_Washington_in_2024.jpg"
+          },
+          {
+            "id": "Q120282933",
+            "name": "Olivia Washington",
+            "relation": "Child"
+          },
+          {
+            "id": "Q124164984",
+            "name": "Malcolm Washington",
+            "relation": "Child",
+            "file": "Malcolm Washington NEG 0281.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Malcolm%20Washington%20NEG%200281.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Malcolm_Washington_NEG_0281.jpg"
+          }
+        ]
       }
     },
     {
@@ -1032,12 +1445,33 @@
         "age": 29,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
+        "birthPlace": "Columbus",
+        "nationality": [
+          "United States",
+          "Belize"
+        ],
+        "occupations": [
+          "artistic gymnast",
+          "athlete"
+        ],
         "education": [],
-        "awards": [],
-        "family": []
+        "awards": [
+          "Associated Press Athlete of the Year",
+          "Associated Press Athlete of the Year",
+          "Time 100",
+          "BBC 100 Women",
+          "Presidential Medal of Freedom"
+        ],
+        "family": [
+          {
+            "id": "Q61959593",
+            "name": "Jonathan Owens",
+            "relation": "Spouse",
+            "file": "Jonathan Owens (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan%20Owens%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Owens_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -1054,13 +1488,30 @@
         "birthDate": "1918-08-26",
         "deathDate": "2020-02-24",
         "age": 101,
-        "careerStart": "1953-00-00",
-        "careerEnd": "1986-00-00",
-        "birthPlace": "",
-        "nationality": [],
-        "occupations": [],
-        "education": [],
-        "awards": [],
+        "careerStart": "1953",
+        "careerEnd": "1986",
+        "birthPlace": "White Sulphur Springs",
+        "nationality": [
+          "United States"
+        ],
+        "occupations": [
+          "computer scientist",
+          "physicist",
+          "military flight engineer",
+          "mathematician",
+          "teacher"
+        ],
+        "education": [
+          "West Virginia University",
+          "West Virginia State University"
+        ],
+        "awards": [
+          "Presidential Medal of Freedom",
+          "Virginia Women in History",
+          "BBC 100 Women",
+          "Arthur B.C. Walker II Award",
+          "Congressional Gold Medal"
+        ],
         "family": []
       }
     },
@@ -1080,32 +1531,12 @@
         "age": 82,
         "careerStart": "1930",
         "careerEnd": "1984",
-        "birthPlace": "San Francisco",
-        "nationality": [
-          "United States"
-        ],
-        "occupations": [
-          "photographer",
-          "pianist",
-          "writer",
-          "mountaineer",
-          "university teacher"
-        ],
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
         "education": [],
-        "awards": [
-          "Guggenheim Fellowship",
-          "Hasselblad Award",
-          "Presidential Medal of Freedom",
-          "California Hall of Fame",
-          "John Muir Award"
-        ],
-        "family": [
-          {
-            "id": "Q1064886",
-            "name": "Charles Hitchcock Adams",
-            "relation": "Father"
-          }
-        ]
+        "awards": [],
+        "family": []
       }
     },
     {
@@ -1124,45 +1555,12 @@
         "age": 30,
         "careerStart": "2013",
         "careerEnd": "",
-        "birthPlace": "Miami",
-        "nationality": [
-          "United Kingdom",
-          "United States"
-        ],
-        "occupations": [
-          "model",
-          "television actor",
-          "film actor",
-          "voice actor",
-          "executive producer"
-        ],
-        "education": [
-          "Queen's Gate School",
-          "Northlands School"
-        ],
-        "awards": [
-          "Golden Globe Award for Best Actress – Miniseries or Television Film",
-          "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Miniseries or Television Movie",
-          "Critics' Choice Television Award for Best Movie/Miniseries Actress",
-          "Trophée Chopard"
-        ],
-        "family": [
-          {
-            "id": "Q105881670",
-            "name": "Dennis Taylor",
-            "relation": "Father"
-          },
-          {
-            "id": "Q106785782",
-            "name": "Jennifer Marina Joy-Morancho",
-            "relation": "Mother"
-          },
-          {
-            "id": "Q123346441",
-            "name": "Malcolm McRae",
-            "relation": "Spouse"
-          }
-        ]
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
       }
     },
     {
@@ -1181,23 +1579,11 @@
         "age": 30,
         "careerStart": "2014",
         "careerEnd": "",
-        "birthPlace": "Oxford",
-        "nationality": [
-          "United Kingdom"
-        ],
-        "occupations": [
-          "actor",
-          "film actor",
-          "singer",
-          "songwriter"
-        ],
-        "education": [
-          "St Edward's School",
-          "Cokethorpe School"
-        ],
-        "awards": [
-          "Trophée Chopard"
-        ],
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
         "family": []
       }
     },
@@ -1217,26 +1603,11 @@
         "age": 72,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "Camden",
-        "nationality": [
-          "United States"
-        ],
-        "occupations": [
-          "head coach",
-          "American football player",
-          "politician"
-        ],
-        "education": [
-          "Harmony Grove High School",
-          "Southern Arkansas University"
-        ],
-        "awards": [
-          "Associated Press College Football Coach of the Year Award",
-          "AFCA Coach of the Year",
-          "Paul \"Bear\" Bryant Award",
-          "Sporting News College Football Coach of the Year",
-          "Walter Camp Coach of the Year Award"
-        ],
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
         "family": []
       }
     },
@@ -1256,52 +1627,12 @@
         "age": 45,
         "careerStart": "1992",
         "careerEnd": "",
-        "birthPlace": "Memphis",
-        "nationality": [
-          "United States"
-        ],
-        "occupations": [
-          "singer",
-          "songwriter",
-          "record producer",
-          "dancer",
-          "actor"
-        ],
-        "education": [
-          "University of Nebraska High School"
-        ],
-        "awards": [
-          "Primetime Emmy Award for Outstanding Original Music and Lyrics",
-          "Grammy Award for Best Melodic Rap Performance",
-          "Primetime Emmy Award for Outstanding Guest Actor in a Comedy Series",
-          "Primetime Emmy Award for Outstanding Guest Actor in a Comedy Series",
-          "QQ Music Awards"
-        ],
-        "family": [
-          {
-            "id": "Q96817174",
-            "name": "Randall Timberlake",
-            "relation": "Father"
-          },
-          {
-            "id": "Q96817261",
-            "name": "Lynn Bomar",
-            "relation": "Mother"
-          },
-          {
-            "id": "Q163249",
-            "name": "Jessica Biel",
-            "relation": "Spouse",
-            "file": "Jessica Biel 2012.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Biel%202012.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Jessica_Biel_2012.jpg"
-          },
-          {
-            "id": "Q23820958",
-            "name": "Silas Timberlake",
-            "relation": "Child"
-          }
-        ]
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
       }
     },
     {
@@ -1320,60 +1651,12 @@
         "age": 61,
         "careerStart": "1970",
         "careerEnd": "",
-        "birthPlace": "Manhattan",
-        "nationality": [
-          "United States"
-        ],
-        "occupations": [
-          "actor",
-          "television actor",
-          "film producer",
-          "musician",
-          "screenwriter"
-        ],
-        "education": [
-          "Santa Monica High School"
-        ],
-        "awards": [
-          "California Hall of Fame",
-          "Golden Globe Award for Best Actor – Motion Picture Musical or Comedy",
-          "BAFTA Award for Best Actor in a Leading Role",
-          "Golden Globes",
-          "Saturn Award for Best Actor"
-        ],
-        "family": [
-          {
-            "id": "Q587102",
-            "name": "Robert Downey Sr.",
-            "relation": "Father",
-            "file": "Wheeler Winston Dixon and Robert Downey Sr. in 2016.png",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheeler%20Winston%20Dixon%20and%20Robert%20Downey%20Sr.%20in%202016.png?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:Wheeler_Winston_Dixon_and_Robert_Downey_Sr._in_2016.png"
-          },
-          {
-            "id": "Q107467183",
-            "name": "Elsie Downey",
-            "relation": "Mother"
-          },
-          {
-            "id": "Q433157",
-            "name": "Susan Downey",
-            "relation": "Spouse",
-            "file": "SusanDowney-byPhilipRomano.jpg",
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SusanDowney-byPhilipRomano.jpg?width=260",
-            "source": "https://commons.wikimedia.org/wiki/File:SusanDowney-byPhilipRomano.jpg"
-          },
-          {
-            "id": "Q3020857",
-            "name": "Deborah Falconer",
-            "relation": "Spouse"
-          },
-          {
-            "id": "Q32810868",
-            "name": "Indio Downey",
-            "relation": "Child"
-          }
-        ]
+        "birthPlace": "",
+        "nationality": [],
+        "occupations": [],
+        "education": [],
+        "awards": [],
+        "family": []
       }
     }
   ]
