@@ -109,7 +109,7 @@ for (let i = 0; i < people.length; i += 8) {
       }));
       entities = wd.entities || {};
       const relationIds = [...new Set(Object.values(entities).flatMap(entity =>
-        ['P22','P25','P26','P40'].flatMap(prop => (entity.claims?.[prop] || [])
+        ['P19','P22','P25','P26','P27','P40','P69','P106','P166'].flatMap(prop => (entity.claims?.[prop] || [])
           .map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean))
       ))].slice(0, 50);
       if (relationIds.length) {
