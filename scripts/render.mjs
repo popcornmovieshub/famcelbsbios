@@ -25,7 +25,10 @@ function card(p) {
  return `<article class="person-card" data-category="${esc(p.category)}" data-name="${esc((p.title+' '+p.role).toLowerCase())}"><a class="card-link" href="people/${esc(p.id)}.html"><div class="card-image">${portrait(p)}<span class="card-index">${String(p.id).slice(0,2).toUpperCase()}</span></div><div class="card-body"><span class="category-label">${esc(categoryName(p.category))}</span><h3>${esc(p.title)}</h3><p>${esc(p.role)}</p><span class="card-read">Explore biography ${icon('arrow',15)}</span></div></a></article>`;
 }
 function formatDate(date) {
- if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return '';
+ if (!date) return '';
+ if (/^\d{4}$/.test(date)) return date;
+ if (/^\d{4}-\d{2}$/.test(date)) return new Date(date+'-01T00:00:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+ if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return '';
  return new Date(date+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 }
 function fact(label, value) {
