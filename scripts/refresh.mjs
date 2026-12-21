@@ -171,7 +171,7 @@ for (let i = 0; i < people.length; i += 8) {
       .map(c => wdLabel(c.mainsnak?.datavalue?.value?.id)).filter(Boolean);
     const birthPlaceId = wdValue(entity, 'P19')?.id;
     const details = entity ? {
-      birthDate:birth, deathDate:death, age:death ? ageAt(birth, new Date(death+'T00:00:00Z')) : ageAt(birth),
+      birthDate:birth, deathDate:death, age:death ? ageAt(birth, new Date(death+'T00:00:00Z')) : ageAt(birth), careerStart:wdDate(wdValue(entity,'P2031')), careerEnd:wdDate(wdValue(entity,'P2032')),
       birthPlace:wdLabel(birthPlaceId), nationality:labelList('P27'),
       occupations:labelList('P106'), education:labelList('P69'), awards:labelList('P166'),
       family:[
