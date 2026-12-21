@@ -38,14 +38,14 @@ function footer(base = '') {
   return `<footer class="site-footer" id="about"><div class="wrap footer-inner">
     <div><a class="brand footer-brand" href="${base}index.html">${mark}<span>Famefolio<span class="brand-dot">.</span></span></a>
     <p>A living index of remarkable people. Biographies are sourced from <a href="https://en.wikipedia.org/">Wikipedia</a> and refreshed automatically.</p></div>
-    <div class="footer-links"><a href="${base}index.html#explore">Explore profiles</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">Text license: CC BY-SA</a></div>
+    <div class="footer-links"><a href="${base}index.html#explore">Explore profiles</a><a href="${base}about.html">About</a><a href="${base}editorial-policy.html">Editorial policy</a><a href="${base}privacy-policy.html">Privacy</a><a href="${base}disclaimer.html">Disclaimer</a><a href="${base}contact.html">Contact</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">Text license: CC BY-SA</a></div>
   </div></footer>`;
 }
 function shell(title, description, base, content, script = '') {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(description)}">
-<link rel="stylesheet" href="${base}site.css"></head><body>
+<link rel="stylesheet" href="${base}site.css"><meta name="theme-color" content="#090909"><meta property="og:site_name" content="Famefolio"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta name="twitter:card" content="summary_large_image"></head><body>
 ${header(base)}${content}${footer(base)}${script}</body></html>`;
 }
 function portrait(p, base = '') {
@@ -106,7 +106,8 @@ export async function renderSite(root, data, initial = false) {
           <div class="bio-copy"><h2>Biography</h2>${paragraphs.map(t => `<p>${esc(t)}</p>`).join('')}</div>
           <p class="source-note">Source: <a href="${esc(p.source)}">Wikipedia contributors ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Text excerpted from the source.</p>
         </div></article></main>`;
-    await writeFile(join(root, 'people', p.id + '.html'), shell(p.title + ' — Famefolio', short(p.extract, 155), '../', body));
+    const personSchema = '<script type="application/ld+json">' + JSON.stringify({ '@context':'https://schema.org', '@type':'Person', name:p.title, jobTitle:p.role, description:short(p.extract,300), url:'https://popcornmovieshub.github.io/famcelbsbios/people/'+p.id+'.html', image:p.image ? 'https://popcornmovieshub.github.io/famcelbsbios/'+p.image : undefined, sameAs:p.source ? [p.source] : [] }) + '</script>';
+    await writeFile(join(root, 'people', p.id + '.html'), shell(p.title + ' — Famefolio', short(p.extract, 155), '../', body, personSchema));
   }
 }
 
