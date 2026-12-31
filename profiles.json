@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "profiles": [
     {
       "title": "Taylor Swift",
@@ -423,7 +423,7 @@
       "category": "Film",
       "role": "Actor & producer",
       "id": "leonardo-dicaprio",
-      "extract": "Leonardo Wilhelm DiCaprio ( ; Italian: [diˈkaːprjo]; born November 11, 1974) is an American actor and film producer. Regarded as one of Hollywood’s defining leading men, his work spans character-driven cinema and major blockbusters across genres, exploring themes of ambition, corruption, and moral decline. He is the recipient of numerous accolades, including an Academy Award, an Actor Award, a BAFTA Award, an Emmy Award, a Silver Bear and three Golden Globes. With his starring films grossing $7 billion worldwide, he has placed eight times in annual rankings of the world's highest-paid actors. \nBorn in Los Angeles, DiCaprio began his career in the late 1980s by appearing in television commercials. He had a starring role in the last season of the sitcom Growing Pains (1991–1992), and had his first major film part as author Tobias Wolff in This Boy's Life (1993). He received critical acclaim and his first Academy Award nomination for playing a developmentally disabled boy in What's Eating Gilbert Grape (1993). DiCaprio achieved international stardom with the star-crossed romances Romeo + Juliet (1996) and Titanic (1997), the highest-grossing film in the world at the time.\nDiCaprio transitioned away from his romantic hero image and began leading films across various genres, including several collaborations with Martin Scorsese. He earned Academy Award nominations for his performances in The Aviator (2004), Blood Diamond (2006), The Wolf of Wall Street (2013), Once Upon a Time in Hollywood (2019), and  One Battle After Another (2025). He won the Academy Award for Best Actor for his portrayal of Hugh Glass in The Revenant (2015). DiCaprio's other acclaimed films include Catch Me If You Can (2002), Revolutionary Road (2008), Inception (2010), Django Unchained (2012), and Don't Look Up (2021).\nDiCaprio is the founder of Appian Way Productions—a production company that has made some of his films and environmental documentaries, such as the series Greensburg (2008–2010)—and the Leonardo DiCaprio Foundation, a nonprofit organization devoted to promoting environmental awareness. A United Nations Messenger of Peace, he regularly supports charitable causes. In 2005, he was named a Commander of the Order of Arts and Letters for his contributions to the arts, and in 2016, he appeared in Time magazine's 100 most influential people in the world. DiCaprio was voted one of the 50 greatest actors of all time in a 2022 readers' poll by Empire magazine.\n\n",
+      "extract": "Leonardo Wilhelm DiCaprio ( ; Italian: [diˈkaːprjo]; born November 11, 1974) is an American actor and film producer. Regarded as one of Hollywood’s defining leading men, his work spans character-driven cinema and major blockbusters across genres, exploring themes of ambition, corruption, and moral decline. He is the recipient of numerous accolades, including an Academy Award, an Actor Award, a BAFTA Award, an Emmy Award, a Silver Bear and three Golden Globes. With his starring films grossing $7 billion worldwide, he has placed eight times in annual rankings of the world's highest-paid actors. \nBorn in Los Angeles, DiCaprio began his career in the late 1980s by appearing in television commercials. He had a starring role in the last season of the sitcom Growing Pains (1991–1992), and had his first major film part as author Tobias Wolff in This Boy's Life (1993). He received critical acclaim and his first Academy Award nomination for playing a developmentally disabled boy in What's Eating Gilbert Grape (1993). DiCaprio achieved international stardom with the star-crossed romances Romeo + Juliet (1996) and Titanic (1997), the highest-grossing film in the world at the time.\nDiCaprio transitioned away from his romantic hero image and began leading films across various genres, including several collaborations with Martin Scorsese. He earned Academy Award nominations for his performances in The Aviator (2004), Blood Diamond (2006), The Wolf of Wall Street (2013), Once Upon a Time in Hollywood (2019), and  One Battle After Another (2025). He won the Academy Award for Best Actor for his portrayal of Hugh Glass in The Revenant (2015). DiCaprio's other acclaimed films include Catch Me If You Can (2002), Revolutionary Road (2008), Inception (2010), Django Unchained (2012), and Don't Look Up (2021).\nDiCaprio is the founder of Appian Way Productions—a production company that has made some of his films and environmental documentaries, such as the series Greensburg (2008–2010)—and the Leonardo DiCaprio Foundation, a nonprofit organization devoted to promoting environmental awareness. A United Nations Messenger of Peace, he regularly supports charitable causes. In 2005, he was named a Commander of the Order of Arts and Letters for his contributions to the arts, and in 2016, he appeared in Time magazine's 100 most influential people in the world. DiCaprio was voted one of the 50 greatest actors of all time in a 2022 readers' poll by Empire magazine.",
       "source": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
       "image": "images/leonardo-dicaprio.jpg",
       "imageSource": "https://en.wikipedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
@@ -568,14 +568,30 @@
         "age": 83,
         "careerStart": "",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Rameswaram",
         "nationality": [
-          "India"
+          "India",
+          "British Raj",
+          "Dominion of India"
         ],
-        "occupations": [],
-        "education": [],
+        "occupations": [
+          "politician",
+          "military flight engineer",
+          "poet",
+          "engineer",
+          "scientist"
+        ],
+        "education": [
+          "St Joseph's College, Tiruchirappalli",
+          "University of Madras",
+          "Oakland University"
+        ],
         "awards": [
-          "Padma Bhushan"
+          "Padma Bhushan",
+          "Bharat Ratna",
+          "H K Firodia awards",
+          "Padma Vibhushan in Science & Engineering",
+          "Om Prakash Bhasin Award"
         ],
         "family": []
       }
@@ -596,19 +612,40 @@
         "age": 60,
         "careerStart": "1985",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Chennai",
         "nationality": [
           "India"
         ],
         "occupations": [
-          "singer"
+          "composer",
+          "singer",
+          "entrepreneur",
+          "multi-instrumentalist",
+          "record producer"
         ],
-        "education": [],
+        "education": [
+          "Trinity Laban Conservatoire of Music and Dance",
+          "Madras Christian College Higher Secondary School"
+        ],
         "awards": [
           "Padma Bhushan",
-          "CNN-News18 Indian of the Year"
+          "CNN-News18 Indian of the Year",
+          "National Film Award for Best Music Direction",
+          "Filmfare Award for Best Music Director – Tamil",
+          "Filmfare RD Burman Award for New Music Talent"
         ],
-        "family": []
+        "family": [
+          {
+            "id": "Q7273773",
+            "name": "R. K. Shekhar",
+            "relation": "Father"
+          },
+          {
+            "id": "Q117836386",
+            "name": "Khatija Rahman",
+            "relation": "Child"
+          }
+        ]
       }
     },
     {
@@ -658,7 +695,7 @@
         "age": 39,
         "careerStart": "2004-10-16",
         "careerEnd": "",
-        "birthPlace": "",
+        "birthPlace": "Rosario",
         "nationality": [],
         "occupations": [],
         "education": [],
@@ -685,6 +722,7 @@
         "birthPlace": "",
         "nationality": [],
         "occupations": [
+          "songwriter",
           "singer"
         ],
         "education": [],
@@ -796,10 +834,48 @@
         "nationality": [
           "India"
         ],
-        "occupations": [],
-        "education": [],
-        "awards": [],
-        "family": []
+        "occupations": [
+          "cricketer",
+          "politician"
+        ],
+        "education": [
+          "Kirti M.Doongursee College"
+        ],
+        "awards": [
+          "Arjuna Award",
+          "Wisden Cricketer of the Year",
+          "Maharashtra Bhushan Award",
+          "Bharat Ratna",
+          "Major Dhyan Chand Khel Ratna Award in Sports and Games"
+        ],
+        "family": [
+          {
+            "id": "Q13120415",
+            "name": "Ramesh Tendulkar",
+            "relation": "Father"
+          },
+          {
+            "id": "Q22327426",
+            "name": "Anjali Tendulkar",
+            "relation": "Spouse",
+            "file": "AnjaliTendulkar2.jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AnjaliTendulkar2.jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:AnjaliTendulkar2.jpg"
+          },
+          {
+            "id": "Q22327435",
+            "name": "Sara Tendulkar",
+            "relation": "Child"
+          },
+          {
+            "id": "Q22327439",
+            "name": "Arjun Tendulkar",
+            "relation": "Child",
+            "file": "Sachin Tendulkar family (cropped).jpg",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sachin%20Tendulkar%20family%20(cropped).jpg?width=260",
+            "source": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_family_(cropped).jpg"
+          }
+        ]
       }
     },
     {
@@ -1398,45 +1474,6 @@
       }
     },
     {
-      "title": "Bel Powley",
-      "category": "Film",
-      "role": "Film actor",
-      "id": "bel-powley",
-      "extract": "Isobel Dorothy Powley Booth (born 7 March 1992) is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. High (2007–2008).\nPowley gained critical praise for her portrayal of Princess Margaret in A Royal Night Out (2015), for which she was nominated for the British Independent Film Award for Most Promising Newcomer, and a sexually confused teenager in the coming-of-age film The Diary of a Teenage Girl (2015), for which she was nominated for the Independent Spirit Award for Best Female Lead and won the Trophée Chopard at the 2016 Cannes Film Festival.\nOn television, Powley starred in the National Geographic miniseries A Small Light (2023). For her performance as Miep Gies, Powley received critical acclaim and was nominated for a Critics' Choice Television Award and Screen Actors Guild Award.\n\n",
-      "source": "https://en.wikipedia.org/wiki/Bel_Powley",
-      "image": "images/bel-powley.png",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png",
-      "wikidataId": "Q4881743",
-      "details": {
-        "birthDate": "1992-03-07",
-        "deathDate": "",
-        "age": 34,
-        "careerStart": "2007",
-        "careerEnd": "",
-        "birthPlace": "London",
-        "nationality": [
-          "United Kingdom"
-        ],
-        "occupations": [
-          "stage actor",
-          "film actor"
-        ],
-        "education": [
-          "Holland Park School"
-        ],
-        "awards": [
-          "Trophée Chopard"
-        ],
-        "family": [
-          {
-            "id": "Q6769320",
-            "name": "Mark Powley",
-            "relation": "Father"
-          }
-        ]
-      }
-    },
-    {
       "title": "Dominic McLaughlin",
       "category": "Film",
       "role": "Actor",
@@ -1463,118 +1500,6 @@
         "education": [],
         "awards": [],
         "family": []
-      }
-    },
-    {
-      "title": "Arabella Stanton",
-      "category": "Film",
-      "role": "Actor",
-      "id": "arabella-stanton",
-      "extract": "Arabella Stanton (born 11 April 2014) is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024).\n\n",
-      "source": "https://en.wikipedia.org/wiki/Arabella_Stanton",
-      "image": "",
-      "imageSource": "",
-      "wikidataId": "Q134589306",
-      "details": {
-        "birthDate": "2014-04-11",
-        "deathDate": "",
-        "age": 12,
-        "careerStart": "2023",
-        "careerEnd": "",
-        "birthPlace": "United Kingdom",
-        "nationality": [
-          "United Kingdom"
-        ],
-        "occupations": [
-          "actor",
-          "child actor"
-        ],
-        "education": [],
-        "awards": [],
-        "family": []
-      }
-    },
-    {
-      "title": "Elizabeth Debicki",
-      "category": "Film",
-      "role": "Actor",
-      "id": "elizabeth-debicki",
-      "extract": "Elizabeth Debicki (; born 24 August 1990) is an Australian actress. Known for her work on screen and stage, her performances draw on dance training, with close attention to physical detail, posture and movement. Her accolades include a Primetime Emmy Award, a Golden Globe, a Trophée Chopard and three AACTA Awards, in addition to a nomination for a BAFTA Award.\nBorn in Paris and raised in Melbourne, Debicki trained in dance before studying drama at the University of Melbourne's Victorian College of the Arts. She made her feature film debut in A Few Best Men (2011). Her first major screen role was as Jordan Baker in Baz Luhrmann's The Great Gatsby (2013). Her early stage work included the Sydney Theatre Company production of The Maids. In 2016, Debicki starred in the miniseries The Kettering Incident and The Night Manager. She subsequently starred in the Hollywood thriller films Widows (2018) and Tenet (2020).\nDebicki earned greater recognition for her portrayal of Diana, Princess of Wales, in the final two seasons of the Netflix period drama series The Crown (2022–2023), becoming the first Australian to win the Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series. She then starred in the horror film MaXXXine (2024) and made her West End debut in My Master Builder (2025). She subsequently appeared opposite Brad Pitt in David Fincher's The Further Mis-Adventures of Cliff Booth (2026).",
-      "source": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
-      "image": "images/elizabeth-debicki.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Elizabeth_Debicki_by_Gage_Skidmore.jpg",
-      "wikidataId": "Q5362676",
-      "details": {
-        "birthDate": "1990-08-24",
-        "deathDate": "",
-        "age": 36,
-        "careerStart": "2011",
-        "careerEnd": "",
-        "birthPlace": "Paris",
-        "nationality": [
-          "Australia",
-          "France"
-        ],
-        "occupations": [
-          "actor",
-          "stage actor",
-          "film actor"
-        ],
-        "education": [
-          "Victorian College of the Arts",
-          "University of Melbourne",
-          "Huntingtower School"
-        ],
-        "awards": [
-          "Trophée Chopard",
-          "Golden Globe Award for Best Supporting Actress – Series, Miniseries or Television Film",
-          "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series",
-          "Critics' Choice Television Award for Best Drama Supporting Actress",
-          "Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series"
-        ],
-        "family": []
-      }
-    },
-    {
-      "title": "Paapa Essiedu",
-      "category": "Film",
-      "role": "Actor",
-      "id": "paapa-essiedu",
-      "extract": "Paapa Kwaakye Essiedu ( PAH-pə ESS-ee-AY-doo; born 11 June 1990) is a British actor. Known for his performances on stage and screen, he has received numerous accolades, including a Laurence Olivier Award and an Independent Spirit Award, in addition to nominations for a British Academy Television Award and a Primetime Emmy Award.\nEssiedu started his career in 2012 when he joined the Royal Shakespeare Company, acting in the productions of The Merry Wives of Windsor (2012), Hamlet (2016), and King Lear (2016). His screen breakthrough came in 2020 with his role in BBC One's I May Destroy You, earning nominations for the Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie and the British Academy Television Award for Best Actor. He portrayed George Boleyn in the Channel 5 historical drama Anne Boleyn in 2021, and had starring roles in the AMC+ action series Gangs of London (2020–2022), the science fiction series The Lazarus Project (2020–2023), and Black Mirror: Demon 79 (2023).\nEssiedu made his feature film acting debut as a policeman in Kenneth Branagh's mystery film Murder on the Orient Express (2017). He took roles in the horror film Men (2022), the fantasy film Genie (2023), and the drama The Outrun (2024). He gained acclaim for his stage roles in Caryl Churchill's play A Number (2022), Lucy Prebble's play The Effect (2023–2024), and Arthur Miller's All My Sons (2026), earning the Laurence Olivier Award for Best Actor in a Supporting Role for the latter.",
-      "source": "https://en.wikipedia.org/wiki/Paapa_Essiedu",
-      "image": "images/paapa-essiedu.jpg",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Paapa_Essiedu_(The_Outrun%2C_Berlinale_2024)_(cropped).jpg",
-      "wikidataId": "Q23882712",
-      "details": {
-        "birthDate": "1990-06-11",
-        "deathDate": "",
-        "age": 36,
-        "careerStart": "2012",
-        "careerEnd": "",
-        "birthPlace": "Southwark",
-        "nationality": [
-          "United Kingdom",
-          "Ghana"
-        ],
-        "occupations": [
-          "actor",
-          "television actor"
-        ],
-        "education": [
-          "Guildhall School of Music and Drama",
-          "Forest School"
-        ],
-        "awards": [
-          "Ian Charleson Awards",
-          "Independent Spirit Award"
-        ],
-        "family": [
-          {
-            "id": "Q122225974",
-            "name": "Rosa Robson",
-            "relation": "Spouse"
-          }
-        ]
       }
     }
   ]
